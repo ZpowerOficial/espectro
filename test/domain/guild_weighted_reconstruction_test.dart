@@ -49,12 +49,19 @@ void main() {
       axesData: axes, trianglesData: triads, suite: TestSuite.espectroIntegrated,
       questions: bank, rawAnswersByUid: answers,
     );
+    expect(partial.quality.totalPresented, 239);
+    expect(partial.quality.totalAnswered, 239);
+    expect(partial.quality.totalSkipped, 0);
+    expect(fullBank.quality.totalPresented, 1104);
+    expect(fullBank.quality.totalAnswered, 239);
+    expect(fullBank.quality.totalSkipped, 865);
+    expect(fullBank.quality.neutralResponseRate, 0.0);
     final expectedAxes = expected['axes'] as Map;
     final expectedTriangles = expected['triangles'] as Map;
     final coverage = expected['coverage'] as Map;
     final sensitivities = expected['sensitivity'] as Map;
     final rawCatalog = readJson('assets/data/ideological_currents.json');
-    final profile = (rawCatalog['currents'] as List).cast<Map>().singleWhere(
+    final profile = (rawCatalog['currents'] as List).cast<Map<String, dynamic>>().singleWhere(
       (p) => p['id'] == 'socialismo_guildista',
     );
     final profileAxes = profile['axes'] as Map;
@@ -84,6 +91,13 @@ void main() {
         expect(t.answeredCount, 0);
         expect(full.answeredCount, 0);
         continue;
+      }
+      expect(full.answeredCount, t.answeredCount);
+      expect(full.presentedCount, 84);
+      // A numerical composition on a subset is not a determinate full-bank
+      // personal result. The production engine must keep that distinction.
+      if (full.coverage < 0.5) {
+        expect(full.classification, 'Dados insuficientes');
       }
       final p = expectedTriangles[id] as List;
       final active = (profileTriads[id] as Map)['mu'] as List;
