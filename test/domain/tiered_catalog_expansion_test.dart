@@ -53,6 +53,10 @@ void main() {
     final seenSpectra = <String>{};
     for (final s in personalitySubjects) {
       final spec = spectrumOf(s);
+      if (s.entry?.editorialBasis?.evidenceTier == 'tier2_institutional_record') {
+        expect(spec, isNull, reason: s.key);
+        continue;
+      }
       expect(spec, isNotNull, reason: 'Espectro ausente em ${s.key}');
       seenSpectra.add(spec!.id);
     }
@@ -90,7 +94,7 @@ void main() {
     }
   });
 
-  test('Nível 2 carrega votações nominais sob demanda por shard sem preencher lacunas com 0', () async {
+  test('Nível 2 mantém dimensões e dossiês vazios durante revisão', () async {
     final tier2 = data.atlas.personalities
         .where((p) => p.editorialBasis?.evidenceTier == 'tier2_institutional_record')
         .toList();
@@ -102,8 +106,9 @@ void main() {
       expect(basis.nativeMatchingEligible, isFalse);
       expect(basis.dossierShard, matches(RegExp(r'^shard_[0-9]{2}$')));
       expect(basis.dimensionEvidence, isEmpty);
-      expect(entry.axes, hasLength(12), reason: entry.id);
-      expect(entry.triangles, hasLength(6), reason: entry.id);
+      expect(entry.axes, isEmpty, reason: entry.id);
+      expect(entry.triangles, isEmpty, reason: entry.id);
+      expect(entry.spectrumId, isNull, reason: entry.id);
       expect(
         basis.sourceUrls.every(
           (u) =>
@@ -123,12 +128,7 @@ void main() {
       shard: sample.editorialBasis!.dossierShard!,
       allowedSourceUrls: sample.editorialBasis!.sourceUrls,
     );
-    expect(
-      loaded,
-      hasLength(sample.axes.length + sample.triangles.length),
-    );
-    expect(loaded.values.every((e) => e.isInstitutionalVote), isTrue);
-    expect(loaded.values.every((e) => e.hasDocumentedBasis), isTrue);
+    expect(loaded, isEmpty);
   });
 
   test('Nível 3 estendido preserva vetores distintos não-clonados e status unreviewed no shard', () async {
@@ -183,7 +183,7 @@ void main() {
     final AtlasEntry sampleTier2 = data.atlas.personalities.firstWhere(
       (p) =>
           p.editorialBasis?.evidenceTier == 'tier2_institutional_record' &&
-          p.axes.containsKey('estrutura'),
+          p.axes.isEmpty,
     );
     await tester.pumpWidget(
       MaterialApp(
@@ -206,7 +206,7 @@ void main() {
     await tester.tap(find.text('Dimensões'));
     await tester.pumpAndSettle();
     expect(
-      find.text('Votações nominais e registro oficial'),
+      find.text('Coordenadas suspensas'),
       findsWidgets,
     );
 

@@ -1068,6 +1068,14 @@ class IdeologicalCatalog {
   final String catalogVersion;
   final List<IdeologicalCurrent> currents;
 
+  bool get hasPendingCoordinateReview => currents.any(
+    (current) => current.editorialBasis?.coordinateReviewPending == true,
+  );
+
+  static const coordinateReviewNotice =
+      'Referências ideológicas em revisão. As proximidades são estimativas '
+      'editoriais provisórias, não classificações validadas.';
+
   factory IdeologicalCatalog.fromJson(Map<String, Object?> json) {
     final List<Object?> rawList = readArray(json['currents'], 'currents');
     if (rawList.isEmpty) {

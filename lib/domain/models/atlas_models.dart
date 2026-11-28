@@ -52,7 +52,7 @@ enum PersonalityVocation {
   ),
   parliamentarian(
     'parliamentarian',
-    'Parlamentares (2003–2024)',
+    'Parlamentares · registros históricos',
     'Parlamentar (Voto Nominal)',
   );
 
@@ -348,7 +348,7 @@ class PoliticalAtlas {
       .where((p) => p.isCanonicalPersonality)
       .toList(growable: false);
 
-  /// Parlamentares com coordenadas derivadas de votações nominais (Bancada / Congresso).
+  /// Fichas parlamentares e registros nominais (Bancada / Congresso).
   List<AtlasEntry> get parliamentarians => personalities
       .where((p) => p.vocation == PersonalityVocation.parliamentarian)
       .toList(growable: false);

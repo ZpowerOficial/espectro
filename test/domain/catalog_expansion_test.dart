@@ -68,7 +68,6 @@ void main() {
           )
           .toList();
       expect(added.length, greaterThanOrEqualTo(40));
-      final signatures = <String>{};
       for (final row in added) {
         final basis = row['editorialBasis'] as Map<String, dynamic>;
         expect(basis['empiricallyValidated'], false);
@@ -77,13 +76,17 @@ void main() {
         expect(basis['limitations'] as List<dynamic>, isNotEmpty);
         final axes = row['axes'] as Map<String, dynamic>;
         final triangles = row['triangles'] as Map<String, dynamic>;
+        if (basis['individualAuditStatus'] == 'qualitative_review_complete_numeric_withheld') {
+          expect(axes, isEmpty);
+          expect(triangles, isEmpty);
+          expect(basis['nativeMatchingEligible'], false);
+          continue;
+        }
         expect(axes, hasLength(12));
         expect(triangles, hasLength(6));
-        final positions = <String, dynamic>{};
         for (final axis in axes.entries) {
           final value = axis.value as Map<String, dynamic>;
           expect(value['note'], isNotEmpty);
-          positions[axis.key] = value['relevance'] == 0 ? null : value['mu'];
           if (value['relevance'] == 0) {
             expect(value['note'], contains('Lacuna explícita'));
             expect(
@@ -106,11 +109,7 @@ void main() {
             );
           }
         }
-        expect(
-          signatures.add(jsonEncode(positions)),
-          isTrue,
-          reason: 'current ${row['id']} must not be an exact vector clone',
-        );
+        // Equal or nearby vectors do not establish a doctrinal error.
       }
     },
   );

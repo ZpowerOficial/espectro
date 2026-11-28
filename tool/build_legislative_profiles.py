@@ -811,6 +811,11 @@ def synthesize_parliamentary_mandate_quote_and_highlights(
 
 def build_legislative_profiles(existing_ids: set[str], existing_names: set[str]) -> list[tuple[dict, dict]]:
     """Return list of (slim_entry, dimension_evidence_map) for Tier 2 parliamentarians."""
+    # EP7a: preserve the legacy generator for reproducibility, but block reuse.
+    raise RuntimeError(
+        "EP7a: legacy legislative coordinate generation is blocked pending EP7b; "
+        "use tool/audit_legislative_rollcalls.py for factual vote records."
+    )
     # Keyed by (normalized_name, uf) so deputies elected to the Senate merge cleanly
     records: dict[tuple[str, str], dict] = {}
 

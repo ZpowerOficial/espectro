@@ -29,6 +29,7 @@ AXIS_LABELS = {
 }
 
 def enrich_currents():
+    raise SystemExit('EP7c1: gerador legado bloqueado; nao preencher coordenadas, ajustar distribuicoes ou promover fontes sem revisao documental.')
     with open(CURRENTS_PATH, "r", encoding="utf-8") as f:
         data = json.load(f)
 

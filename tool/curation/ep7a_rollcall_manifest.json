@@ -1,0 +1,1758 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-27",
+  "scope": "Painel histórico contido no ZIP de auditoria, não a totalidade das votações do Congresso.",
+  "verification": "Conferência manual de matéria, objeto, data/sessão e placar Sim/Não em páginas oficiais, vinculados ao cache. Não equivale a reconferência nominal individual pela API. A data de registro pode divergir da data da sessão.",
+  "coordinate_generation_allowed": false,
+  "records": [
+    {
+      "house": "camara",
+      "vote_id": "113716-267",
+      "legacy_label": "PEC 40/2003 (Reforma da Previdência do Setor Público)",
+      "legacy_date": "2003-08-27",
+      "cache_file": "camara_113716-267.json",
+      "cache_file_sha256": "ff40126d01ddf7f28fb4d7f3cca66179847d358db50ab1fe14454709d3c8f42e",
+      "recorded_http_sha256": "52a6b83ed3594b15da96d87affd42cc239fceb4987453fe783dbbb4ee62d44e6",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/113716-267/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 113716,
+      "recorded_vote_dates": [
+        "2003-08-27"
+      ],
+      "matter": "PEC 40/2003",
+      "voted_object": "Texto-base da reforma previdenciária dos servidores, segundo turno, ressalvados os destaques",
+      "object_type": "merit",
+      "session_date": "2003-08-27",
+      "official_source": "https://www.camara.leg.br/evento-legislativo/4793",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 357,
+        "Não": 123
+      },
+      "review_note": null,
+      "cached_row_count": 487,
+      "cached_vote_counts": {
+        "Abstenção": 6,
+        "Artigo 17": 1,
+        "Não": 123,
+        "Sim": 357
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "140375-143",
+      "legacy_label": "PL 2401/2003 (Lei de Biossegurança: Transgênicos e Células-Tronco)",
+      "legacy_date": "2005-03-02",
+      "cache_file": "camara_140375-143.json",
+      "cache_file_sha256": "06f59b370a2b404f140a07e7556a4165b35c73ab9209a0d119c3ecfa81a39024",
+      "recorded_http_sha256": "c422c1bc8e1b8efa8942bf125a681fa9d3a74c1c9d7d1623c5528ac4e5c015de",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/140375-143/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 140375,
+      "recorded_vote_dates": [
+        "2005-03-02"
+      ],
+      "matter": "PL 2401/2003",
+      "voted_object": "Substitutivo do Senado ao projeto de biossegurança",
+      "object_type": "substitute",
+      "session_date": "2005-03-02",
+      "official_source": "https://www.camara.leg.br/noticias/59942-camara-aprova-pl-da-biosseguranca/",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 352,
+        "Não": 60
+      },
+      "review_note": null,
+      "cached_row_count": 414,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 60,
+        "Sim": 352
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "330427-309",
+      "legacy_label": "PEC 89/2007 (Prorrogação da CPMF para a Saúde)",
+      "legacy_date": "2007-10-10",
+      "cache_file": "camara_330427-309.json",
+      "cache_file_sha256": "921dcf7b98887295ffa55edbdc154e9b9db0cf8a23b525928f3885f49198f023",
+      "recorded_http_sha256": "248748351dfa7b4569a5a6767213ff5d44bc2133546436919ae2450b20d07007",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/330427-309/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 330427,
+      "recorded_vote_dates": [
+        "2007-10-10"
+      ],
+      "matter": "PEC 558/2006",
+      "voted_object": "Art. 2º da PEC 558-C/2006, objeto de destaque",
+      "object_type": "highlight",
+      "session_date": "2007-10-10",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=330427",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 325,
+        "Não": 28
+      },
+      "review_note": "Não é votação geral da PEC 89/2007 nem da prorrogação da CPMF.",
+      "cached_row_count": 370,
+      "cached_vote_counts": {
+        "Abstenção": 2,
+        "Artigo 17": 1,
+        "Não": 28,
+        "Obstrução": 14,
+        "Sim": 325
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "21571-130",
+      "legacy_label": "PLP 518/2009 (Lei da Ficha Limpa)",
+      "legacy_date": "2010-05-05",
+      "cache_file": "camara_21571-130.json",
+      "cache_file_sha256": "3adf1f41659479ad2f37596bf41947904dd4da0ee4034fd42dbfb8098b1f1f83",
+      "recorded_http_sha256": "2eb2abaa2ba0ebad9f3b7e7c0b368a261e64cb147b07adbd4d46709e0742c74b",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/21571-130/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 21571,
+      "recorded_vote_dates": [
+        "2010-05-05"
+      ],
+      "matter": "PLP 168/1993",
+      "voted_object": "Destaque relativo ao trecho sobre a eleição e os oito anos subsequentes (Ficha Limpa; PLP 518/2009 apensado)",
+      "object_type": "highlight",
+      "session_date": "2010-05-05",
+      "official_source": "https://www.camara.leg.br/evento-legislativo/23744",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 362,
+        "Não": 41
+      },
+      "review_note": "Não é votação sobre exigência de decisão colegiada.",
+      "cached_row_count": 404,
+      "cached_vote_counts": {
+        "Artigo 17": 1,
+        "Não": 41,
+        "Sim": 362
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "17338-302",
+      "legacy_label": "PL 1876/1999 (Novo Código Florestal)",
+      "legacy_date": "2011-05-24",
+      "cache_file": "camara_17338-302.json",
+      "cache_file_sha256": "99f61b465c40419477edd9e13f6282265716e08b27578794ff3b17255fc29cc2",
+      "recorded_http_sha256": "281904b2182aefe8eb6c059508c93b4949a113ca18162eb4a7ec55b17667a501",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/17338-302/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 17338,
+      "recorded_vote_dates": [
+        "2011-05-24"
+      ],
+      "matter": "PL 1876/1999",
+      "voted_object": "Emenda substitutiva global 186 ao Código Florestal, ressalvados os destaques",
+      "object_type": "substitute",
+      "session_date": "2011-05-24",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=17338",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 410,
+        "Não": 63
+      },
+      "review_note": null,
+      "cached_row_count": 476,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 63,
+        "Obstrução": 1,
+        "Sim": 410
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "524645-71",
+      "legacy_label": "PL 2565/2011 (Royalties para Educação e Saúde)",
+      "legacy_date": "2012-11-06",
+      "cache_file": "camara_524645-71.json",
+      "cache_file_sha256": "625aaac2cfb3edf9b746717468c36bdd9eb3803b18d896aeefd7988696270308",
+      "recorded_http_sha256": "c7398618358ee8c28fac50fe77a16de81fe051663b45b086e1bb8cc64958ff1f",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/524645-71/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 524645,
+      "recorded_vote_dates": [
+        "2012-11-06"
+      ],
+      "matter": "PL 2565/2011",
+      "voted_object": "Projeto do Senado sobre distribuição de royalties do petróleo, ressalvados os destaques",
+      "object_type": "merit",
+      "session_date": "2012-11-06",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=524645",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 286,
+        "Não": 124
+      },
+      "review_note": "Não confundir redistribuição de royalties com vinculação obrigatória à educação e saúde.",
+      "cached_row_count": 411,
+      "cached_vote_counts": {
+        "Artigo 17": 1,
+        "Não": 124,
+        "Sim": 286
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "473496-83",
+      "legacy_label": "PEC 478/2010 (PEC das Domésticas)",
+      "legacy_date": "2012-12-04",
+      "cache_file": "camara_473496-83.json",
+      "cache_file_sha256": "d2e634f9dd5a0e1e22989a8c0434fb1dcecf0fd1b3936a5c27b2d3d098b2a3b2",
+      "recorded_http_sha256": "b2232f1882fd2a57533851c6397197e5342ac4f159187e35cb4948473397132e",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/473496-83/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 473496,
+      "recorded_vote_dates": [
+        "2012-12-04"
+      ],
+      "matter": "PEC 478/2010",
+      "voted_object": "Proposta sobre direitos das trabalhadoras domésticas, segundo turno",
+      "object_type": "merit",
+      "session_date": "2012-12-04",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=473496",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 347,
+        "Não": 2
+      },
+      "review_note": null,
+      "cached_row_count": 353,
+      "cached_vote_counts": {
+        "Abstenção": 2,
+        "Artigo 17": 1,
+        "Não": 2,
+        "Obstrução": 1,
+        "Sim": 347
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "14493-536",
+      "legacy_label": "PEC 171/1993 (Redução da Maioridade Penal)",
+      "legacy_date": "2015-08-19",
+      "cache_file": "camara_14493-536.json",
+      "cache_file_sha256": "22a98f2964bad9ffd0d5d5b9e35d5497eae1c6851aa22e52062a9fbd6cfdb125",
+      "recorded_http_sha256": "8a6e66fba43837f04b358b7cb2623b3e8c4a503e3579818e9eb7f23cc67fbc30",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/14493-536/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 14493,
+      "recorded_vote_dates": [
+        "2015-08-19"
+      ],
+      "matter": "PEC 171/1993",
+      "voted_object": "Redução da maioridade penal, segundo turno",
+      "object_type": "merit",
+      "session_date": "2015-08-19",
+      "official_source": "https://www.camara.leg.br/internet/ordemdodia/integras/1374565.htm",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 320,
+        "Não": 152
+      },
+      "review_note": null,
+      "cached_row_count": 474,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 152,
+        "Sim": 320
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2078295-198",
+      "legacy_label": "PL 4567/2016 (Abertura do Pré-Sal)",
+      "legacy_date": "2016-10-05",
+      "cache_file": "camara_2078295-198.json",
+      "cache_file_sha256": "0d3bc6d6384d6b0517ff076d5dc30fda638e57c4e40fa877fa6c9fb86dfadbb0",
+      "recorded_http_sha256": "09e5ad0df56a67b018cbc526c5c0effe22a3e9a1e7bc25c0477180b5c824e299",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2078295-198/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2078295,
+      "recorded_vote_dates": [],
+      "matter": null,
+      "voted_object": null,
+      "object_type": "unavailable",
+      "session_date": null,
+      "official_source": null,
+      "review_status": "empty_cache_quarantined",
+      "official_yes_no": null,
+      "review_note": "Cache sem registros nominais; matéria, objeto e data não confirmados para este identificador. Não tratar como ausência ou voto contrário.",
+      "cached_row_count": 0,
+      "cached_vote_counts": {}
+    },
+    {
+      "house": "camara",
+      "vote_id": "2088351-324",
+      "legacy_label": "PEC 241/2016 (Teto de Gastos Públicos)",
+      "legacy_date": "2016-10-25",
+      "cache_file": "camara_2088351-324.json",
+      "cache_file_sha256": "9e2dcbeeb89c6318fb954c942c428036523a1046f35ad8ee1e3555e4352cbdb9",
+      "recorded_http_sha256": "efef1e2f067b0be5e5fe06e6238c2f2df3a769efa64c1e0902d75fbe5fdaa512",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2088351-324/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2088351,
+      "recorded_vote_dates": [
+        "2016-10-25"
+      ],
+      "matter": "PEC 241/2016",
+      "voted_object": "Substitutivo sobre regime fiscal, segundo turno, ressalvados os destaques",
+      "object_type": "substitute",
+      "session_date": "2016-10-25",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2088351",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 359,
+        "Não": 116
+      },
+      "review_note": null,
+      "cached_row_count": 478,
+      "cached_vote_counts": {
+        "Abstenção": 2,
+        "Artigo 17": 1,
+        "Não": 116,
+        "Sim": 359
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "1594910-114",
+      "legacy_label": "PL 2516/2015 (Nova Lei de Migração)",
+      "legacy_date": "2016-12-06",
+      "cache_file": "camara_1594910-114.json",
+      "cache_file_sha256": "b81b3c20f121fffe5b7e7d9fed028b24eeba46b83c319f68521f88ae558307af",
+      "recorded_http_sha256": "c71eff69d5cb147978d1cfc13b814186c26d485563126ccb663ac2ffcc0b9d9b",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/1594910-114/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 1594910,
+      "recorded_vote_dates": [],
+      "matter": null,
+      "voted_object": null,
+      "object_type": "unavailable",
+      "session_date": null,
+      "official_source": null,
+      "review_status": "empty_cache_quarantined",
+      "official_yes_no": null,
+      "review_note": "Cache sem registros nominais; matéria, objeto e data não confirmados para este identificador. Não tratar como ausência ou voto contrário.",
+      "cached_row_count": 0,
+      "cached_vote_counts": {}
+    },
+    {
+      "house": "camara",
+      "vote_id": "2112490-66",
+      "legacy_label": "MPV 746/2016 (Reforma do Ensino Médio)",
+      "legacy_date": "2016-12-07",
+      "cache_file": "camara_2112490-66.json",
+      "cache_file_sha256": "666c5d645e5b3d9fac3b18cdf98a4c0bc69969ff5edd7571635f1668313805a5",
+      "recorded_http_sha256": "3f0fac642c3ef9bd1dc7c4d0e2326bc90aca6dabdc8dd0c8a776aeed5fb5645c",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2112490-66/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2112490,
+      "recorded_vote_dates": [
+        "2016-12-07"
+      ],
+      "matter": "MPV 746/2016",
+      "voted_object": "Texto-base do PLV 34/2016, reforma do ensino médio",
+      "object_type": "merit",
+      "session_date": "2016-12-07",
+      "official_source": "https://www.camara.leg.br/internet/votacao/mostraVotacao.asp?codCasa=1&ideVotacao=7333&indTipoSessao=E&indTipoSessaoLegislativa=O&numLegislatura=55&numSessao=325&numSessaoLegislativa=2&tipo=uf",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 263,
+        "Não": 106
+      },
+      "review_note": null,
+      "cached_row_count": 373,
+      "cached_vote_counts": {
+        "Abstenção": 3,
+        "Artigo 17": 1,
+        "Não": 106,
+        "Sim": 263
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "20794-133",
+      "legacy_label": "PL 4302/1998 (Terceirização em Atividade-Fim)",
+      "legacy_date": "2017-03-22",
+      "cache_file": "camara_20794-133.json",
+      "cache_file_sha256": "6976d79e7a11d6e7e977cd601c858e06beb7e416cb4d6a4bc0686700c5cdc401",
+      "recorded_http_sha256": "608f8d455a67f37fbb1714e02f5eee56b3c311a13a6a02abf151210e904fda5c",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/20794-133/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 20794,
+      "recorded_vote_dates": [
+        "2017-03-22"
+      ],
+      "matter": "PL 4302/1998",
+      "voted_object": "Substitutivo do Senado sobre terceirização",
+      "object_type": "substitute",
+      "session_date": "2017-03-22",
+      "official_source": "https://www.camara.leg.br/internet/votacao/mostraVotacao.asp?codCasa=1&ideVotacao=7431&indTipoSessao=E&indTipoSessaoLegislativa=O&numLegislatura=55&numSessao=43&numSessaoLegislativa=3&tipo=uf",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 232,
+        "Não": 188
+      },
+      "review_note": null,
+      "cached_row_count": 429,
+      "cached_vote_counts": {
+        "Abstenção": 8,
+        "Artigo 17": 1,
+        "Não": 188,
+        "Sim": 232
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2122076-348",
+      "legacy_label": "PL 6787/2016 (Reforma Trabalhista)",
+      "legacy_date": "2017-04-26",
+      "cache_file": "camara_2122076-348.json",
+      "cache_file_sha256": "2505cfc2c87c231d8ecfe8c3a86ff7ddb0893a28f7719a79516ed69c2231699c",
+      "recorded_http_sha256": "78e3810818ee169178310b5f86ed72acbc1aa43c70d2ebffdf8a6565fbef1048",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2122076-348/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2122076,
+      "recorded_vote_dates": [
+        "2017-04-26"
+      ],
+      "matter": "PL 6787/2016",
+      "voted_object": "Subemenda substitutiva global da reforma trabalhista, ressalvados os destaques",
+      "object_type": "substitute",
+      "session_date": "2017-04-26",
+      "official_source": "https://www.camara.leg.br/noticias/512649-plenario-aprova-texto-base-da-reforma-trabalhista-falta-votar-destaques",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 296,
+        "Não": 177
+      },
+      "review_note": null,
+      "cached_row_count": 474,
+      "cached_vote_counts": {
+        "Artigo 17": 1,
+        "Não": 177,
+        "Sim": 296
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2192459-786",
+      "legacy_label": "PEC 6/2019 (Reforma da Previdência)",
+      "legacy_date": "2019-08-06",
+      "cache_file": "camara_2192459-786.json",
+      "cache_file_sha256": "33cfed062b019157443df07f49f948f4560c27f06c43f82c1960448773ff61c4",
+      "recorded_http_sha256": "22e564b409ab7fbb8ea78b67a16503ae5185bef18a602a8b40a5d38a8a37bd27",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2192459-786/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2192459,
+      "recorded_vote_dates": [
+        "2019-08-07"
+      ],
+      "matter": "PEC 6/2019",
+      "voted_object": "Texto-base da reforma da Previdência, segundo turno",
+      "object_type": "merit",
+      "session_date": "2019-08-06",
+      "official_source": "https://www.camara.leg.br/noticias/567149-camara-aprova-texto-base-da-reforma-da-previdencia-em-2o-turno/",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 370,
+        "Não": 124
+      },
+      "review_note": "Sessão iniciada em 06/08, registros nominais em 07/08.",
+      "cached_row_count": 495,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Não": 124,
+        "Sim": 370
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2199763-58",
+      "legacy_label": "MPV 881/2019 (Declaração de Liberdade Econômica)",
+      "legacy_date": "2019-08-13",
+      "cache_file": "camara_2199763-58.json",
+      "cache_file_sha256": "5777b7e177c4c4c3127ac9d2869f4b09ef3bdd7328e14364e0b19df9c09cb620",
+      "recorded_http_sha256": "e062f6af531a12bdf845d8eaf98cd510f88dffa7ff5f1eed9b910bbeda033cbd",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2199763-58/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2199763,
+      "recorded_vote_dates": [
+        "2019-08-13"
+      ],
+      "matter": "MPV 881/2019",
+      "voted_object": "Emenda aglutinativa 1 (texto-base) sobre liberdade econômica",
+      "object_type": "substitute",
+      "session_date": "2019-08-13",
+      "official_source": "https://www.camara.leg.br/internet/votacao/mostraVotacao.asp?ideVotacao=9016",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 345,
+        "Não": 76
+      },
+      "review_note": null,
+      "cached_row_count": 423,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 76,
+        "Sim": 345
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2209381-100",
+      "legacy_label": "PL 3723/2019 (Estatuto do Desarmamento / CACs)",
+      "legacy_date": "2019-11-05",
+      "cache_file": "camara_2209381-100.json",
+      "cache_file_sha256": "857a1b3e44f40bc35ae727bb9d434b780049398d0ce85aac00ffd5faab80b937",
+      "recorded_http_sha256": "971800efd8ef37deba4ab0d266772718c807c1e7b1e10a52c0e3b7a7143bc4b2",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2209381-100/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2209381,
+      "recorded_vote_dates": [
+        "2019-11-05"
+      ],
+      "matter": "PL 3723/2019",
+      "voted_object": "Subemenda substitutiva global sobre armas e CACs",
+      "object_type": "substitute",
+      "session_date": "2019-11-05",
+      "official_source": "https://www.camara.leg.br/internet/votacao/mostraVotacao.asp?ideVotacao=9227",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 283,
+        "Não": 140
+      },
+      "review_note": null,
+      "cached_row_count": 426,
+      "cached_vote_counts": {
+        "Abstenção": 2,
+        "Artigo 17": 1,
+        "Não": 140,
+        "Sim": 283
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2207613-167",
+      "legacy_label": "PL 4162/2019 (Novo Marco Legal do Saneamento)",
+      "legacy_date": "2019-12-11",
+      "cache_file": "camara_2207613-167.json",
+      "cache_file_sha256": "ca0def311dd422ff1cdf311cbf5c4a228111ce0452bafcd0c92d43f8ed6d80e9",
+      "recorded_http_sha256": "2e9d2b3d193cb9f7450dbba53065f8805bbea78cd86fdaa8f555ef64c6a0f5a1",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2207613-167/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2207613,
+      "recorded_vote_dates": [
+        "2019-12-11"
+      ],
+      "matter": "PL 4162/2019",
+      "voted_object": "Projeto sobre marco do saneamento, ressalvados os destaques",
+      "object_type": "merit",
+      "session_date": "2019-12-11",
+      "official_source": "https://www.camara.leg.br/internet/votacao/mostraVotacao.asp?codCasa=1&ideVotacao=9315&indTipoSessao=E&indTipoSessaoLegislativa=O&numLegislatura=56&numSessao=414&numSessaoLegislativa=1&tipo=partido",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 276,
+        "Não": 124
+      },
+      "review_note": null,
+      "cached_row_count": 402,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 124,
+        "Sim": 276
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2265124-70",
+      "legacy_label": "PLP 19/2019 (Autonomia do Banco Central)",
+      "legacy_date": "2021-02-10",
+      "cache_file": "camara_2265124-70.json",
+      "cache_file_sha256": "0d9768e5d9ef5f1e4098e1d9835a3433a1a1bd6221d9369cadf63040f30685cd",
+      "recorded_http_sha256": "f2a57ec8c26030507d1870f1f8ccea1656240bba49c98b5d89f8a752a76fd2db",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2265124-70/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2265124,
+      "recorded_vote_dates": [
+        "2021-02-10"
+      ],
+      "matter": "PLP 19/2019",
+      "voted_object": "Projeto sobre autonomia do Banco Central, ressalvados os destaques",
+      "object_type": "merit",
+      "session_date": "2021-02-10",
+      "official_source": "https://www.camara.leg.br/evento-legislativo/60305",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 339,
+        "Não": 114
+      },
+      "review_note": null,
+      "cached_row_count": 455,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 114,
+        "Sim": 339
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "257161-337",
+      "legacy_label": "PL 3729/2004 / PL 2159/2021 (Lei Geral do Licenciamento Ambiental)",
+      "legacy_date": "2021-05-12",
+      "cache_file": "camara_257161-337.json",
+      "cache_file_sha256": "4e173050f5e96546601ec7033d414f231b6c5218e772953b993b2d85102cf36d",
+      "recorded_http_sha256": "47b219452bef143befaa4defbd8f8c1fa4470336b41ea6d8b49a7f64852c5f64",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/257161-337/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 257161,
+      "recorded_vote_dates": [
+        "2021-05-12",
+        "2021-05-13"
+      ],
+      "matter": "PL 3729/2004",
+      "voted_object": "Subemenda substitutiva global sobre licenciamento ambiental, ressalvados os destaques",
+      "object_type": "substitute",
+      "session_date": "2021-05-12",
+      "official_source": "https://www.camara.leg.br/evento-legislativo/61505",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 300,
+        "Não": 122
+      },
+      "review_note": "Registros em 12 e 13/05; PL 2159/2021 no Senado.",
+      "cached_row_count": 423,
+      "cached_vote_counts": {
+        "Artigo 17": 1,
+        "Não": 122,
+        "Sim": 300
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2270789-73",
+      "legacy_label": "MPV 1031/2021 (Desestatização da Eletrobras)",
+      "legacy_date": "2021-05-19",
+      "cache_file": "camara_2270789-73.json",
+      "cache_file_sha256": "f2c1357d8c16cc8bda0e6d47dbe1a8c2b9ca52fcc4c20ef5ed9500f13afd0490",
+      "recorded_http_sha256": "f15c20751a09fc4b3d82d07a552e3f6cef474435ac247d07b08b360c9b45ab75",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2270789-73/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2270789,
+      "recorded_vote_dates": [
+        "2021-05-19"
+      ],
+      "matter": "MPV 1031/2021",
+      "voted_object": "Texto-base sobre desestatização da Eletrobras",
+      "object_type": "merit",
+      "session_date": "2021-05-19",
+      "official_source": "https://www.camara.leg.br/noticias/761739-partidos-de-oposicao-fazem-obstrucao-a-mp-da-eletrobras-copia-copia-copia-copia",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 313,
+        "Não": 166
+      },
+      "review_note": null,
+      "cached_row_count": 485,
+      "cached_vote_counts": {
+        "Abstenção": 5,
+        "Artigo 17": 1,
+        "Não": 166,
+        "Sim": 313
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2270894-103",
+      "legacy_label": "PL 591/2021 (Desestatização dos Correios)",
+      "legacy_date": "2021-08-05",
+      "cache_file": "camara_2270894-103.json",
+      "cache_file_sha256": "db469a7d26ba68dd0b263263b4e6471cb92014a0d483e652edf37a3f7f8f749c",
+      "recorded_http_sha256": "b49e076f243b7dc67a29608d4161aa3df8f6d87e5648cd6a5d70fc97e6b6ff28",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2270894-103/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2270894,
+      "recorded_vote_dates": [
+        "2021-08-05"
+      ],
+      "matter": "PL 591/2021",
+      "voted_object": "Subemenda substitutiva sobre desestatização dos Correios",
+      "object_type": "substitute",
+      "session_date": "2021-08-05",
+      "official_source": "https://escriba.camara.leg.br/escriba-servicosweb/html/62549",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 286,
+        "Não": 173
+      },
+      "review_note": null,
+      "cached_row_count": 464,
+      "cached_vote_counts": {
+        "Abstenção": 2,
+        "Artigo 17": 3,
+        "Não": 173,
+        "Sim": 286
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2220292-229",
+      "legacy_label": "PEC 135/2019 (Voto Impresso Auditável)",
+      "legacy_date": "2021-08-10",
+      "cache_file": "camara_2220292-229.json",
+      "cache_file_sha256": "6d2975dc84f16639319d6ba3820a0f2e91a9a5490d404bef156431f8034fd067",
+      "recorded_http_sha256": "8ea49ac1fa12aa2fa8944c2d0b9918827432f9511c38a0a08e9df24efa3ef232",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2220292-229/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2220292,
+      "recorded_vote_dates": [
+        "2021-08-10"
+      ],
+      "matter": "PEC 135/2019",
+      "voted_object": "Proposta sobre voto impresso, primeiro turno; rejeitada por não atingir o quórum constitucional",
+      "object_type": "merit",
+      "session_date": "2021-08-10",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2220292",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 229,
+        "Não": 218
+      },
+      "review_note": null,
+      "cached_row_count": 449,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 218,
+        "Sim": 229
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "46249-319",
+      "legacy_label": "PL 6299/2002 (Nova Lei dos Pesticidas / Agrotóxicos)",
+      "legacy_date": "2022-02-09",
+      "cache_file": "camara_46249-319.json",
+      "cache_file_sha256": "85c01815a4408e9389a597cfd98e771e2a82b56af11472e8262026dd73f427d8",
+      "recorded_http_sha256": "9f3fd60d86eec6d9ba2d5ac4317e26cff050daf61b783ce5e41b3826f92bbb04",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/46249-319/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 46249,
+      "recorded_vote_dates": [
+        "2022-02-09"
+      ],
+      "matter": "PL 6299/2002",
+      "voted_object": "Destaque 9 relativo ao art. 4º do substitutivo sobre pesticidas; texto mantido",
+      "object_type": "highlight",
+      "session_date": "2022-02-09",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=46249",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 264,
+        "Não": 133
+      },
+      "review_note": "Não é votação do texto-base.",
+      "cached_row_count": 399,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 133,
+        "Sim": 264
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "534328-167",
+      "legacy_label": "PL 2401/2019 / PL 3179/2012 (Educação Domiciliar)",
+      "legacy_date": "2022-05-18",
+      "cache_file": "camara_534328-167.json",
+      "cache_file_sha256": "8870c73a07f606fb55d418cf80b8c9ea230d7b062c710c0852ee5fdebbdb427d",
+      "recorded_http_sha256": "718ccca1af9f262fe83d5525612bb9e898e38299f09d89dd2b125082c7176bad",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/534328-167/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 534328,
+      "recorded_vote_dates": [
+        "2022-05-18"
+      ],
+      "matter": "PL 3179/2012",
+      "voted_object": "Subemenda substitutiva global sobre educação domiciliar, ressalvados os destaques",
+      "object_type": "substitute",
+      "session_date": "2022-05-18",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 264,
+        "Não": 144
+      },
+      "review_note": "Renumeração PL 1338/2022; PL 2401/2019 apensado.",
+      "cached_row_count": 411,
+      "cached_vote_counts": {
+        "Abstenção": 2,
+        "Artigo 17": 1,
+        "Não": 144,
+        "Sim": 264
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2357053-47",
+      "legacy_label": "PLP 93/2023 (Novo Arcabouço Fiscal)",
+      "legacy_date": "2023-05-23",
+      "cache_file": "camara_2357053-47.json",
+      "cache_file_sha256": "9af366e8c63954cf7ca4f8cd18ead91168649d747c962af2fda8d753e1897a5f",
+      "recorded_http_sha256": "9fe97ec6961f27a40c0a8a3fdef248f8e114725b44a4320d86c6b4f9b12a5140",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2357053-47/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2357053,
+      "recorded_vote_dates": [
+        "2023-05-23"
+      ],
+      "matter": "PLP 93/2023",
+      "voted_object": "Texto-base do arcabouço fiscal",
+      "object_type": "merit",
+      "session_date": "2023-05-23",
+      "official_source": "https://www.camara.leg.br/noticias/964821-camara-aprova-texto-base-do-projeto-do-arcabouco-fiscal-votacao-prossegue-nesta-quarta-feira/",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 372,
+        "Não": 108
+      },
+      "review_note": null,
+      "cached_row_count": 481,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Não": 108,
+        "Sim": 372
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "345311-270",
+      "legacy_label": "PL 490/2007 (Marco Temporal das Terras Indígenas)",
+      "legacy_date": "2023-05-30",
+      "cache_file": "camara_345311-270.json",
+      "cache_file_sha256": "88e8516e97b082f8fe2d7be8e43d69f37b705440babf3e590d684112c44fa8ce",
+      "recorded_http_sha256": "24ac7261beec38de27d547ebfa83866c09548924fa811583ac826c06ce242ae4",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/345311-270/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 345311,
+      "recorded_vote_dates": [
+        "2023-05-30"
+      ],
+      "matter": "PL 490/2007",
+      "voted_object": "Subemenda substitutiva global sobre marco temporal, ressalvados os destaques",
+      "object_type": "substitute",
+      "session_date": "2023-05-30",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=345311",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 283,
+        "Não": 155
+      },
+      "review_note": null,
+      "cached_row_count": 440,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 155,
+        "Sim": 283
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2196833-373",
+      "legacy_label": "PEC 45/2019 (Reforma Tributária sobre o Consumo)",
+      "legacy_date": "2023-07-06",
+      "cache_file": "camara_2196833-373.json",
+      "cache_file_sha256": "6b8a45686362f5b0e266ca5dca0f2e91434a3e93578c4b47d18e53816262cb4f",
+      "recorded_http_sha256": "e40c698ab775611000e4d2a8d4a184bf0aba13744e4309da56004c1f6114525d",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2196833-373/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2196833,
+      "recorded_vote_dates": [
+        "2023-07-07"
+      ],
+      "matter": "PEC 45/2019",
+      "voted_object": "Reforma tributária sobre consumo, segundo turno",
+      "object_type": "merit",
+      "session_date": "2023-07-06",
+      "official_source": "https://www.camara.leg.br/internet/votacao/mostraVotacao.asp?ideVotacao=11541",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 375,
+        "Não": 113
+      },
+      "review_note": "Sessão de 06/07, registros em 07/07.",
+      "cached_row_count": 491,
+      "cached_vote_counts": {
+        "Abstenção": 3,
+        "Não": 113,
+        "Sim": 375
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2383287-43",
+      "legacy_label": "PL 4173/2023 (Tributação de Offshores e Fundos Exclusivos)",
+      "legacy_date": "2023-10-25",
+      "cache_file": "camara_2383287-43.json",
+      "cache_file_sha256": "2f79f8d8d85877cfe97deaaf692782325e52d8652aac0f066ba7eef6bd0e954b",
+      "recorded_http_sha256": "bf254883f809f545d173c45f37ffeebd52165df0d7025d10a8d32cdb9afdd54f",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2383287-43/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2383287,
+      "recorded_vote_dates": [
+        "2023-10-25"
+      ],
+      "matter": "PL 4173/2023",
+      "voted_object": "Subemenda substitutiva global sobre fundos e ativos no exterior, ressalvados os destaques",
+      "object_type": "substitute",
+      "session_date": "2023-10-25",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2383287",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 323,
+        "Não": 119
+      },
+      "review_note": null,
+      "cached_row_count": 444,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 119,
+        "Sim": 323
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2269745-73",
+      "legacy_label": "PL 327/2021 (Programa de Aceleração da Transição Energética)",
+      "legacy_date": "2024-03-19",
+      "cache_file": "camara_2269745-73.json",
+      "cache_file_sha256": "1980acc40a1b77a9f839279e0b7e97024a2d6e0e6d386c00c168c5b33c37819c",
+      "recorded_http_sha256": "cb111133f2834ab290189cf31165caca1da44355eb4c8caec4e847d659323bea",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2269745-73/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2269745,
+      "recorded_vote_dates": [],
+      "matter": null,
+      "voted_object": null,
+      "object_type": "unavailable",
+      "session_date": null,
+      "official_source": null,
+      "review_status": "empty_cache_quarantined",
+      "official_yes_no": null,
+      "review_note": "Cache sem registros nominais; matéria, objeto e data não confirmados para este identificador. Não tratar como ausência ou voto contrário.",
+      "cached_row_count": 0,
+      "cached_vote_counts": {}
+    },
+    {
+      "house": "camara",
+      "vote_id": "2400758-62",
+      "legacy_label": "PLP 233/2023 (Recriação do Seguro Obrigatório SPVAT)",
+      "legacy_date": "2024-04-09",
+      "cache_file": "camara_2400758-62.json",
+      "cache_file_sha256": "34dca6691c6ccfd7288d8b51fdea6a256f5a60c45deff58529d81098fc72d4fb",
+      "recorded_http_sha256": "005b7bd75050ff6f47f34ada7fba0e7e4d9bb440e54f84b9ded259e88c47f13f",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2400758-62/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2400758,
+      "recorded_vote_dates": [
+        "2024-04-09"
+      ],
+      "matter": "PLP 233/2023",
+      "voted_object": "Subemenda substitutiva global reformulada sobre SPVAT",
+      "object_type": "substitute",
+      "session_date": "2024-04-09",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400758",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 304,
+        "Não": 136
+      },
+      "review_note": null,
+      "cached_row_count": 441,
+      "cached_vote_counts": {
+        "Artigo 17": 1,
+        "Não": 136,
+        "Sim": 304
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2422697-75",
+      "legacy_label": "PL 914/2024 (Programa Mover e Tributação de Remessas Internacionais)",
+      "legacy_date": "2024-05-28",
+      "cache_file": "camara_2422697-75.json",
+      "cache_file_sha256": "53b0542b7464ebb4f047585139100ba8d4f30257bfe4c9054e5193f6bd9b9a1b",
+      "recorded_http_sha256": "3b188a3dca3ce51fda8f1f0ad7fdd7f20a4ba56e06a548315c9751d11a8562ce",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2422697-75/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2422697,
+      "recorded_vote_dates": [
+        "2024-05-28"
+      ],
+      "matter": "PL 914/2024",
+      "voted_object": "Destaque 18 relativo ao art. 29 do projeto Mover; texto mantido",
+      "object_type": "highlight",
+      "session_date": "2024-05-28",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2422697",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 280,
+        "Não": 121
+      },
+      "review_note": "Não é votação do texto-base nem prova de posição geral sobre tributos.",
+      "cached_row_count": 402,
+      "cached_vote_counts": {
+        "Artigo 17": 1,
+        "Não": 121,
+        "Sim": 280
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2216799-71",
+      "legacy_label": "PDL 523/2019 (Acordo de Salvaguardas Alcântara EUA)",
+      "legacy_date": "2019-10-22",
+      "cache_file": "camara_2216799-71.json",
+      "cache_file_sha256": "e87f7f78b0859b0b2d62eba1d8ee8cccb32bf7a82ebe8ac9ba3662d59d304e9b",
+      "recorded_http_sha256": "3a2bab13318b2ed4485586ea92f83a293a429ef7fef937c017cdc22c15f12eba",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2216799-71/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2216799,
+      "recorded_vote_dates": [
+        "2019-10-22"
+      ],
+      "matter": "PDL 523/2019",
+      "voted_object": "Projeto sobre acordo de salvaguardas tecnológicas de Alcântara, ressalvados os destaques",
+      "object_type": "merit",
+      "session_date": "2019-10-22",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216799",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 329,
+        "Não": 86
+      },
+      "review_note": null,
+      "cached_row_count": 417,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 86,
+        "Sim": 329
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "491963-8",
+      "legacy_label": "PDC 2600/2010 (Adesão da Venezuela ao Mercosul)",
+      "legacy_date": "2009-10-28",
+      "cache_file": "camara_491963-8.json",
+      "cache_file_sha256": "a7354d8287a125e74d9077481a664d1da0931f9ada980223d58d6443028fd460",
+      "recorded_http_sha256": "7da98e31ea67275f380b39ed94bec412fdd0ef410082b4e3fa23964a14b3d21a",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/491963-8/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 491963,
+      "recorded_vote_dates": [
+        "2011-04-06"
+      ],
+      "matter": "PDC 2600/2010",
+      "voted_object": "REQ 343/2011 de urgência para acordo financeiro Brasil–Paraguai relativo a Itaipu",
+      "object_type": "urgency",
+      "session_date": "2011-04-06",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=491963",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 336,
+        "Não": 24
+      },
+      "review_note": "Não é adesão da Venezuela ao Mercosul. Proposição principal: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=476031",
+      "cached_row_count": 413,
+      "cached_vote_counts": {
+        "Abstenção": 3,
+        "Artigo 17": 2,
+        "Não": 24,
+        "Obstrução": 48,
+        "Sim": 336
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2178170-53",
+      "legacy_label": "PL 10372/2018 (Pacote Anticrime)",
+      "legacy_date": "2019-12-04",
+      "cache_file": "camara_2178170-53.json",
+      "cache_file_sha256": "9e77d75dbed5e2d348abaaf19fca9bbafce35a0ef46faae3a16180bf027c25bc",
+      "recorded_http_sha256": "98acd7ca54d1cd7e1c85f334086a79070cdc559e879a899014fba66bcb4251d2",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2178170-53/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2178170,
+      "recorded_vote_dates": [
+        "2019-12-04"
+      ],
+      "matter": "PL 10372/2018",
+      "voted_object": "Substitutivo do pacote anticrime, ressalvado destaque",
+      "object_type": "substitute",
+      "session_date": "2019-12-04",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2178170",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 408,
+        "Não": 9
+      },
+      "review_note": null,
+      "cached_row_count": 421,
+      "cached_vote_counts": {
+        "Abstenção": 2,
+        "Artigo 17": 2,
+        "Não": 9,
+        "Sim": 408
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2324721-94",
+      "legacy_label": "PL 1366/2022 (Fim da Saída Temporária de Presos)",
+      "legacy_date": "2022-08-03",
+      "cache_file": "camara_2324721-94.json",
+      "cache_file_sha256": "43093a18f73b4e242a0efeac6707a049404363335eb9d5e2765a126f6331f416",
+      "recorded_http_sha256": "1b3c9d88bbc45e103691a21ab3dd2ae4f8db716d916078ef2ec711e2dfc06772",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2324721-94/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2324721,
+      "recorded_vote_dates": [
+        "2024-05-08"
+      ],
+      "matter": "PL 1366/2022",
+      "voted_object": "Projeto que exclui a silvicultura do rol de atividades potencialmente poluidoras",
+      "object_type": "merit",
+      "session_date": "2024-05-08",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324721",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 309,
+        "Não": 131
+      },
+      "review_note": "Não é matéria sobre saída temporária de presos.",
+      "cached_row_count": 443,
+      "cached_vote_counts": {
+        "Abstenção": 2,
+        "Artigo 17": 1,
+        "Não": 131,
+        "Sim": 309
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2310837-8",
+      "legacy_label": "PL 2630/2020 (Urgência da Regulação de Plataformas Digitais)",
+      "legacy_date": "2023-04-25",
+      "cache_file": "camara_2310837-8.json",
+      "cache_file_sha256": "58caa27050a181afda5843f87d35a513c8e4ca67ab0e2aa50a1e0715c14d89ea",
+      "recorded_http_sha256": "6dec7d566efbe3f3e07789ee071bec139e69d5aef5f61c96ad7829a05b428d02",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2310837-8/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2310837,
+      "recorded_vote_dates": [
+        "2023-04-25"
+      ],
+      "matter": "PL 2630/2020",
+      "voted_object": "REQ 2721/2021 de urgência para tramitação do projeto de regulação de plataformas",
+      "object_type": "urgency",
+      "session_date": "2023-04-25",
+      "official_source": "https://www.camara.leg.br/internet/votacao/mostraVotacao.asp?codCasa=1&ideVotacao=11409&indTipoSessao=E&indTipoSessaoLegislativa=O&numLegislatura=57&numSessao=55&numSessaoLegislativa=1&tipo=uf",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 238,
+        "Não": 192
+      },
+      "review_note": "Urgência não equivale a aprovação do mérito.",
+      "cached_row_count": 431,
+      "cached_vote_counts": {
+        "Artigo 17": 1,
+        "Não": 192,
+        "Sim": 238
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2275537-128",
+      "legacy_label": "PEC 5/2021 (Composição do CNMP)",
+      "legacy_date": "2021-10-20",
+      "cache_file": "camara_2275537-128.json",
+      "cache_file_sha256": "abadb4c57befe43efe52ba3c0aa454ee745678f7ae5b4fc99baa0b987122ae02",
+      "recorded_http_sha256": "7eb65af56704ebb7c170c8a86b7685fded860b52b524a1ea4e2c2caddd535b41",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2275537-128/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2275537,
+      "recorded_vote_dates": [
+        "2021-10-20"
+      ],
+      "matter": "PEC 5/2021",
+      "voted_object": "Substitutivo sobre composição do CNMP, primeiro turno; rejeitado por não atingir o quórum constitucional",
+      "object_type": "substitute",
+      "session_date": "2021-10-20",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2275537",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 297,
+        "Não": 182
+      },
+      "review_note": null,
+      "cached_row_count": 483,
+      "cached_vote_counts": {
+        "Abstenção": 4,
+        "Não": 182,
+        "Sim": 297
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2352476-171",
+      "legacy_label": "PEC 9/2023 (Anistia Partidária e Cotas)",
+      "legacy_date": "2024-07-11",
+      "cache_file": "camara_2352476-171.json",
+      "cache_file_sha256": "cb610db51cc9ea3e119cbeb6e0d59d7e9bbd9dcc6c236d4e0159cf4a7fefca54",
+      "recorded_http_sha256": "ddfa019ea3d564856457676e65591285194672eef2f6860437c75704862fb330",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2352476-171/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2352476,
+      "recorded_vote_dates": [
+        "2024-07-11"
+      ],
+      "matter": "PEC 9/2023",
+      "voted_object": "Destaque 5, segundo turno, sobre expressão relativa a circunscrições segundo interesses e estratégias partidárias; texto mantido",
+      "object_type": "highlight",
+      "session_date": "2024-07-11",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352476",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 379,
+        "Não": 23
+      },
+      "review_note": "Não é aprovação geral de anistia partidária.",
+      "cached_row_count": 404,
+      "cached_vote_counts": {
+        "Abstenção": 1,
+        "Artigo 17": 1,
+        "Não": 23,
+        "Sim": 379
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2351179-51",
+      "legacy_label": "PL 1085/2023 (Igualdade Salarial entre Mulheres e Homens)",
+      "legacy_date": "2023-05-04",
+      "cache_file": "camara_2351179-51.json",
+      "cache_file_sha256": "cf4a3dc48e4a7ecdafd5c6d74dc76e4e6ec1ed4353ce620c732cebf24699aa34",
+      "recorded_http_sha256": "f2d79942fac58f288ccc460736013c63b1a614d193ab074603a0f70db2b07f78",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2351179-51/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2351179,
+      "recorded_vote_dates": [
+        "2023-05-04"
+      ],
+      "matter": "PL 1085/2023",
+      "voted_object": "Subemenda substitutiva global sobre igualdade salarial, ressalvados os destaques",
+      "object_type": "substitute",
+      "session_date": "2023-05-04",
+      "official_source": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351179",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 325,
+        "Não": 36
+      },
+      "review_note": null,
+      "cached_row_count": 365,
+      "cached_vote_counts": {
+        "Abstenção": 3,
+        "Artigo 17": 1,
+        "Não": 36,
+        "Sim": 325
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2317648-72",
+      "legacy_label": "PLP 18/2022 (Teto ICMS Combustíveis e Energia)",
+      "legacy_date": "2022-05-25",
+      "cache_file": "camara_2317648-72.json",
+      "cache_file_sha256": "bc82bf30ddb50e1b3e3d15135ddde8ca944adecc39736ac7d45a16f7b84baba2",
+      "recorded_http_sha256": "68733e8b14b4875b301fd91a82b5458fe9d75bfbbfff00a0379711b9cf7f3526",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2317648-72/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2317648,
+      "recorded_vote_dates": [
+        "2022-06-15"
+      ],
+      "matter": "PLP 18/2022",
+      "voted_object": "Emendas do Senado com parecer favorável, ressalvados os destaques, na matéria de ICMS",
+      "object_type": "amendments",
+      "session_date": "2022-06-15",
+      "official_source": "https://www.camara.leg.br/evento-legislativo/65783",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 307,
+        "Não": 1
+      },
+      "review_note": "Não é o texto-base votado em maio.",
+      "cached_row_count": 309,
+      "cached_vote_counts": {
+        "Artigo 17": 1,
+        "Não": 1,
+        "Sim": 307
+      }
+    },
+    {
+      "house": "camara",
+      "vote_id": "2351506-104",
+      "legacy_label": "PEC 5/2023 (Imunidade Tributária Religiosa)",
+      "legacy_date": "2024-05-28",
+      "cache_file": "camara_2351506-104.json",
+      "cache_file_sha256": "cdd7066235420d6f51dd2e04294f2b6045f330f1781c3ac36060e6cc276b271a",
+      "recorded_http_sha256": "b5212b6cbd4d448758e162cb49f675cb3703a785bfbc6acf144f2a502e778c7d",
+      "request_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2351506-104/votos",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "endpoint_proposition_id": 2351506,
+      "recorded_vote_dates": [
+        "2026-05-28"
+      ],
+      "matter": "PEC 5/2023",
+      "voted_object": "Emenda aglutinativa substitutiva 3 sobre imunidade tributária religiosa, primeiro turno, ressalvados os destaques",
+      "object_type": "substitute",
+      "session_date": "2026-05-28",
+      "official_source": "https://www.camara.leg.br/evento-legislativo/82342",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 385,
+        "Não": 93
+      },
+      "review_note": "Ano anterior registrado incorretamente como 2024.",
+      "cached_row_count": 486,
+      "cached_vote_counts": {
+        "Abstenção": 7,
+        "Artigo 17": 1,
+        "Não": 93,
+        "Sim": 385
+      }
+    },
+    {
+      "house": "senado",
+      "vote_id": "5726",
+      "legacy_label": "PLC 38/2017 (Reforma Trabalhista)",
+      "legacy_date": "2017-07-11",
+      "cache_file": "senado_2017-07-11_5726.json",
+      "cache_file_sha256": "57d8a64314c9cb591326ea6d7cf62b47bff2a8dd43bfbb475f8e6e318727ac5c",
+      "recorded_http_sha256": "8fd337b889b41c29d30758b583e514092ba03dd85bd7fc56931612c036a3b175",
+      "request_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2017-07-11&dataFim=2017-07-12",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "matter_id": 129049,
+      "session_id": 44809,
+      "matter": "PLC 38/2017",
+      "voted_object": "Projeto da reforma trabalhista",
+      "object_type": "merit",
+      "session_date": "2017-07-11",
+      "legislative_record_date": "2017-07-11",
+      "recorded_vote_dates": [],
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/129049/votacoes",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 50,
+        "Não": 26
+      },
+      "review_note": null,
+      "cached_row_count": 81,
+      "cached_vote_counts": {
+        "AP": 1,
+        "Abstenção": 1,
+        "LS": 1,
+        "Não": 26,
+        "P-NRV": 1,
+        "Presidente (art. 51 RISF)": 1,
+        "Sim": 50
+      }
+    },
+    {
+      "house": "senado",
+      "vote_id": "6046",
+      "legacy_label": "PEC 6/2019 (Reforma da Previdência — 2º Turno)",
+      "legacy_date": "2019-10-22",
+      "cache_file": "senado_2019-10-22_6046.json",
+      "cache_file_sha256": "5991deb2b8f5796fc28a3d26a985de5ad3df4d67d8a7ffae840e52996366c093",
+      "recorded_http_sha256": "929bac7c40003408c4dfa731ff39625a9a708129186f6c19927d69d34d42adca",
+      "request_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2019-10-22&dataFim=2019-10-23",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "matter_id": 137999,
+      "session_id": 136321,
+      "matter": "PEC 6/2019",
+      "voted_object": "Reforma da Previdência, segundo turno, ressalvados os destaques",
+      "object_type": "merit",
+      "session_date": "2019-10-22",
+      "legislative_record_date": "2019-10-22",
+      "recorded_vote_dates": [],
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137999/votacoes",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 60,
+        "Não": 19
+      },
+      "review_note": null,
+      "cached_row_count": 81,
+      "cached_vote_counts": {
+        "MIS": 1,
+        "Não": 19,
+        "Presidente (art. 51 RISF)": 1,
+        "Sim": 60
+      }
+    },
+    {
+      "house": "senado",
+      "vote_id": "6144",
+      "legacy_label": "PL 4162/2019 (Novo Marco Legal do Saneamento)",
+      "legacy_date": "2020-06-24",
+      "cache_file": "senado_2020-06-24_6144.json",
+      "cache_file_sha256": "02bfee8e48908daf13e89677094a0bfa3dca70444ea9eddd4b89cc57387960ce",
+      "recorded_http_sha256": "296d5feabc816f1376ab0d55bdb85958fb0010a69b75ac9bc46d88bb3ace3699",
+      "request_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2020-06-24&dataFim=2020-06-25",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "matter_id": 140534,
+      "session_id": 181019,
+      "matter": "PL 4162/2019",
+      "voted_object": "Projeto do marco do saneamento, nos termos do parecer",
+      "object_type": "merit",
+      "session_date": "2020-06-24",
+      "legislative_record_date": "2020-06-24",
+      "recorded_vote_dates": [],
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/140534/votacoes",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 65,
+        "Não": 13
+      },
+      "review_note": null,
+      "cached_row_count": 81,
+      "cached_vote_counts": {
+        "AP": 1,
+        "LS": 1,
+        "Não": 13,
+        "Presidente (art. 51 RISF)": 1,
+        "Sim": 65
+      }
+    },
+    {
+      "house": "senado",
+      "vote_id": "6248",
+      "legacy_label": "PLP 19/2019 (Autonomia do Banco Central)",
+      "legacy_date": "2020-11-03",
+      "cache_file": "senado_2020-11-03_6248.json",
+      "cache_file_sha256": "d3594aa265d95107f32a6f29524c6029de50d33e51fc73472771fe0a55d9ba87",
+      "recorded_http_sha256": "5be53d0b5632ce28b12529981154592671f9805e7c7e796eb672a45fc407f86f",
+      "request_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2020-11-03&dataFim=2020-11-04",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "matter_id": 135147,
+      "session_id": 199976,
+      "matter": "PLP 19/2019",
+      "voted_object": "Emenda 18-PLEN (substitutivo) sobre autonomia do Banco Central, ressalvado o destaque",
+      "object_type": "substitute",
+      "session_date": "2020-11-03",
+      "legislative_record_date": "2020-11-03",
+      "recorded_vote_dates": [],
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/135147/votacoes",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 56,
+        "Não": 12
+      },
+      "review_note": null,
+      "cached_row_count": 80,
+      "cached_vote_counts": {
+        "AP": 7,
+        "Não": 12,
+        "P-NRV": 4,
+        "Presidente (art. 51 RISF)": 1,
+        "Sim": 56
+      }
+    },
+    {
+      "house": "senado",
+      "vote_id": "6377",
+      "legacy_label": "MPV 1031/2021 (Desestatização da Eletrobras)",
+      "legacy_date": "2021-06-17",
+      "cache_file": "senado_2021-06-16_6377.json",
+      "cache_file_sha256": "0830972a33a3ba39af45557656f06c9bfbf53425eda467f00a8da5cae1ed6052",
+      "recorded_http_sha256": "cefd6d332114855f893e2d2cb081868cc2a2e24b25450506b410bc7bcf9d2ded",
+      "request_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2021-06-16&dataFim=2021-06-18",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "matter_id": 146740,
+      "session_id": 234933,
+      "matter": "MPV 1031/2021",
+      "voted_object": "Mérito do projeto de lei de conversão sobre Eletrobras, com emendas, ressalvados os destaques",
+      "object_type": "merit",
+      "session_date": "2021-06-16",
+      "legislative_record_date": "2021-06-17",
+      "recorded_vote_dates": [],
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/146740/votacoes",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 42,
+        "Não": 37
+      },
+      "review_note": "Continuação da sessão iniciada em 16/06; informe legislativo de 17/06.",
+      "cached_row_count": 81,
+      "cached_vote_counts": {
+        "NCom": 1,
+        "Não": 37,
+        "Presidente (art. 51 RISF)": 1,
+        "Sim": 42
+      }
+    },
+    {
+      "house": "senado",
+      "vote_id": "6714",
+      "legacy_label": "PLP 93/2023 (Novo Arcabouço Fiscal)",
+      "legacy_date": "2023-06-21",
+      "cache_file": "senado_2023-06-21_6714.json",
+      "cache_file_sha256": "f90931d872db788d99b819994d885e6f7d574f123a697a231f68e38930899f65",
+      "recorded_http_sha256": "2baab999176c4a84209afe84107eeb24129f6de5d36c723432b055311286c42f",
+      "request_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2023-06-21&dataFim=2023-06-22",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "matter_id": 157826,
+      "session_id": 342138,
+      "matter": "PLP 93/2023",
+      "voted_object": "Projeto do arcabouço fiscal e emendas, nos termos do parecer, ressalvados os destaques",
+      "object_type": "merit",
+      "session_date": "2023-06-21",
+      "legislative_record_date": "2023-06-21",
+      "recorded_vote_dates": [],
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157826/votacoes",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 57,
+        "Não": 17
+      },
+      "review_note": "A descrição oficial da votação traz PLP 39/2023, mas a identificação da matéria, o informe e a tramitação apontam PLP 93/2023.",
+      "cached_row_count": 81,
+      "cached_vote_counts": {
+        "LS": 3,
+        "MIS": 1,
+        "Não": 17,
+        "P-NRV": 2,
+        "Presidente (art. 51 RISF)": 1,
+        "Sim": 57
+      }
+    },
+    {
+      "house": "senado",
+      "vote_id": "6756",
+      "legacy_label": "PL 2903/2023 (Marco Temporal das Terras Indígenas)",
+      "legacy_date": "2023-09-27",
+      "cache_file": "senado_2023-09-27_6756.json",
+      "cache_file_sha256": "9e03f7b63cbeb503729b2dd3e9152579fe07e91765a09d213a58259c69376901",
+      "recorded_http_sha256": "ce09eeddc8b3253c032f1ece6ef4df9dd5c43c7b663e17d35920798eb3165f32",
+      "request_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2023-09-27&dataFim=2023-09-28",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "matter_id": 157888,
+      "session_id": 359754,
+      "matter": "PL 2903/2023",
+      "voted_object": "Projeto sobre marco temporal, nos termos do parecer, ressalvados os destaques",
+      "object_type": "merit",
+      "session_date": "2023-09-27",
+      "legislative_record_date": "2023-09-27",
+      "recorded_vote_dates": [],
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157888/votacoes",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 43,
+        "Não": 21
+      },
+      "review_note": null,
+      "cached_row_count": 81,
+      "cached_vote_counts": {
+        "AP": 6,
+        "LS": 3,
+        "MIS": 6,
+        "Não": 21,
+        "P-NRV": 1,
+        "Presidente (art. 51 RISF)": 1,
+        "Sim": 43
+      }
+    },
+    {
+      "house": "senado",
+      "vote_id": "6773",
+      "legacy_label": "PEC 45/2019 (Reforma Tributária sobre o Consumo)",
+      "legacy_date": "2023-11-08",
+      "cache_file": "senado_2023-11-08_6773.json",
+      "cache_file_sha256": "47b276f573e93653ae1dac0b3973aab522d9f685793f00d38cef1ff115add10d",
+      "recorded_http_sha256": "57bd919459c0b51846642082d4238d1023330b22252c7d2a9722c8e192253e07",
+      "request_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2023-11-08&dataFim=2023-11-09",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "matter_id": 158930,
+      "session_id": 368878,
+      "matter": "PEC 45/2019",
+      "voted_object": "Emenda 803 (substitutivo) e emendas e subemendas de plenário, primeiro turno, ressalvados os destaques",
+      "object_type": "substitute",
+      "session_date": "2023-11-08",
+      "legislative_record_date": "2023-11-08",
+      "recorded_vote_dates": [],
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158930/votacoes",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 53,
+        "Não": 24
+      },
+      "review_note": "O segundo turno tem o mesmo placar; objeto identificado pelo código de sessão-votação e descrição no cache, não apenas pelo placar.",
+      "cached_row_count": 81,
+      "cached_vote_counts": {
+        "AP": 3,
+        "Não": 24,
+        "Presidente (art. 51 RISF)": 1,
+        "Sim": 53
+      }
+    },
+    {
+      "house": "senado",
+      "vote_id": "6818",
+      "legacy_label": "PL 2253/2022 (Restrição da Saída Temporária de Presos)",
+      "legacy_date": "2024-02-20",
+      "cache_file": "senado_2024-02-20_6818.json",
+      "cache_file_sha256": "42898c9ea7dd31e5f84247f22cce5364b3e01774bc43fc651f94be166bb9d901",
+      "recorded_http_sha256": "3fabcbf2d2b6455f6c2abe650adebac44c6134a5f21f5b51052fac6867db48df",
+      "request_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2024-02-20&dataFim=2024-02-21",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "matter_id": 154451,
+      "session_id": 384251,
+      "matter": "PL 2253/2022",
+      "voted_object": "Projeto sobre saída temporária, nos termos do parecer, ressalvados os destaques",
+      "object_type": "merit",
+      "session_date": "2024-02-20",
+      "legislative_record_date": "2024-02-20",
+      "recorded_vote_dates": [],
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154451/votacoes",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 62,
+        "Não": 2
+      },
+      "review_note": null,
+      "cached_row_count": 81,
+      "cached_vote_counts": {
+        "AP": 4,
+        "Abstenção": 1,
+        "LS": 4,
+        "MIS": 1,
+        "NCom": 1,
+        "Não": 2,
+        "P-NRV": 5,
+        "Presidente (art. 51 RISF)": 1,
+        "Sim": 62
+      }
+    },
+    {
+      "house": "senado",
+      "vote_id": "6824",
+      "legacy_label": "PEC 45/2023 (Criminalização Constitucional de Drogas)",
+      "legacy_date": "2024-04-16",
+      "cache_file": "senado_2024-04-16_6824.json",
+      "cache_file_sha256": "04d96554e769b73d4a14c7913fccc428bd1d17f6bc4ef5d17967284091e78d28",
+      "recorded_http_sha256": "bc79da8099697a78f87ec40b8bae61c5b8891c18807c5d2046d3a2438226a262",
+      "request_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2024-04-16&dataFim=2024-04-17",
+      "individual_votes_verified_online": false,
+      "coordinate_generation_allowed": false,
+      "matter_id": 160011,
+      "session_id": 394860,
+      "matter": "PEC 45/2023",
+      "voted_object": "Proposta sobre criminalização de drogas, nos termos do parecer, primeiro turno",
+      "object_type": "merit",
+      "session_date": "2024-04-16",
+      "legislative_record_date": "2024-04-16",
+      "recorded_vote_dates": [],
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/160011/votacoes",
+      "review_status": "aggregate_corroborated",
+      "official_yes_no": {
+        "Sim": 53,
+        "Não": 9
+      },
+      "review_note": null,
+      "cached_row_count": 81,
+      "cached_vote_counts": {
+        "AP": 8,
+        "LS": 2,
+        "MIS": 7,
+        "Não": 9,
+        "P-NRV": 1,
+        "Presidente (art. 51 RISF)": 1,
+        "Sim": 53
+      }
+    }
+  ]
+}

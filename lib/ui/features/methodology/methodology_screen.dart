@@ -60,6 +60,8 @@ class MethodologyScreen extends StatelessWidget {
           const SizedBox(height: 18),
           const Eyebrow('Parâmetros nos eixos (μ e tolerância σ)'),
           const SizedBox(height: 10),
+          if (current.axes.isEmpty && current.triangles.isEmpty)
+            const Text('Sem coordenadas validadas. Consulte a revisão qualitativa e os limites na ficha do Atlas.'),
           for (final axis in data.twelveAxes.axes)
             if (current.axes[axis.id] != null)
               Padding(

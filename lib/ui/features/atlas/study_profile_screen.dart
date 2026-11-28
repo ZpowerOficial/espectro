@@ -89,6 +89,10 @@ class _StudyProfileScreenState extends State<StudyProfileScreen> {
     final s = catalog.find(widget.subjectKey);
     final basis = s?.current?.editorialBasis ?? s?.entry?.editorialBasis;
     final shard = basis?.dossierShard;
+    if (basis?.evidenceTier == 'tier2_institutional_record' &&
+        s?.coveredDimensions == 0) {
+      return;
+    }
     if (shard == null || basis == null || _loadedForKey == widget.subjectKey) {
       return;
     }
@@ -136,7 +140,7 @@ class _StudyProfileScreenState extends State<StudyProfileScreen> {
           ),
         );
       }
-      final nearest = catalog.related(s, limit: catalog.subjects.length);
+      final nearest = catalog.relatedForProfile(s);
       final seenRelations = <String>{};
       final documented = relationsForStudy(s.key)
           .where(
@@ -158,6 +162,9 @@ class _StudyProfileScreenState extends State<StudyProfileScreen> {
       final basis = (_loadedForKey == s.key && _shardEvidence.isNotEmpty)
           ? rawBasis?.withDimensionEvidence(_shardEvidence)
           : rawBasis;
+      final documentaryOnly =
+          basis?.evidenceTier == 'tier2_institutional_record' &&
+          s.coveredDimensions == 0;
       final normalizedSubjectName = s.normalizedName;
       final normalizedSubjectSubtitle = StudyCatalog.normalize(s.subtitle);
       final authoredBooks = s.kind == 'personality'
@@ -503,7 +510,9 @@ class _StudyProfileScreenState extends State<StudyProfileScreen> {
                 ],
                 _heading(
                   context,
-                  s.kind == 'current'
+                  documentaryOnly
+                      ? 'Registros nominais do painel'
+                      : s.kind == 'current'
                       ? 'Princípios e propostas'
                       : 'Pontos para investigar',
                 ),
@@ -583,149 +592,174 @@ class _StudyProfileScreenState extends State<StudyProfileScreen> {
                 ),
               ]),
               _page([
-                const EditorialHeading(
-                  eyebrow: 'POSIÇÕES DO PERFIL',
-                  title: 'Doze eixos.\nMais de uma leitura.',
-                  description: '−1 e +1 são os polos da escala. O centro não significa ausência de dados.',
-                ),
-                const SizedBox(height: 14),
-                if (s.record == null)
-                  Text(
-                    basis?.evidenceTier == 'tier2_institutional_record'
-                        ? '${basis!.dimensionEvidence.values.where((e) => e.isInstitutionalVote).length}/18 dimensões observadas em votações nominais / atos oficiais. Dimensões sem votação nominal permanecem ausentes.'
-                        : (basis?.evidenceTier ==
-                                  'tier3_preliminary_curation' &&
-                              (basis?.dimensionEvidence.values
-                                          .where((e) => e.hasDocumentedBasis)
-                                          .length ??
-                                      0) ==
-                                  0)
-                        ? '${basis!.evidenceTierBadge}: coordenadas estimadas em acervo de referência institucional; revisão por trecho pendente.'
-                        : '${basis?.dimensionEvidence.values.where((e) => e.hasPrimarySupport).length ?? 0}/18 dimensões com leitura primária direta; ${basis?.dimensionEvidence.values.where((e) => e.isReconstructed).length ?? 0}/18 com reconstrução editorial documentada; ${basis?.dimensionEvidence.values.where((e) => e.isSynthesis).length ?? 0}/18 com síntese editorial ancorada em fonte registrada. Consulte as respostas e ressalvas em cada dimensão.',
-                    style: TextStyle(color: p.inkSoft, fontSize: 12),
+                if (documentaryOnly) ...[
+                  const EditorialHeading(
+                    eyebrow: 'REGISTRO DOCUMENTAL',
+                    title: 'Coordenadas suspensas',
+                    description:
+                        'Os votos do painel não foram convertidos em eixos, tríades ou espectro. Não há base dimensional aprovada para uma comparação.',
                   ),
-                const SizedBox(height: 24),
-                for (final axis in vm.data.twelveAxes.axes)
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 12),
-                    child: SectionCard(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          StudyAxisRow(
-                            axisId: axis.id,
-                            label: axis.label,
-                            left: axis.leftPole,
-                            right: axis.rightPole,
-                            leftColor: axis.leftColor,
-                            rightColor: axis.rightColor,
-                            values: [(s.name, s.displayAxes[axis.id])],
-                            seriesPhotos: [s.photoUrl],
-                            note:
-                                s.current?.axes[axis.id]?.note ??
-                                s.entry?.coordinateNotes[axis.id],
-                          ),
-                          _DimensionEvidenceView(
-                            basis: basis,
-                            dimension: 'axis:${axis.id}',
-                            native: s.record != null,
-                          ),
-                        ],
+                  const SizedBox(height: 14),
+                  const Text(
+                    'Consulte os registros nominais em Visão geral e suas fontes em Fontes e limites. 0/18 dimensões parametrizadas não significa posição neutra.',
+                  ),
+                ] else ...[
+                  const EditorialHeading(
+                    eyebrow: 'POSIÇÕES DO PERFIL',
+                    title: 'Doze eixos.\nMais de uma leitura.',
+                    description: '−1 e +1 são os polos da escala. O centro não significa ausência de dados.',
+                  ),
+                  const SizedBox(height: 14),
+                  if (s.current != null && basis?.nativeMatchingEligible == false && s.coveredDimensions == 0)
+                    const Text(
+                      'Revisão qualitativa disponível. Nenhuma coordenada ativa; 0/18 não significa neutralidade. A ficha não entra nos resultados numéricos.',
+                    )
+                  else if (s.current != null && basis?.coordinateReviewPending == true)
+                    const Text(
+                      'Referências ideológicas em revisão. Coordenadas editoriais provisórias.',
+                    ),
+                  if (s.record == null)
+                    Text(
+                      s.current != null && basis?.nativeMatchingEligible == false && s.coveredDimensions == 0
+                          ? '${basis!.dimensionEvidence.values.where((e) => e.isQualitativeReview).length}/18 dimensões com revisão qualitativa; ${basis.dimensionEvidence.values.where((e) => e.status == 'insufficient').length}/18 com lacuna documental no recorte. Sem tradução numérica validada.'
+                          : basis?.evidenceTier == 'tier2_institutional_record'
+                          ? '${basis!.dimensionEvidence.values.where((e) => e.isInstitutionalVote).length}/18 dimensões observadas em votações nominais / atos oficiais. Dimensões sem votação nominal permanecem ausentes.'
+                          : (basis?.evidenceTier ==
+                                    'tier3_preliminary_curation' &&
+                                (basis?.dimensionEvidence.values
+                                            .where((e) => e.hasDocumentedBasis)
+                                            .length ??
+                                        0) ==
+                                    0)
+                          ? '${basis!.evidenceTierBadge}: coordenadas estimadas em acervo de referência institucional; revisão por trecho pendente.'
+                          : '${basis?.dimensionEvidence.values.where((e) => e.hasPrimarySupport).length ?? 0}/18 dimensões com leitura primária direta; ${basis?.dimensionEvidence.values.where((e) => e.isReconstructed).length ?? 0}/18 com reconstrução editorial documentada; ${basis?.dimensionEvidence.values.where((e) => e.isSynthesis).length ?? 0}/18 com síntese editorial ancorada em fonte registrada. Consulte as respostas e ressalvas em cada dimensão.',
+                      style: TextStyle(color: p.inkSoft, fontSize: 12),
+                    ),
+                  const SizedBox(height: 24),
+                  for (final axis in vm.data.twelveAxes.axes)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 12),
+                      child: SectionCard(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            StudyAxisRow(
+                              axisId: axis.id,
+                              label: axis.label,
+                              left: axis.leftPole,
+                              right: axis.rightPole,
+                              leftColor: axis.leftColor,
+                              rightColor: axis.rightColor,
+                              values: [(s.name, s.displayAxes[axis.id])],
+                              seriesPhotos: [s.photoUrl],
+                              note:
+                                  s.current?.axes[axis.id]?.note ??
+                                  s.entry?.coordinateNotes[axis.id],
+                            ),
+                            _DimensionEvidenceView(
+                              basis: basis,
+                              dimension: 'axis:${axis.id}',
+                              native: s.record != null,
+                            ),
+                          ],
+                        ),
                       ),
                     ),
+                  const SizedBox(height: 22),
+                  _heading(context, 'Seis tríades de valores'),
+                  Text(
+                    s.current != null && basis?.nativeMatchingEligible == false && s.coveredDimensions == 0
+                        ? 'Os três vértices de cada tríade foram examinados qualitativamente. Não há composição atribuída.'
+                        : s.record == null
+                        ? 'Composições editoriais provisórias. A existência de um ponto não equivale a uma medição do autor; consulte a base documental abaixo de cada triângulo.'
+                        : 'Composições obtidas das respostas locais, conforme a cobertura disponível.',
                   ),
-                const SizedBox(height: 22),
-                _heading(context, 'Seis tríades de valores'),
-                Text(
-                  s.record == null
-                      ? 'Composições editoriais provisórias. A existência de um ponto não equivale a uma medição do autor; consulte a base documental abaixo de cada triângulo.'
-                      : 'Composições obtidas das respostas locais, conforme a cobertura disponível.',
-                ),
-                const Text(
-                  'Composição relativa de três valores. Somar 100% não implica apoio absoluto; no relatório pessoal a intensidade e a incerteza são apresentadas separadamente.',
-                ),
-                const SizedBox(height: 16),
-                for (final triad in vm.data.sixTriangles.categories)
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 14),
-                    child: SectionCard(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Row(
-                            children: [
-                              Icon(
-                                AxisColors.triadIconFor(triad.id),
-                                size: 17,
-                                color: AxisColors.readableInk(
-                                  p.triadColor(triad.id),
-                                  isDark: p.isDark,
-                                ),
-                              ),
-                              const SizedBox(width: 8),
-                              Expanded(
-                                child: Text(
-                                  triad.label,
-                                  style: Theme.of(context).textTheme.titleMedium,
-                                ),
-                              ),
-                              Container(
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 7,
-                                  vertical: 2,
-                                ),
-                                decoration: BoxDecoration(
-                                  color: p
-                                      .triadColor(triad.id)
-                                      .withValues(alpha: p.isDark ? 0.16 : 0.10),
-                                  borderRadius: BorderRadius.circular(6),
-                                  border: Border.all(
-                                    color: p
-                                        .triadColor(triad.id)
-                                        .withValues(alpha: 0.38),
+                  const Text(
+                    'Composição relativa de três valores. Somar 100% não implica apoio absoluto; no relatório pessoal a intensidade e a incerteza são apresentadas separadamente.',
+                  ),
+                  const SizedBox(height: 16),
+                  for (final triad in vm.data.sixTriangles.categories)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 14),
+                      child: SectionCard(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Row(
+                              children: [
+                                Icon(
+                                  AxisColors.triadIconFor(triad.id),
+                                  size: 17,
+                                  color: AxisColors.readableInk(
+                                    p.triadColor(triad.id),
+                                    isDark: p.isDark,
                                   ),
                                 ),
-                                child: Text(
-                                  '△ Tríade',
-                                  style: TextStyle(
-                                    fontFamily: 'IBMPlexSans',
-                                    fontSize: 10.5,
-                                    fontWeight: FontWeight.w700,
-                                    color: AxisColors.readableInk(
-                                      p.triadColor(triad.id),
-                                      isDark: p.isDark,
+                                const SizedBox(width: 8),
+                                Expanded(
+                                  child: Text(
+                                    triad.label,
+                                    style: Theme.of(context).textTheme.titleMedium,
+                                  ),
+                                ),
+                                Container(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 7,
+                                    vertical: 2,
+                                  ),
+                                  decoration: BoxDecoration(
+                                    color: p
+                                        .triadColor(triad.id)
+                                        .withValues(alpha: p.isDark ? 0.16 : 0.10),
+                                    borderRadius: BorderRadius.circular(6),
+                                    border: Border.all(
+                                      color: p
+                                          .triadColor(triad.id)
+                                          .withValues(alpha: 0.38),
+                                    ),
+                                  ),
+                                  child: Text(
+                                    '△ Tríade',
+                                    style: TextStyle(
+                                      fontFamily: 'IBMPlexSans',
+                                      fontSize: 10.5,
+                                      fontWeight: FontWeight.w700,
+                                      color: AxisColors.readableInk(
+                                        p.triadColor(triad.id),
+                                        isDark: p.isDark,
+                                      ),
                                     ),
                                   ),
                                 ),
-                              ),
-                            ],
-                          ),
-                          const SizedBox(height: 12),
-                          StudyTernaryChart(
-                            vertices: triad.subcategories,
-                            series: [
-                              StudyTernarySeries(
-                                s.name,
-                                s.displayTriangles[triad.id],
-                                spectrumOf(s)?.color ?? p.accent,
-                              ),
-                            ],
-                          ),
-                          _DimensionEvidenceView(
-                            basis: basis,
-                            dimension: 'triad:${triad.id}',
-                            native: s.record != null,
-                          ),
-                          if (s.current?.triangles[triad.id]?.note
-                              case final note?)
-                            Text(
-                              note,
-                              style: TextStyle(color: p.inkSoft, fontSize: 12),
+                              ],
                             ),
-                        ],
+                            const SizedBox(height: 12),
+                            StudyTernaryChart(
+                              vertices: triad.subcategories,
+                              series: [
+                                StudyTernarySeries(
+                                  s.name,
+                                  s.displayTriangles[triad.id],
+                                  spectrumOf(s)?.color ?? p.accent,
+                                ),
+                              ],
+                            ),
+                            _DimensionEvidenceView(
+                              basis: basis,
+                              dimension: 'triad:${triad.id}',
+                              native: s.record != null,
+                            ),
+                            if (s.current?.triangles[triad.id]?.note
+                                case final note?)
+                              Text(
+                                note,
+                                style: TextStyle(color: p.inkSoft, fontSize: 12),
+                              ),
+                          ],
+                        ),
                       ),
                     ),
-                  ),
+                ],
               ]),
               _page([
                 const EditorialHeading(
@@ -755,6 +789,10 @@ class _StudyProfileScreenState extends State<StudyProfileScreen> {
                 const Text(
                   'Os índices abaixo descrevem apenas as posições editoriais nas dimensões compartilhadas. Não identificam a escola de uma personalidade nem comprovam filiação, influência ou identidade histórica.',
                 ),
+                if (documentaryOnly)
+                  const Text(
+                    'Sem coordenadas aprovadas, não há índice de proximidade para este registro.',
+                  ),
                 const SizedBox(height: 20),
                 if (authoredBooks.isNotEmpty || author.isNotEmpty) ...[
                   _heading(context, 'Autoria registrada no catálogo'),
@@ -844,10 +882,12 @@ class _StudyProfileScreenState extends State<StudyProfileScreen> {
                     Text(note),
                   ],
                   if (s.current != null && !basis.nativeMatchingEligible)
-                    const Padding(
-                      padding: EdgeInsets.only(top: 10),
+                    Padding(
+                      padding: const EdgeInsets.only(top: 10),
                       child: Text(
-                        'Ficha de exploração editorial. Ainda não participa da classificação do resultado nativo; suas posições parciais não sustentam um diagnóstico completo.',
+                        s.coveredDimensions == 0
+                            ? 'Ficha documental sem coordenadas ativas. Não participa da classificação numérica.'
+                            : 'Ficha de exploração editorial. Ainda não participa da classificação do resultado nativo; suas posições parciais não sustentam um diagnóstico completo.',
                       ),
                     ),
                   const SizedBox(height: 18),
@@ -867,11 +907,17 @@ class _StudyProfileScreenState extends State<StudyProfileScreen> {
                         children: [
                           Text(basis.sourceTitles[url] ?? Uri.parse(url).host),
                           Text(
-                            basis.dimensionEvidence.values.any(
-                                  (e) =>
-                                      e.hasDocumentedBasis &&
-                                      e.sourceUrls.contains(url),
-                                )
+                            documentaryOnly
+                                ? 'Registro institucional · não fundamenta coordenadas'
+                                : basis.dimensionEvidence.values.any(
+                                    (e) => e.isQualitativeReview && e.sourceUrls.contains(url),
+                                  )
+                                ? 'Trechos consultados · revisão qualitativa sem coordenadas'
+                                : basis.dimensionEvidence.values.any(
+                                      (e) =>
+                                          e.hasPrimarySupport &&
+                                          e.sourceUrls.contains(url),
+                                    )
                                 ? 'Documento primário · veja os trechos em Dimensões'
                                 : 'Referência contextual ou leitura ainda a conferir',
                             style: TextStyle(color: p.inkSoft, fontSize: 11),
@@ -1907,13 +1953,15 @@ class _DimensionEvidenceView extends StatelessWidget {
                   ? 'Votações nominais e registro oficial'
                   : evidence?.hasPrimarySupport == true
                   ? 'Fonte primária e interpretação'
+                  : evidence?.isQualitativeReview == true
+                  ? 'Revisão qualitativa e fontes (sem coordenada)'
                   : evidence?.isSynthesis == true
                   ? 'Síntese editorial e fonte registrada'
                   : 'Base documental desta dimensão',
               style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600),
             ),
             subtitle: Text(
-              evidence?.hasDocumentedBasis == true
+              evidence?.hasDocumentedBasis == true || evidence?.isQualitativeReview == true
                   ? evidence!.locator
                   : evidence?.status == 'insufficient'
                   ? 'O recorte consultado não permite fixar uma posição'
@@ -1937,6 +1985,8 @@ class _DimensionEvidenceView extends StatelessWidget {
                     Text(
                       evidence?.rationale ?? 'Esta dimensão ainda não foi revisada por documento e trecho. Isso não significa que inexista evidência histórica. Valores exibidos são estimativas editoriais preexistentes e ainda precisam dessa conferência.',
                     ),
+                    if (evidence != null && evidence.status == 'insufficient' && evidence.sourceUrls.isNotEmpty)
+                      Text(evidence.locator, style: const TextStyle(fontSize: 11)),
                     if (evidence?.isSynthesis == true) ...[
                       const SizedBox(height: 10),
                       const Text(

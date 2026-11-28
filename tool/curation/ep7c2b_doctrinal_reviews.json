@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c2b",
+  "coordinateReview": "pending",
+  "profiles": {
+    "liberalismo_social": {
+      "legacy": {
+        "name": "Liberalismo Social",
+        "summary": "Sustenta que a liberdade individual só é efetiva quando todas as pessoas dispõem de condições materiais e educacionais básicas para exercer sua autonomia. Concilia economia de mercado competitiva, abertura comercial e Estado de direito com políticas públicas de igualdade de oportunidades, defesa da concorrência e amplas liberdades civis.",
+        "keyIdeas": [
+          "Liberdades civis amplas, Estado de direito e freios constitucionais",
+          "Economia de mercado competitiva com regulação antitruste",
+          "Igualdade substantiva de oportunidades via educação e saúde básicas",
+          "Abertura comercial, pluralismo cultural e laicidade estatal"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://www.gutenberg.org/ebooks/34901",
+            "https://www.hup.harvard.edu/books/9780674000780"
+          ],
+          "sourceTitles": {
+            "https://www.gutenberg.org/ebooks/34901": "Sobre a Liberdade (John Stuart Mill)",
+            "https://www.hup.harvard.edu/books/9780674000780": "Uma Teoria da Justiça (John Rawls)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://www.gutenberg.org/ebooks/34901": "Sobre a Liberdade (John Stuart Mill): Seções sobre Representação Política e Democracia. Trecho indicado consultado para fundamentação documental.",
+            "https://www.hup.harvard.edu/books/9780674000780": "Uma Teoria da Justiça (John Rawls): Seções sobre Poder Executivo e Freios Institucionais. Trecho indicado consultado para fundamentação documental."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Liberdade moral individual articulada com igualdade substantiva de oportunidades e justiça distributiva equitativa.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "4c8d9f1649e3c7aa299867e925563ad3d0aab5e77690d901bc3db920af9dbf88",
+      "reason": "A bibliografia anterior tratava Mill e Rawls como se definissem um pacote uniforme de abertura comercial, regulação e laicidade. O recorte histórico do novo liberalismo britânico precisa de referência própria.",
+      "sources": [
+        {
+          "url": "https://sourcebooks.fordham.edu/Mod/1911hobhouse.asp",
+          "title": "L. T. Hobhouse — Liberalism (1911), excertos",
+          "kind": "primary_text",
+          "locator": "Excertos reproduzidos pela Fordham University: Civil Liberty, Social Liberty, Economic Liberty e discussão das condições de liberdade"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/liberalism/",
+          "title": "Liberalism — Stanford Encyclopedia of Philosophy",
+          "kind": "secondary_text",
+          "locator": "§ 2.2, The New Liberalism"
+        }
+      ],
+      "limit": "O recorte não implica adesão universal ao livre-comércio, a uma política antitruste específica ou a um único desenho de Estado de bem-estar. Foram lidos excertos, não a íntegra do livro de Hobhouse."
+    },
+    "republicanismo_civico": {
+      "legacy": {
+        "name": "Republicanismo Cívico (Neo-republicanismo)",
+        "summary": "Filosofia política fundamentada na tradição de Maquiavel, Rousseau e atualizada por Quentin Skinner e Philip Pettit, que concebe a liberdade como ausência de dominação e subordinação arbitrária, exigindo a virtude cívica ativa dos cidadãos e o controle estrito sobre poderes privados e públicos.",
+        "keyIdeas": [
+          "Liberdade como não-dominação: nenhuma pessoa ou corporação deve ter poder arbitrário sobre outros",
+          "Cidadania ativa e vigilante como antídoto essencial contra a corrupção e a oligarquia",
+          "Contenção rigorosa de monopólios corporativos privados que ameaçam a soberania democrática"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://www.gutenberg.org/ebooks/1497",
+            "https://www.gutenberg.org/ebooks/6762",
+            "https://www.senado.leg.br/noticias/especiais/nabuco/o-abolicionismo.pdf"
+          ],
+          "sourceTitles": {
+            "https://www.gutenberg.org/ebooks/1497": "A República (Platão)",
+            "https://www.gutenberg.org/ebooks/6762": "A Política (Aristóteles)",
+            "https://www.senado.leg.br/noticias/especiais/nabuco/o-abolicionismo.pdf": "O Abolicionismo (Joaquim Nabuco)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://www.gutenberg.org/ebooks/1497": "A República (Platão): Seções sobre Representação Política e Democracia. Trecho indicado consultado para fundamentação documental.",
+            "https://www.gutenberg.org/ebooks/6762": "A Política (Aristóteles): Seções sobre Controle Social e Liberdades Civis. Trecho indicado consultado para fundamentação documental.",
+            "https://www.senado.leg.br/noticias/especiais/nabuco/o-abolicionismo.pdf": "Joaquim Nabuco · 1883; Abraham Kingdon & Co. / Edição especial do Senado Federal. Tratado sociológico e parlamentar supremo contra a escravidão no Brasil, demonstrando que o cativeiro corrompeu todas as instituições, o trabalho, a terra e o caráter nacional."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Soberania da res publica, virtude cívica contra a tirania e corrupção, e primazia do bem comum sobre facções.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "1c125fdb91f98be94557e9051105cfce0d898ca040b3914262e041468bd94d7d",
+      "reason": "Platão, Aristóteles e Nabuco são referências históricas possíveis, mas não bastam para identificar a formulação contemporânea de Pettit.",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/book/3937/chapter-abstract/145530399",
+          "title": "Philip Pettit — Liberty as Non-Domination, Republicanism",
+          "kind": "secondary_abstract",
+          "locator": "Resumo do cap. 2, pp. 51–79, edição OUP de 1999"
+        },
+        {
+          "url": "https://academic.oup.com/book/3937/chapter-abstract/145533403",
+          "title": "Philip Pettit — Republican Forms: Constitutionalism and Democracy",
+          "kind": "secondary_abstract",
+          "locator": "Resumo do cap. 6, pp. 171–205; constitucionalismo e contestação"
+        }
+      ],
+      "limit": "Não confundir o neorrepublicanismo de Pettit com toda a tradição republicana antiga ou com um modelo econômico específico. Os capítulos foram consultados pelos resumos."
+    },
+    "comunitarismo_sandeliano": {
+      "legacy": {
+        "name": "Comunitarismo Sandeliano / Walzeriano",
+        "summary": "Corrente filosófica articulada por Michael Sandel, Michael Walzer e Charles Taylor em oposição ao liberalismo atomista e procedimental, argumentando que os indivíduos são constituídos por seus laços comunitários e que certas esferas da vida moral, cívica e biológica não devem ser corrompidas pela lógica mercantil.",
+        "keyIdeas": [
+          "Crítica ao liberalismo atomista: o ser humano descobre seus fins nos laços comunitários compartilhados",
+          "Esferas de justiça: barreiras morais impedindo que o dinheiro compre cidadania, educação e saúde",
+          "Revitalização do debate cívico substantivo sobre o bem comum em substituição à neutralidade vazia"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://www.gutenberg.org/ebooks/6762"
+          ],
+          "sourceTitles": {
+            "https://www.gutenberg.org/ebooks/6762": "A Política (Aristóteles)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://www.gutenberg.org/ebooks/6762": "A Política (Aristóteles): Seções sobre Representação Política e Democracia. Trecho indicado consultado para fundamentação documental."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Constituição da identidade moral pela comunidade de pertença, virtudes cívicas e crítica ao individualismo atômico.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "c42d47df381f4717a9c31be0093989a8395eb92108f248ddbf8fb36fd9a6d155",
+      "reason": "Aristóteles é antecedente intelectual, não fonte direta das críticas de Sandel e Walzer a Rawls. O texto anterior também tratava autores diferentes como doutrina única.",
+      "sources": [
+        {
+          "url": "https://www.cambridge.org/core/books/liberalism-and-the-limits-of-justice/6800BAC97E92FF5D64FF99DE858A900C",
+          "title": "Michael Sandel — Liberalism and the Limits of Justice (1982; 2ª ed. 1998)",
+          "kind": "publisher_description",
+          "locator": "Descrição da segunda edição; crítica da concepção rawlsiana de pessoa"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/communitarianism/",
+          "title": "Communitarianism — Stanford Encyclopedia of Philosophy",
+          "kind": "secondary_text",
+          "locator": "Introdução e § 2, The Debate Over the Self; distinções entre os autores"
+        }
+      ],
+      "limit": "Não se atribui a todos os autores uma lista comum de bens proibidos de comercialização ou um programa estatal. A teoria das esferas de Walzer requer leitura própria; a fonte de Sandel foi consultada pela descrição editorial."
+    },
+    "liberalismo_igualitario": {
+      "legacy": {
+        "name": "Liberalismo Igualitário",
+        "summary": "Sustenta direitos e liberdades básicas iguais junto a condições equitativas de oportunidade e critérios públicos de justiça distributiva. Em Rawls, desigualdades precisam beneficiar os menos favorecidos; essa posição não se reduz nem ao laissez-faire nem à igualdade estrita de resultados.",
+        "keyIdeas": [
+          "Liberdades básicas iguais",
+          "Igualdade equitativa de oportunidades",
+          "Princípio da diferença",
+          "Justificação pública de instituições"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://www.jstor.org/stable/2182612"
+          ],
+          "sourceTitles": {
+            "https://www.jstor.org/stable/2182612": "www.jstor.org"
+          },
+          "sourceMetadata": {
+            "https://www.jstor.org/stable/2182612": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Teoria da Justiça de Rawls; distingue princípios de justiça, desenho institucional e desacordos entre liberais igualitários.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda trajetória de autor ou todas as variantes da corrente.",
+            "Relações históricas documentadas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "674c45dd835249437e441e5c63b1c7d1cc4f053148df0dc84fbf8b761a5b9357",
+      "reason": "A referência anterior possuía título genérico de domínio. O princípio da diferença é uma formulação rawlsiana, não definição exaustiva de todo liberalismo igualitário.",
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/rawls/",
+          "title": "John Rawls — Stanford Encyclopedia of Philosophy",
+          "kind": "secondary_text",
+          "locator": "§§ 4.3 e 4.9: princípios de justiça e instituições econômicas"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/liberalism/",
+          "title": "Liberalism — Stanford Encyclopedia of Philosophy",
+          "kind": "secondary_text",
+          "locator": "§ 2.3: teorias liberais de justiça social, Rawls e outras formulações"
+        }
+      ],
+      "limit": "Não reduzir Rawls ao capitalismo de bem-estar: a formulação tardia considera democracia de proprietários e socialismo liberal. Não generalizar seu princípio da diferença a todos os autores igualitários."
+    },
+    "socialismo_republicano_neorromano": {
+      "legacy": {
+        "name": "Republicanismo Socialista de Não Dominação",
+        "summary": "Estende a liberdade como não dominação às relações de trabalho e propriedade. A sujeição econômica privada também pode ser arbitrária, exigindo instituições de democracia econômica.",
+        "keyIdeas": [
+          "Não dominação",
+          "Poder econômico",
+          "Democracia no trabalho"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://plato.stanford.edu/entries/republicanism/"
+          ],
+          "sourceTitles": {
+            "https://plato.stanford.edu/entries/republicanism/": "Republicanism — Stanford Encyclopedia of Philosophy"
+          },
+          "sourceMetadata": {
+            "https://plato.stanford.edu/entries/republicanism/": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Estende a liberdade como não dominação às relações de trabalho e propriedade. A sujeição econômica privada também pode ser arbitrária, exigindo instituições de democracia econômica.",
+          "limitations": [
+            "Síntese introdutória: há divergências internas, mudanças históricas e leituras concorrentes.",
+            "Fontes podem ser textos primários, arquivos institucionais ou referências secundárias; acesso técnico a um link não certifica a interpretação.",
+            "Família e posição são recursos de navegação. Não representam probabilidade de afinidade, diagnóstico ou validação psicométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "28a249d1f81cde22517baec031cf6df11bde47148e61cbb69d21e30a8db70138",
+      "reason": "O verbete geral de republicanismo não documentava o argumento particular sobre trabalho e propriedade. A ficha precisa atribuir esse argumento a autores específicos.",
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/0090591713485370",
+          "title": "Alex Gourevitch — Labor Republicanism and the Transformation of Work (2013)",
+          "kind": "secondary_abstract",
+          "locator": "Resumo, Political Theory 41(4), pp. 591–617"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/1474885119847606",
+          "title": "James Muldoon — A socialist republican theory of freedom and government (2019)",
+          "kind": "secondary_abstract",
+          "locator": "Resumo do artigo, publicado online em 20/05/2019"
+        }
+      ],
+      "limit": "O recorte não significa que todos os republicanos defendam socialismo, nem que toda tradição socialista adote a liberdade como não dominação. Os dois artigos foram consultados pelos resumos."
+    },
+    "liberalismo_politico_rawlsiano": {
+      "legacy": {
+        "name": "Liberalismo Político Rawlsiano",
+        "summary": "Procura bases públicas de legitimidade entre cidadãos que sustentam doutrinas abrangentes distintas. O consenso sobre instituições justas não exige uma visão filosófica ou religiosa única.",
+        "keyIdeas": [
+          "Razão pública",
+          "Pluralismo razoável",
+          "Legitimidade constitucional"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://plato.stanford.edu/entries/rawls/"
+          ],
+          "sourceTitles": {
+            "https://plato.stanford.edu/entries/rawls/": "John Rawls — Stanford Encyclopedia of Philosophy"
+          },
+          "sourceMetadata": {
+            "https://plato.stanford.edu/entries/rawls/": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Procura bases públicas de legitimidade entre cidadãos que sustentam doutrinas abrangentes distintas. O consenso sobre instituições justas não exige uma visão filosófica ou religiosa única.",
+          "limitations": [
+            "Síntese introdutória: há divergências internas, mudanças históricas e leituras concorrentes.",
+            "Fontes podem ser textos primários, arquivos institucionais ou referências secundárias; acesso técnico a um link não certifica a interpretação.",
+            "Família e posição são recursos de navegação. Não representam probabilidade de afinidade, diagnóstico ou validação psicométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "8d6e63b00f7a908f908397a79e5936d066a54026846e1bbed174d52756c3d254",
+      "reason": "A fonte existente é pertinente, mas o perfil precisava delimitar a legitimidade política em contraste com a teoria distributiva e o modus vivendi.",
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/rawls/",
+          "title": "John Rawls — Stanford Encyclopedia of Philosophy",
+          "kind": "secondary_text",
+          "locator": "§§ 3.1–3.6: legitimidade, consenso sobreposto e razão pública"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/public-reason/",
+          "title": "Public Reason — Stanford Encyclopedia of Philosophy",
+          "kind": "secondary_text",
+          "locator": "§ 1.5: justiça como fundamento da razão pública"
+        }
+      ],
+      "limit": "O recorte não é uma corrente historicamente independente da justiça como equidade e não equivale a proibir argumentos religiosos em toda discussão pública. A obra Political Liberalism não foi consultada integralmente."
+    },
+    "multiculturalismo_liberal": {
+      "legacy": {
+        "name": "Multiculturalismo Liberal",
+        "summary": "Justifica proteção de minorias e direitos diferenciados em uma ordem liberal. Busca compatibilizar pertencimento cultural com liberdade individual, inclusive para dissidentes dentro dos próprios grupos.",
+        "keyIdeas": [
+          "Direitos de minorias",
+          "Integração sem assimilação",
+          "Liberdade interna"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://plato.stanford.edu/entries/multiculturalism/"
+          ],
+          "sourceTitles": {
+            "https://plato.stanford.edu/entries/multiculturalism/": "Multiculturalism — Stanford Encyclopedia of Philosophy"
+          },
+          "sourceMetadata": {
+            "https://plato.stanford.edu/entries/multiculturalism/": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Justifica proteção de minorias e direitos diferenciados em uma ordem liberal. Busca compatibilizar pertencimento cultural com liberdade individual, inclusive para dissidentes dentro dos próprios grupos.",
+          "limitations": [
+            "Síntese introdutória: há divergências internas, mudanças históricas e leituras concorrentes.",
+            "Fontes podem ser textos primários, arquivos institucionais ou referências secundárias; acesso técnico a um link não certifica a interpretação.",
+            "Família e posição são recursos de navegação. Não representam probabilidade de afinidade, diagnóstico ou validação psicométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "d7e984b7d3c3019f15b0fd6879b17bc66ec90dfdb22f5115a87576ebdbbc7061",
+      "reason": "A referência anterior era relevante, mas sem indicar a distinção central de Kymlicka e as objeções a ela.",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/book/4528/chapter-abstract/146609671",
+          "title": "Will Kymlicka — Individual Rights and Collective Rights, Multicultural Citizenship",
+          "kind": "secondary_abstract",
+          "locator": "Resumo do cap. 3, pp. 34–48; distinção entre proteções externas e restrições internas"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/multiculturalism/",
+          "title": "Multiculturalism — Stanford Encyclopedia of Philosophy",
+          "kind": "secondary_text",
+          "locator": "Introdução e discussão das objeções feministas; distinção de Kymlicka"
+        }
+      ],
+      "limit": "Não se deduz apoio indiscriminado a toda reivindicação coletiva, nem uma posição uniforme sobre imigração, religião ou autonomia territorial."
+    },
+    "patriotismo_constitucional": {
+      "legacy": {
+        "name": "Patriotismo Constitucional",
+        "summary": "Situa a lealdade política em princípios e práticas constitucionais compartilhados, em lugar de origem étnica homogênea. Sua aplicação depende de instituições e de interpretação histórica, não apenas de um texto jurídico.",
+        "keyIdeas": [
+          "Cidadania constitucional",
+          "Princípios públicos",
+          "Inclusão cívica"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://archive.org/details/postnationalcons0000habe"
+          ],
+          "sourceTitles": {
+            "https://archive.org/details/postnationalcons0000habe": "The Postnational Constellation"
+          },
+          "sourceMetadata": {
+            "https://archive.org/details/postnationalcons0000habe": "Jürgen Habermas · 1998. MIT Press / Internet Archive."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Situa a lealdade política em princípios e práticas constitucionais compartilhados, em lugar de origem étnica homogênea. Sua aplicação depende de instituições e de interpretação histórica, não apenas de um texto jurídico.",
+          "limitations": [
+            "Síntese introdutória: há divergências internas, mudanças históricas e leituras concorrentes.",
+            "Fontes podem ser textos primários, arquivos institucionais ou referências secundárias; acesso técnico a um link não certifica a interpretação.",
+            "Família e posição são recursos de navegação. Não representam probabilidade de afinidade, diagnóstico ou validação psicométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "14d754d58251b4c299d5fd6687dbb014807a61d86c53f814af496bea1535cb3d",
+      "reason": "O registro anterior de uma obra de Habermas não indicava onde o conceito era desenvolvido. A nova referência delimita a formulação de Müller.",
+      "sources": [
+        {
+          "url": "https://jwmueller.princeton.edu/publications/constitutional-patriotism",
+          "title": "Jan-Werner Müller — Constitutional Patriotism (2007)",
+          "kind": "bibliographic_record",
+          "locator": "Resumo da obra no site acadêmico do autor, ISBN 9780691118598"
+        }
+      ],
+      "limit": "O resumo não estabelece uma política específica de imigração ou uma única concepção de soberania. A formulação de Habermas precisa de revisão própria; a obra de Müller não foi lida integralmente."
+    },
+    "liberalismo_perfeccionista": {
+      "legacy": {
+        "name": "Liberalismo Perfeccionista",
+        "summary": "Combina proteção de autonomia com a ideia de que instituições podem promover formas valiosas de vida. Diverge do liberalismo estritamente neutro quanto às finalidades legítimas da ação pública.",
+        "keyIdeas": [
+          "Autonomia",
+          "Bens humanos",
+          "Limites da neutralidade"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://plato.stanford.edu/entries/perfectionism-moral/"
+          ],
+          "sourceTitles": {
+            "https://plato.stanford.edu/entries/perfectionism-moral/": "Perfectionism in Moral and Political Philosophy — SEP"
+          },
+          "sourceMetadata": {
+            "https://plato.stanford.edu/entries/perfectionism-moral/": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Combina proteção de autonomia com a ideia de que instituições podem promover formas valiosas de vida. Diverge do liberalismo estritamente neutro quanto às finalidades legítimas da ação pública.",
+          "limitations": [
+            "Síntese introdutória: há divergências internas, mudanças históricas e leituras concorrentes.",
+            "Fontes podem ser textos primários, arquivos institucionais ou referências secundárias; acesso técnico a um link não certifica a interpretação.",
+            "Família e posição são recursos de navegação. Não representam probabilidade de afinidade, diagnóstico ou validação psicométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "7db96455737bcfcd0b4ac8ce44e0eb03f029be4cb978e918b78bfe91c18886a9",
+      "reason": "O conceito estava genericamente formulado. A referência à autonomia deve indicar o recorte de Raz, distinguindo-o de perfeccionismos coercitivos e de neutralidade liberal.",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/book/9926/chapter-abstract/157265127",
+          "title": "Joseph Raz — Autonomy and Pluralism, The Morality of Freedom",
+          "kind": "secondary_abstract",
+          "locator": "Resumo do cap. 14, pp. 369–399; edição OUP de 1988"
+        },
+        {
+          "url": "https://academic.oup.com/book/9926/chapter-abstract/157265933?login=true",
+          "title": "Joseph Raz — Freedom and Autonomy, The Morality of Freedom",
+          "kind": "secondary_abstract",
+          "locator": "Resumo do cap. 15, pp. 400–430; perfeccionismo e limites da coerção"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/perfectionism-moral/",
+          "title": "Perfectionism in Moral and Political Philosophy — Stanford Encyclopedia of Philosophy",
+          "kind": "secondary_text",
+          "locator": "§ 1 e § 1.2: pluralidade de concepções perfeccionistas"
+        }
+      ],
+      "limit": "O texto descreve uma formulação específica de Raz. A consulta aos resumos não autoriza deduzir uma política uniforme de costumes ou todos os instrumentos admitidos pela teoria."
+    },
+    "liberalismo_modus_vivendi": {
+      "legacy": {
+        "name": "Liberalismo de Modus Vivendi",
+        "summary": "Concebe a coexistência pacífica entre modos de vida como objetivo político central, sem exigir acordo moral profundo. A estabilidade de acomodações práticas recebe maior destaque que uma concepção universal de vida boa.",
+        "keyIdeas": [
+          "Coexistência",
+          "Acomodações práticas",
+          "Pluralidade de valores"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://plato.stanford.edu/entries/liberalism/"
+          ],
+          "sourceTitles": {
+            "https://plato.stanford.edu/entries/liberalism/": "Liberalism — Stanford Encyclopedia of Philosophy"
+          },
+          "sourceMetadata": {
+            "https://plato.stanford.edu/entries/liberalism/": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Concebe a coexistência pacífica entre modos de vida como objetivo político central, sem exigir acordo moral profundo. A estabilidade de acomodações práticas recebe maior destaque que uma concepção universal de vida boa.",
+          "limitations": [
+            "Síntese introdutória: há divergências internas, mudanças históricas e leituras concorrentes.",
+            "Fontes podem ser textos primários, arquivos institucionais ou referências secundárias; acesso técnico a um link não certifica a interpretação.",
+            "Família e posição são recursos de navegação. Não representam probabilidade de afinidade, diagnóstico ou validação psicométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "1f531c5022d8479ca643db3c7adaba4674fe2a1bba1c3b908385cb9807c3b51c",
+      "reason": "O verbete genérico anterior não localizava a tese específica. A ficha passa a citar a obra de John Gray e a diferença em relação ao consenso sobreposto de Rawls.",
+      "sources": [
+        {
+          "url": "https://www.wiley.com/en-ie/the-two-faces-of-liberalism-p-9780745622583",
+          "title": "John Gray — Two Faces of Liberalism (2000)",
+          "kind": "publisher_description",
+          "locator": "Descrição e sumário editorial; cap. 4, Modus vivendi, identificado no sumário"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/rawls/",
+          "title": "John Rawls — Stanford Encyclopedia of Philosophy",
+          "kind": "secondary_text",
+          "locator": "§ 3.5: contraste rawlsiano entre consenso sobreposto e modus vivendi"
+        }
+      ],
+      "limit": "Não se presume que Gray rejeite todos os direitos universais ou defenda todo compromisso político. O livro foi identificado pela descrição editorial; não houve leitura integral."
+    },
+    "republicanismo_comercial": {
+      "legacy": {
+        "name": "Republicanismo Comercial",
+        "summary": "Combina instituições republicanas com uma avaliação favorável do comércio e da sociedade civil. Contrasta com tradições que veem o luxo e a dependência mercantil como ameaças necessárias à virtude.",
+        "keyIdeas": [
+          "Comércio",
+          "Governo limitado",
+          "Instituições republicanas"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://plato.stanford.edu/entries/republicanism/"
+          ],
+          "sourceTitles": {
+            "https://plato.stanford.edu/entries/republicanism/": "Republicanism — Stanford Encyclopedia of Philosophy"
+          },
+          "sourceMetadata": {
+            "https://plato.stanford.edu/entries/republicanism/": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Combina instituições republicanas com uma avaliação favorável do comércio e da sociedade civil. Contrasta com tradições que veem o luxo e a dependência mercantil como ameaças necessárias à virtude.",
+          "limitations": [
+            "Síntese introdutória: há divergências internas, mudanças históricas e leituras concorrentes.",
+            "Fontes podem ser textos primários, arquivos institucionais ou referências secundárias; acesso técnico a um link não certifica a interpretação.",
+            "Família e posição são recursos de navegação. Não representam probabilidade de afinidade, diagnóstico ou validação psicométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "4bdcf55ac7a8f4197ae927508faf5dc58360a8e06efd2d65e6abb65c4d814ad4",
+      "reason": "O verbete geral não identificava o recorte histórico de republicanismo comercial. O perfil tratava governo limitado e comércio como programa uniforme.",
+      "sources": [
+        {
+          "url": "https://www.cambridge.org/core/journals/review-of-politics/article/abs/commerce-virtue-and-politics-adam-fergusons-constitutionalism/4062CBE31D1E58CF20B9278AD0DC17F0",
+          "title": "Gary L. McDowell — Commerce, Virtue, and Politics: Adam Ferguson’s Constitutionalism (1983)",
+          "kind": "secondary_abstract",
+          "locator": "Excerto inicial, The Review of Politics 45(4), pp. 536–552; conceito de republicanismo comercial"
+        }
+      ],
+      "limit": "Trata-se de recorte historiográfico, não de um movimento homogêneo ou uma adesão a todo comércio sem regulação. Foi consultado o excerto inicial do artigo, não a leitura integral de Ferguson."
+    },
+    "liberalismo_nacional": {
+      "legacy": {
+        "name": "Liberalismo Nacional",
+        "summary": "Combina liberdades constitucionais e economia de mercado com construção ou defesa do Estado nacional. Sua história inclui correntes inclusivas e projetos excludentes, que exigem análise contextual.",
+        "keyIdeas": [
+          "Constitucionalismo",
+          "Estado nacional",
+          "Mercado interno"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://plato.stanford.edu/entries/nationalism/"
+          ],
+          "sourceTitles": {
+            "https://plato.stanford.edu/entries/nationalism/": "Nationalism — Stanford Encyclopedia of Philosophy"
+          },
+          "sourceMetadata": {
+            "https://plato.stanford.edu/entries/nationalism/": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Combina liberdades constitucionais e economia de mercado com construção ou defesa do Estado nacional. Sua história inclui correntes inclusivas e projetos excludentes, que exigem análise contextual.",
+          "limitations": [
+            "Síntese introdutória: há divergências internas, mudanças históricas e leituras concorrentes.",
+            "Fontes podem ser textos primários, arquivos institucionais ou referências secundárias; acesso técnico a um link não certifica a interpretação.",
+            "Família e posição são recursos de navegação. Não representam probabilidade de afinidade, diagnóstico ou validação psicométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "da8395da75fd6f30d2777901b7c166f50b5151dc6be3178bf692b61c748bd1ad",
+      "reason": "O perfil misturava uma tradição filosófica com políticas comerciais e construção estatal sem localizar essas generalizações. Delimita-se o debate contemporâneo.",
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/nationalism/",
+          "title": "Nationalism — Stanford Encyclopedia of Philosophy",
+          "kind": "secondary_text",
+          "locator": "§ 4, Liberal Nationalism and its Critics; versões de compatibilidade e necessidade"
+        }
+      ],
+      "limit": "O recorte contemporâneo não identifica automaticamente movimentos nacional-liberais do século XIX. Não determina tarifa, controle migratório ou posição em política externa. A hipótese de que identidade nacional favorece solidariedade não é tomada como fato demonstrado."
+    },
+    "constitucionalismo_economico": {
+      "legacy": {
+        "name": "Constitucionalismo Econômico",
+        "summary": "Aplica análise de incentivos à escolha de regras políticas e fiscais, distinguindo decisões dentro de regras das decisões sobre regras. Busca conter uso oportunista do poder público.",
+        "keyIdeas": [
+          "Escolha de regras",
+          "Limites fiscais",
+          "Incentivos institucionais"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://www.econlib.org/library/Buchanan/buchCv3.html"
+          ],
+          "sourceTitles": {
+            "https://www.econlib.org/library/Buchanan/buchCv3.html": "James Buchanan — The Calculus of Consent"
+          },
+          "sourceMetadata": {
+            "https://www.econlib.org/library/Buchanan/buchCv3.html": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Aplica análise de incentivos à escolha de regras políticas e fiscais, distinguindo decisões dentro de regras das decisões sobre regras. Busca conter uso oportunista do poder público.",
+          "limitations": [
+            "Síntese introdutória: há divergências internas, mudanças históricas e leituras concorrentes.",
+            "Fontes podem ser textos primários, arquivos institucionais ou referências secundárias; acesso técnico a um link não certifica a interpretação.",
+            "Família e posição são recursos de navegação. Não representam probabilidade de afinidade, diagnóstico ou validação psicométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "4e297a604ed5cdf5d98d00385d86b5765368a89e0142bb8ba8ea344acf0b8580",
+      "reason": "A bibliografia anterior omitia a coautoria de Tullock e o texto apresentava limites fiscais como conclusão geral da abordagem. O recorte passa a identificar a teoria de escolha de regras.",
+      "sources": [
+        {
+          "url": "https://www.econlib.org/library/Buchanan/buchCv3.html?chapter_num=7",
+          "title": "James M. Buchanan e Gordon Tullock — The Calculus of Consent (1962), cap. 6",
+          "kind": "primary_text",
+          "locator": "A Generalized Economic Theory of Constitutions; seções The External-Costs Function e The Decision-Making-Costs Function, edição Liberty Fund de 1999"
+        },
+        {
+          "url": "https://about.libertyfund.org/books/the-calculus-of-consent-2/",
+          "title": "Liberty Fund — The Calculus of Consent",
+          "kind": "publisher_description",
+          "locator": "Descrição da edição de 1999; coautoria e objeto de escolha constitucional"
+        }
+      ],
+      "limit": "A teoria não exige uma regra de unanimidade para toda decisão, nem estabelece por si só um teto de gastos ou um percentual tributário. Consulta dirigida ao cap. 6, não a toda a obra."
+    },
+    "paternalismo_libertario": {
+      "legacy": {
+        "name": "Paternalismo Libertário",
+        "summary": "Defende desenhar opções de modo a favorecer escolhas consideradas benéficas, mantendo possibilidade de recusa. A legitimidade dos nudges depende de transparência, critérios e limites ao paternalismo.",
+        "keyIdeas": [
+          "Arquitetura de escolhas",
+          "Possibilidade de saída",
+          "Intervenção comportamental"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://plato.stanford.edu/entries/paternalism/"
+          ],
+          "sourceTitles": {
+            "https://plato.stanford.edu/entries/paternalism/": "Paternalism — Stanford Encyclopedia of Philosophy"
+          },
+          "sourceMetadata": {
+            "https://plato.stanford.edu/entries/paternalism/": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Defende desenhar opções de modo a favorecer escolhas consideradas benéficas, mantendo possibilidade de recusa. A legitimidade dos nudges depende de transparência, critérios e limites ao paternalismo.",
+          "limitations": [
+            "Síntese introdutória: há divergências internas, mudanças históricas e leituras concorrentes.",
+            "Fontes podem ser textos primários, arquivos institucionais ou referências secundárias; acesso técnico a um link não certifica a interpretação.",
+            "Família e posição são recursos de navegação. Não representam probabilidade de afinidade, diagnóstico ou validação psicométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        }
+      },
+      "reviewedSha256": "e62b556d9aa736f953b8aa11a5fc30b2b96e13c739dd48d6bdde4af4f05a9c18",
+      "reason": "O verbete genérico sobre paternalismo não distinguia o argumento original de Sunstein e Thaler de suas críticas e outras formas de paternalismo.",
+      "sources": [
+        {
+          "url": "https://chicagounbound.uchicago.edu/uclrev/vol70/iss4/1/",
+          "title": "Cass R. Sunstein e Richard H. Thaler — Libertarian Paternalism Is Not an Oxymoron (2003)",
+          "kind": "secondary_abstract",
+          "locator": "Resumo, University of Chicago Law Review 70(4), p. 1159 e seguintes"
+        }
+      ],
+      "limit": "A proposta não constitui uma ideologia política completa e não permite inferir adesão ao libertarianismo em todos os domínios. A legitimidade e a eficácia de medidas concretas exigem evidência própria; foi consultado o resumo."
+    }
+  }
+}

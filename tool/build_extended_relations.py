@@ -131,31 +131,10 @@ def main():
         origin = p.get('origin', 'Brasil')
         p_key = f"personality:{p_id}"
 
-        if 'Parlamentar brasileiro' in category:
-            matched_party = False
-            for token, (target_key, party_name) in PARTY_MAP.items():
-                if f'em {token}' in subtitle or f'/{token}' in subtitle or f'{token}/' in subtitle:
-                    add_rel(
-                        p_key,
-                        target_key,
-                        'Atuação e bancada partidária registrada',
-                        f"Exercício de mandato e registro de votações nominais de plenário pela legenda {party_name} ({origin}).",
-                        'https://dadosabertos.camara.leg.br/' if 'SP' in p_id or 'RJ' in p_id or 'MG' in p_id else 'https://legis.senado.leg.br/',
-                        'tradition',
-                    )
-                    matched_party = True
-                    break
-            if not matched_party:
-                spec = p.get('spectrumId', 'center')
-                target_cur, trad_label = SPECTRUM_TRADITION_MAP.get(spec, ('current:centrismo_pragmatico', 'Atuação parlamentar'))
-                add_rel(
-                    p_key,
-                    target_cur,
-                    trad_label,
-                    f"Perfil de votações nominais alinhado editorialmente com referências desta tradição em plenário ({origin}).",
-                    'https://dadosabertos.camara.leg.br/',
-                    'tradition',
-                )
+        if (p.get('editorialBasis', {}).get('evidenceTier') == 'tier2_institutional_record'
+                or 'Parlamentar brasileiro' in category):
+            # EP7b: no inferred party/tradition relationships from nominal records.
+            continue
         else:
             # Tier 3 personality
             spec = p.get('spectrumId', 'center')

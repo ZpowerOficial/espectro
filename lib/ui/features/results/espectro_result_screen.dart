@@ -400,6 +400,9 @@ class _EspectroResultScreenState extends State<EspectroResultScreen> {
       ..writeln('Espectro · ${_record.displayTitle}')
       ..writeln('Data: ${_formatDate(_record.createdAt)}')
       ..writeln(compat.headline);
+    if (widget.appViewModel.data.catalog.hasPendingCoordinateReview) {
+      buf.writeln(IdeologicalCatalog.coordinateReviewNotice);
+    }
 
     if (nolan != null) {
       buf.writeln('\nDiagrama de Nolan (1969):');
@@ -1138,7 +1141,16 @@ class _EspectroResultScreenState extends State<EspectroResultScreen> {
             ),
           ),
         ),
-        body: TabBarView(children: tabViews),
+        body: Column(
+          children: [
+            if (widget.appViewModel.data.catalog.hasPendingCoordinateReview)
+              const Padding(
+                padding: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                child: Text(IdeologicalCatalog.coordinateReviewNotice),
+              ),
+            Expanded(child: TabBarView(children: tabViews)),
+          ],
+        ),
       ),
     );
   }

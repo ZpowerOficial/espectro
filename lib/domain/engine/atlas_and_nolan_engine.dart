@@ -383,6 +383,39 @@ abstract final class EspectroAtlasEngine {
       for (final BipolarDimensionScore axis in validAxes)
         axis.axisId: axis.score,
     };
+    // Invariant across catalog entries: keep the same arithmetic, but prepare
+    // the user's normalization factors and descriptions once per dimension.
+    final preparedAxes = [
+      for (final axis in validAxes)
+        (
+          axis: axis,
+          denominator: math.max(
+            0.05,
+            math.sqrt(
+              defaultAtlasAxisSigma * defaultAtlasAxisSigma +
+                  axis.standardError * axis.standardError,
+            ),
+          ),
+          userSummary: axis.summary,
+          evidenceKey: 'axis:${axis.axisId}',
+        ),
+    ];
+    final preparedTriads = [
+      for (final triad in validTriads)
+        (
+          triad: triad,
+          denominator: math.max(
+            0.05,
+            math.sqrt(
+              defaultAtlasTriadSigma * defaultAtlasTriadSigma +
+                  triad.standardError * triad.standardError,
+            ),
+          ),
+          userSummary: _describeTriadValue(triad.composition, triad.vertices),
+          dimensionId: 'tri_${triad.categoryId}',
+          evidenceKey: 'triad:${triad.categoryId}',
+        ),
+    ];
     final List<AtlasMatchResult> ranked = <AtlasMatchResult>[];
 
     for (final AtlasEntry entry in entries) {
@@ -392,30 +425,28 @@ abstract final class EspectroAtlasEngine {
       final List<DimensionAlignmentDetail> details =
           <DimensionAlignmentDetail>[];
 
-      for (final BipolarDimensionScore axis in validAxes) {
+      for (final prepared in preparedAxes) {
+        final BipolarDimensionScore axis = prepared.axis;
         final double? target = entry.axes[axis.axisId];
         if (target == null) continue;
         final double dist = (axis.score - target).abs();
-        final double denom = math.sqrt(
-          defaultAtlasAxisSigma * defaultAtlasAxisSigma +
-              axis.standardError * axis.standardError,
-        );
-        final double z = dist / math.max(0.05, denom);
+        final double z = dist / prepared.denominator;
         // Quadrática limitada (não é perda de Huber). Heurística que limita
         // a contribuição de discrepâncias, sem validação empírica.
         // observada nas outras 16 dimensões do acervo histórico.
         final double effZ2 = (z * z) / (1.0 + (z * z) / 8.0);
         z2Sum += effZ2;
         count++;
+        final String targetSummary = _describeAxisValue(
+          target,
+          axis.leftPole,
+          axis.rightPole,
+        );
         deltas.add(
-          _AtlasDimDelta(
-            z: z,
-            summary:
-                '${axis.label}: ${_describeAxisValue(target, axis.leftPole, axis.rightPole)}',
-          ),
+          _AtlasDimDelta(z: z, summary: '${axis.label}: $targetSummary'),
         );
         final ev =
-            entry.editorialBasis?.dimensionEvidence['axis:${axis.axisId}'];
+            entry.editorialBasis?.dimensionEvidence[prepared.evidenceKey];
         final note = entry.coordinateNotes[axis.axisId] ?? ev?.rationale ?? '';
         final locator = ev?.locator;
         final sourceUrl = ev?.sourceUrls.firstOrNull;
@@ -430,12 +461,8 @@ abstract final class EspectroAtlasEngine {
             compositionDistance: dist,
             combinedDistance: dist,
             effectiveZ2: effZ2,
-            userSummary: axis.summary,
-            currentSummary: _describeAxisValue(
-              target,
-              axis.leftPole,
-              axis.rightPole,
-            ),
+            userSummary: prepared.userSummary,
+            currentSummary: targetSummary,
             note: note,
             locator: locator,
             sourceUrl: sourceUrl,
@@ -443,7 +470,8 @@ abstract final class EspectroAtlasEngine {
         );
       }
 
-      for (final TriadDimensionScore triad in validTriads) {
+      for (final prepared in preparedTriads) {
+        final TriadDimensionScore triad = prepared.triad;
         final List<double>? target = entry.triangles[triad.categoryId];
         if (target == null || target.length != 3) continue;
         final TriadDistanceBreakdown breakdown = measureTriadDistance(
@@ -451,31 +479,23 @@ abstract final class EspectroAtlasEngine {
           engagement: triad.engagement,
           target: target,
         );
-        final double denom = math.sqrt(
-          defaultAtlasTriadSigma * defaultAtlasTriadSigma +
-              triad.standardError * triad.standardError,
-        );
-        final double z = breakdown.combinedDistance / math.max(0.05, denom);
+        final double z = breakdown.combinedDistance / prepared.denominator;
         final double effZ2 = (z * z) / (1.0 + (z * z) / 8.0);
         z2Sum += effZ2;
         count++;
+        final String targetSummary = _describeTriadValue(target, triad.vertices);
         deltas.add(
-          _AtlasDimDelta(
-            z: z,
-            summary:
-                '${triad.label}: ${_describeTriadValue(target, triad.vertices)}',
-          ),
+          _AtlasDimDelta(z: z, summary: '${triad.label}: $targetSummary'),
         );
-        final ev = entry
-            .editorialBasis
-            ?.dimensionEvidence['triad:${triad.categoryId}'];
+        final ev =
+            entry.editorialBasis?.dimensionEvidence[prepared.evidenceKey];
         final note =
             entry.compositionNotes[triad.categoryId] ?? ev?.rationale ?? '';
         final locator = ev?.locator;
         final sourceUrl = ev?.sourceUrls.firstOrNull;
         details.add(
           DimensionAlignmentDetail(
-            dimensionId: 'tri_${triad.categoryId}',
+            dimensionId: prepared.dimensionId,
             dimensionLabel: triad.label,
             isTriad: true,
             normalizedZ: z,
@@ -486,8 +506,8 @@ abstract final class EspectroAtlasEngine {
             engagementPenalty: breakdown.engagementPenalty,
             combinedDistance: breakdown.combinedDistance,
             effectiveZ2: effZ2,
-            userSummary: _describeTriadValue(triad.composition, triad.vertices),
-            currentSummary: _describeTriadValue(target, triad.vertices),
+            userSummary: prepared.userSummary,
+            currentSummary: targetSummary,
             note: note,
             locator: locator,
             sourceUrl: sourceUrl,

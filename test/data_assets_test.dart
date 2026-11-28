@@ -149,11 +149,16 @@ void main() {
     expect(catalog.currents.length, 289);
 
     for (final IdeologicalCurrent current in catalog.currents) {
-      expect(current.axes.length, 12, reason: current.id);
-      expect(current.triangles.length, 6, reason: current.id);
       expect(current.summary.trim(), isNotEmpty);
       expect(current.keyIdeas, isNotEmpty);
-
+      if (current.id == 'socialismo_guildista') {
+        expect(current.axes, isEmpty);
+        expect(current.triangles, isEmpty);
+        expect(current.editorialBasis?.nativeMatchingEligible, isFalse);
+        continue;
+      }
+      expect(current.axes.length, 12, reason: current.id);
+      expect(current.triangles.length, 6, reason: current.id);
       if (current.editorialBasis?.nativeMatchingEligible == false) continue;
       // Verifica que o perfil exato da corrente ranqueia ela própria em 1º lugar (~100%).
       final List<BipolarDimensionScore> exactAxes = <BipolarDimensionScore>[

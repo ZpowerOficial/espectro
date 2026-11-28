@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c2a",
+  "coordinateReview": "pending",
+  "profiles": {
+    "socialismo_guildista": {
+      "legacy": {
+        "summary": "Movimento político britânico do início do século XX liderado por G.D.H. Cole que propôs a propriedade social dos meios de produção administrados por guildas (corporações) autogestionárias de trabalhadores, com o Estado retido apenas para funções comunitárias e de representação dos consumidores.",
+        "keyIdeas": [
+          "Autogestão de cada ramo da economia por guildas profissionais autônomas de produtores",
+          "Divisão funcional de poderes entre o congresso das guildas (produtores) e o parlamento (consumidores)",
+          "Abolição do assalariamento sem concentração tirânica do poder na burocracia estatal"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://theanarchistlibrary.org/library/godwin-political-justice"
+          ],
+          "sourceTitles": {
+            "https://theanarchistlibrary.org/library/godwin-political-justice": "Enquiry Concerning Political Justice (William Godwin)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://theanarchistlibrary.org/library/godwin-political-justice": "Enquiry Concerning Political Justice (William Godwin): Seções sobre Representação Política e Democracia. Trecho indicado consultado para fundamentação documental."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Autogestão operária descentralizada organizada em guildas industriais democráticas sem tecnocracia central.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        },
+        "name": "Socialismo Guildista (Guild Socialism)"
+      },
+      "reviewedSha256": "f1747bc304070f36a9b65d3bc929e5c370dd06193e7567666a0863b146d92d32",
+      "reason": "Godwin (Political Justice) não é a obra do movimento guildista britânico do século XX; trocar por texto do próprio Cole.",
+      "sources": [
+        {
+          "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+          "title": "G. D. H. Cole — Guild Socialism (1922)",
+          "kind": "primary_text",
+          "locator": "Encyclopædia Britannica, 12ª ed.; parágrafos iniciais e discussão da organização das guildas; transcrição digital"
+        },
+        {
+          "url": "https://www.routledge.com/Guild-Socialism-Restated/Cole/p/book/9780203839584",
+          "title": "G. D. H. Cole — Guild Socialism Restated (1920)",
+          "kind": "publisher_description",
+          "locator": "Descrição editorial e sumário: The Consumer; The Structure of the Commune. Não foi feita leitura integral do livro."
+        }
+      ],
+      "limit": "O recorte de Cole não resolve o desenho constitucional de toda a tradição nem posições sobre política externa ou tecnologia."
+    },
+    "eurocomunismo": {
+      "legacy": {
+        "summary": "Movimento que emergiu na década de 1970 nos partidos comunistas da Itália (Enrico Berlinguer), Espanha (Santiago Carrillo) e França (Georges Marchais), que rompeu com a tutela soviética e abraçou formalmente a democracia representativa, as liberdades individuais, o multipartidarismo e a integração europeia.",
+        "keyIdeas": [
+          "Aceitação incondicional da democracia parlamentar, do sufrágio universal e do multipartidarismo",
+          "Superação do modelo autoritário soviético e autonomia de ação política no Ocidente",
+          "Alianças amplas com forças progressistas e cristãs em defesa do Estado social"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://www.marxists.org/portugues/gramsci/index.htm"
+          ],
+          "sourceTitles": {
+            "https://www.marxists.org/portugues/gramsci/index.htm": "Cadernos do Cárcere (Antonio Gramsci)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://www.marxists.org/portugues/gramsci/index.htm": "Cadernos do Cárcere (Antonio Gramsci): Seções sobre Representação Política e Democracia. Trecho indicado consultado para fundamentação documental."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Socialismo democrático ocidental, luta hegemônica na sociedade civil e pluralismo político sem subordinação a Moscou.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        },
+        "name": "Eurocomunismo"
+      },
+      "reviewedSha256": "9415c46d76381dc590bb8b037658c15a885ce85231eb73dded0b3659d0357892",
+      "reason": "Os Cadernos do Cárcere de Gramsci antecedem o eurocomunismo dos anos 1970; podem informar antecedentes, não demonstrar compromissos de partidos posteriores.",
+      "sources": [
+        {
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-the-cold-war/rise-and-fall-of-eurocommunism/86524AF4BA91A86B8252C70DBABA5079",
+          "title": "Silvio Pons — The rise and fall of Eurocommunism (2010)",
+          "kind": "secondary_abstract",
+          "locator": "Resumo, Cambridge History of the Cold War, pp. 45–65; divergências PCI/PCF após 1968 e via parlamentar italiana"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/cold-war-and-socialist-identity-the-socialist-international-and-the-italian-communist-question-in-the-1970s/EFD9E054DBE92B6DC5FB165CFE2F6ACD",
+          "title": "The Cold War and Socialist Identity: The Socialist International and the Italian Communist Question in the 1970s (2015)",
+          "kind": "secondary_text",
+          "locator": "Introdução, Contemporary European History 24(2), pp. 193–211; distanciamento de Moscou e diversidade de respostas"
+        },
+        {
+          "url": "https://time.com/archive/6854375/world-eurocommunism-in-defeat/",
+          "title": "TIME — World: Eurocommunism in Defeat (18/06/1979)",
+          "kind": "contemporary_report",
+          "locator": "Reportagem retrospectiva contemporânea, abertura; encontro de Madri de 1977 e diferenças posteriores"
+        }
+      ],
+      "limit": "A fonte histórica não autoriza declarar adesão incondicional de todos os partidos a um mesmo modelo, nem tratar integração europeia como consenso doutrinário. Declarações conjuntas ainda precisam de leitura direta."
+    },
+    "teologia_da_libertacao": {
+      "legacy": {
+        "summary": "Vertente teológica e sociopolítica nascida na América Latina (Gustavo Gutiérrez, Leonardo Boff, Dom Hélder Câmara) que proclama a 'opção preferencial pelos pobres', a denúncia do pecado estrutural das injustiças socioeconômicas e a ação comunitária em Comunidades Eclesiais de Base (CEBs).",
+        "keyIdeas": [
+          "Opção preferencial e prioritária pelos empobrecidos e excluídos do sistema",
+          "Compreensão da pobreza extrema como pecado estrutural gerado pelo capitalismo opressor",
+          "Auto-organização das classes populares em comunidades eclesiais de base e movimentos sociais"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://www.acervopaulofreire.org/"
+          ],
+          "sourceTitles": {
+            "https://www.acervopaulofreire.org/": "Pedagogia do Oprimido (Paulo Freire)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://www.acervopaulofreire.org/": "Pedagogia do Oprimido (Paulo Freire): Seções sobre Controle Social e Liberdades Civis. Trecho indicado consultado para fundamentação documental."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Práxis libertadora cristã, opção preferencial pelos excluídos e conscientização popular pela educação dialógica.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        },
+        "name": "Teologia da Libertação"
+      },
+      "reviewedSha256": "50ec496c743aed6d1572c3fa6622b273055265a40b381f66a93ae2a3a90fd7c6",
+      "reason": "O acervo Paulo Freire é uma referência contextual de pedagogia, não uma identificação suficiente das teses teológicas de Gutiérrez ou Boff.",
+      "sources": [
+        {
+          "url": "https://www.saet.ac.uk/Christianity/LatinAmericanLiberationTheology",
+          "title": "Jung Mo Sung — Latin American Liberation Theology (2024)",
+          "kind": "secondary_text",
+          "locator": "St Andrews Encyclopaedia of Theology, introdução e seções 3–4; opção pelos pobres e mediação socioanalítica"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781119133759.ch20",
+          "title": "Roberto S. Goizueta — Liberation Theology 1: Gustavo Gutiérrez (2018)",
+          "kind": "secondary_abstract",
+          "locator": "Resumo do capítulo 20; A Theology of Liberation (1971) e dimensões da libertação"
+        }
+      ],
+      "limit": "Não se deduz posição institucional sobre Estado laico, política externa, nem um único modelo econômico de toda a teologia da libertação. Não houve leitura integral da obra de Gutiérrez."
+    },
+    "ordoliberalismo": {
+      "legacy": {
+        "summary": "Escola de pensamento político-econômico originada em Freiburg (Walter Eucken, Franz Böhm) que serviu de base para o milagre econômico alemão do pós-guerra, defendendo que o mercado competitivo necessita de uma ordem legal estrita estabelecida pelo Estado para evitar a formação de cartéis e monopólios.",
+        "keyIdeas": [
+          "O Estado como guardião neutro e árbitro rigoroso das regras de livre concorrência",
+          "Combate inflexível a cartéis, trusts e privilégios corporativistas na economia",
+          "Estabilidade monetária inegociável aliada a um sólido colchão de proteção social"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://www.kas.de/de/web/soziale-marktwirtschaft/ludwig-erhard",
+            "https://mises.org/library/book/road-serfdom"
+          ],
+          "sourceTitles": {
+            "https://www.kas.de/de/web/soziale-marktwirtschaft/ludwig-erhard": "Wohlstand für Alle (Ludwig Erhard)",
+            "https://mises.org/library/book/road-serfdom": "The Road to Serfdom (Friedrich A. Hayek)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://www.kas.de/de/web/soziale-marktwirtschaft/ludwig-erhard": "Wohlstand für Alle (Ludwig Erhard): Seções sobre Representação Política e Democracia. Trecho indicado consultado para fundamentação documental.",
+            "https://mises.org/library/book/road-serfdom": "The Road to Serfdom (Friedrich A. Hayek): Seções sobre Propriedade Econômica e Mercado. Trecho indicado consultado para fundamentação documental."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Fundamentação da Economia Social de Mercado: ordem competitiva desmonopolizada com rede de proteção social.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        },
+        "name": "Ordoliberalismo (Economia Social de Mercado)"
+      },
+      "reviewedSha256": "644dd7f6ab3d093a8a16bdac594088d0249d63b229046546324cf22e98417ab4",
+      "reason": "Erhard e Hayek são referências relacionadas, mas a fonte precisa distinguir a Escola de Freiburg da política de economia social de mercado e de outras tradições liberais.",
+      "sources": [
+        {
+          "url": "https://www.eucken.de/en/institute/walter-eucken-and-the-freiburg-school-of-ordoliberalism/",
+          "title": "Walter Eucken Institute — Walter Eucken and the Freiburg School of Ordoliberalism",
+          "kind": "institutional_history",
+          "locator": "História da escola, parágrafos iniciais; conexão com as políticas de Ludwig Erhard após 1948"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s11127-021-00903-z",
+          "title": "Jan Schnellenbach — The concept of Ordnungspolitik (2021/2023)",
+          "kind": "secondary_text",
+          "locator": "Public Choice 195, pp. 283–300; discussão dos princípios constitutivos de Eucken (1952, pp. 254–303) e política econômica baseada em regras"
+        }
+      ],
+      "limit": "O recorte econômico não implica uma posição uniforme nos costumes, religião ou política externa. A obra Grundsätze der Wirtschaftspolitik não foi consultada integralmente; os princípios são lidos por meio da literatura secundária."
+    },
+    "integralismo_lusitano": {
+      "legacy": {
+        "summary": "Movimento político surgido em Portugal em 1914 liderado por Hipólito Raposo e Alberto Monsaraz, que prega uma monarquia tradicionalista orgânica antiparlamentar, fundamentada no catolicismo estrito, no corporativismo de ofícios, na descentralização municipalista e na recusa do liberalismo.",
+        "keyIdeas": [
+          "Monarquia orgânica não-absoluta, tradicional e hereditária livre do sufrágio parlamentar liberal",
+          "Representação social por corpos intermediários naturais: famílias, municípios e corporações",
+          "Subordinação das leis civis à moral católica tradicional e combate feroz ao secularismo"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://cpdoc.fgv.br/producao/dossies/AIB/artigos/ManifestoOutubro"
+          ],
+          "sourceTitles": {
+            "https://cpdoc.fgv.br/producao/dossies/AIB/artigos/ManifestoOutubro": "Manifesto de Outubro (Ação Integralista)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://cpdoc.fgv.br/producao/dossies/AIB/artigos/ManifestoOutubro": "Manifesto de Outubro (Ação Integralista): Seções sobre Religião e Laicidade. Trecho indicado consultado para fundamentação documental."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Monarquismo orgânico e tradicionalista português, corporativismo municipal e restauração contra o secularismo.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        },
+        "name": "Integralismo Lusitano (Monarquismo Orgânico)"
+      },
+      "reviewedSha256": "84ae5be0f8ac6275e68e8a46face7cd1e4426b906c7070c7f137d9941d7495ef",
+      "reason": "O Manifesto de Outubro da Ação Integralista Brasileira não é um documento fundador do Integralismo Lusitano. Recorte português precisa de fonte própria.",
+      "sources": [
+        {
+          "url": "https://revistas.fcsh.unl.pt/cultura/article/view/2355",
+          "title": "José Manuel Cordeiro — Nação Portuguesa (1914–1916) – Que Integralismo Lusitano? (2009)",
+          "kind": "secondary_abstract",
+          "locator": "Resumo, palavras-chave e dados bibliográficos, Cultura 26, pp. 139–154; DOI 10.4000/cultura.443"
+        },
+        {
+          "url": "https://papir.cehr.ft.ucp.pt/index.php/integralismo-lusitano-organizacoes-da-provincia",
+          "title": "UCP/CEHR — Integralismo Lusitano. Organizações da Província (1920)",
+          "kind": "archival_description",
+          "locator": "Descrição arquivística PT UCP/CEHR AALN/E/E/03/16; apelo à organização em juntas municipais e provinciais; não leitura integral do documento"
+        }
+      ],
+      "limit": "A leitura alcança as primeiras expressões e uma descrição arquivística posterior. Não fixa a distribuição exata de autoridade entre centro e municípios, nem toda a evolução doutrinária."
+    },
+    "castilhismo": {
+      "legacy": {
+        "summary": "Doutrina republicana gaúcha inspirada no positivismo de Auguste Comte e personificada por Júlio de Castilhos e Borges de Medeiros, que estruturou o Rio Grande do Sul na República Velha sob uma 'ditadura científica' presidencialista forte, moralismo administrativo incorruptível e dirigismo estatal modernizador.",
+        "keyIdeas": [
+          "Poder executivo forte e centralizado exercido como ditadura científica orientada para o progresso",
+          "Moralismo administrativo rigoroso, probidade orçamentária incorruptível e aversão a desperdícios",
+          "Modernização econômica e infraestrutural orientada pelo Estado sem capitular a oligarquias parasitárias"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://cpdoc.fgv.br/producao/dossies/JGV/artigos/Testamento"
+          ],
+          "sourceTitles": {
+            "https://cpdoc.fgv.br/producao/dossies/JGV/artigos/Testamento": "Carta Testamento (Getúlio Vargas)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://cpdoc.fgv.br/producao/dossies/JGV/artigos/Testamento": "Carta Testamento (Getúlio Vargas): Seções sobre Estrutura Territorial e Federalismo. Trecho indicado consultado para fundamentação documental."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Positivismo republicano de Júlio de Castilhos: Executivo forte, intervencionismo moralizador e tutela social republicana.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        },
+        "name": "Castilhismo (Positivismo Político Gaúcho)"
+      },
+      "reviewedSha256": "80d2f5ca564189914309a80c5e22f994d8c9ff17d93e9c85a7dfff11a3bcbaaa",
+      "reason": "A Carta-Testamento de Getúlio Vargas de 1954 não é o documento constitucional castilhista de 1891.",
+      "sources": [
+        {
+          "url": "https://periodicos.ufmg.br/index.php/rbep/article/view/17578",
+          "title": "Francisco Rogério Madeira Pinto — A Constituição castilhista de 1891 e a fundação do constitucionalismo autoritário republicano (2019)",
+          "kind": "secondary_abstract",
+          "locator": "Resumo, Revista Brasileira de Estudos Políticos 118; análise da distribuição de atribuições entre Executivo e Legislativo"
+        }
+      ],
+      "limit": "A consulta ao resumo do estudo não substitui a leitura do texto constitucional e das mensagens de governo. Não comprova probidade pessoal, desempenho econômico ou uma posição detalhada nos demais eixos."
+    },
+    "solidarismo_durkheimiano": {
+      "legacy": {
+        "summary": "Filosofia republicana da Terceira República Francesa formulada por Léon Bourgeois (Prêmio Nobel da Paz) e fundamentada na sociologia de Émile Durkheim, sustentando a existência de uma dívida social de cada cidadão para com a herança comum acumulada pela civilização, exigindo deveres mútuos de solidariedade social.",
+        "keyIdeas": [
+          "Doutrina da dívida social: cada pessoa nasce devedora das conquistas acumuladas pela sociedade",
+          "O quase-contrato de solidariedade obrigatório de todos perante os riscos da vida (doença, velhice)",
+          "Conciliação entre liberdades individuais inalienáveis e previdência social universal obrigatória"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://fr.wikisource.org/wiki/Consid%C3%A9rations_sur_la_France"
+          ],
+          "sourceTitles": {
+            "https://fr.wikisource.org/wiki/Consid%C3%A9rations_sur_la_France": "Solidarité (Léon Bourgeois)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://fr.wikisource.org/wiki/Consid%C3%A9rations_sur_la_France": "Solidarité (Léon Bourgeois): Seções sobre Representação Política e Democracia. Trecho indicado consultado para fundamentação documental."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Dívida social de solidariedade interdependente entre os indivíduos garantida por legislação reparadora e seguro mútuo.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        },
+        "name": "Solidarismo Francês (Léon Bourgeois)"
+      },
+      "reviewedSha256": "62e66e68132e88bc8237bc4815f706ca3d1c08ec1ede546fce277a7c2b5cc002",
+      "reason": "O URL de Considérations sur la France identifica Joseph de Maistre, não Solidarité de Léon Bourgeois. Corrigir erro de obra e autoria.",
+      "sources": [
+        {
+          "url": "https://fr.wikisource.org/wiki/Solidarit%C3%A9/Dette_de_l%E2%80%99homme_envers_la_soci%C3%A9t%C3%A9_;_le_quasi-contrat_social",
+          "title": "Léon Bourgeois — Solidarité, capítulo IV (1896; edição de 1902)",
+          "kind": "primary_text",
+          "locator": "Capítulo IV, pp. 115–158, seção I e discussão do quase-contrato social; edição Armand Colin"
+        },
+        {
+          "url": "https://classiques.uqam.ca/classiques/bourgeois_leon/solidarite/solidarite_tdm.html",
+          "title": "Léon Bourgeois — Solidarité (1896), edição digital UQAM",
+          "kind": "bibliographic_record",
+          "locator": "Sumário e identificação da primeira edição, Paris, Armand Colin et Cie, 1896"
+        }
+      ],
+      "limit": "Não se presume identidade entre o pensamento de Bourgeois e toda a sociologia de Durkheim; nem se atribui uma política previdenciária contemporânea específica a partir do conceito geral."
+    },
+    "ecologia_profunda": {
+      "legacy": {
+        "summary": "Filosofia ambiental radical fundada pelo filósofo norueguês Arne Næss e desenvolvida por George Sessions, que rompe categoricamente com o antropocentrismo moral tradicional, afirmando o valor intrínseco de todas as formas de vida na Terra, independentemente de sua utilidade instrumental para os seres humanos.",
+        "keyIdeas": [
+          "Igualitarismo biosférico: todas as espécies têm o mesmo direito intrínseco de viver e prosperar",
+          "Auto-realização do 'Eu Ecológico' integrado à totalidade da natureza cósmica e da teia viva",
+          "Redução substancial da população humana no longo prazo para permitir o florescimento da biosfera selvagem"
+        ],
+        "basis": {
+          "sourceUrls": [
+            "https://theanarchistlibrary.org/library/murray-bookchin-the-ecology-of-freedom"
+          ],
+          "sourceTitles": {
+            "https://theanarchistlibrary.org/library/murray-bookchin-the-ecology-of-freedom": "The Ecology of Freedom (Murray Bookchin)"
+          },
+          "sourceMetadata": {
+            "https://github.com/RomanCypherpunk/12axes": "Referência contextual do catálogo. Tipo documental, edição e suporte por dimensão ainda precisam de conferência; não é marcada como fonte primária pelo domínio do site.",
+            "https://theanarchistlibrary.org/library/murray-bookchin-the-ecology-of-freedom": "The Ecology of Freedom (Murray Bookchin): Seções sobre Propriedade Econômica e Mercado. Trecho indicado consultado para fundamentação documental."
+          },
+          "scope": "EP7c1: coordenadas editoriais legadas em revisão; proximidade numérica não comprova identidade, filiação ou validade doutrinária. Valor inerente de toda a teia da vida, descentralização radical e rejeição do antropocentrismo destrutivo.",
+          "limitations": [
+            "Leituras contextuais não justificam precisamente cada número.",
+            "O recorte não resume toda a trajetória da corrente.",
+            "Relações históricas são separadas da proximidade geométrica.",
+            "As dimensões assinaladas como síntese editorial partem de uma leitura temática da fonte registrada para a corrente; o localizador indica o eixo ou a tríade, não uma citação literal página a página.",
+            "A auditoria EP7c1 suspendeu localizadores genéricos e sínteses automáticas como evidência por dimensão. As fontes permanecem referências bibliográficas. Os registros específicos e reconstruções remanescentes são registros de revisões anteriores, não uma nova conferência de fonte.",
+            "Os valores, dispersões e relevâncias legados ainda não foram validados; preservados apenas para comparação de regressões. Não usar resultados como diagnóstico ou publicação validada enquanto a revisão estiver pendente."
+          ]
+        },
+        "name": "Ecologia Profunda (Deep Ecology)"
+      },
+      "reviewedSha256": "c30a07c0cd603be74315a9d025dda67920b7f9843a72a96c83f974ffc5cd123e",
+      "reason": "A obra The Ecology of Freedom é de Bookchin, representante da ecologia social; não é o texto fundador da ecologia profunda.",
+      "sources": [
+        {
+          "url": "https://theanarchistlibrary.org/library/ame-naess-the-shallow-and-the-deep?__switch_theme=1",
+          "title": "Arne Næss — The Shallow and the Deep, Long-Range Ecology Movement (1973)",
+          "kind": "primary_text",
+          "locator": "Seção 2, itens 1–3 e 7; transcrição de Inquiry 16, pp. 95–100"
+        },
+        {
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/00201747308601682",
+          "title": "Inquiry — registro do artigo de Næss (1973)",
+          "kind": "publisher_description",
+          "locator": "Resumo e dados bibliográficos do artigo, DOI 10.1080/00201747308601682"
+        }
+      ],
+      "limit": "O texto de 1973 não fornece uma plataforma estatal completa nem justifica atribuir a toda a tradição uma política demográfica coercitiva."
+    }
+  }
+}

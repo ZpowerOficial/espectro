@@ -345,12 +345,20 @@ StudySpectrum? spectrumFor(String key) {
   return null;
 }
 
-StudySpectrum? spectrumOf(StudySubject subject) =>
-    (_legacySpectrumIds.containsKey(subject.spectrumId)
-        ? spectrumFor(subject.key)
-        : null) ??
-    spectrumById(subject.spectrumId) ??
-    spectrumFor(subject.key);
+StudySpectrum? spectrumOf(StudySubject subject) {
+  // Institutional records without audited dimensions have no spectrum.
+  // Never revive a legacy hard-coded classification for these records.
+  if (subject.entry?.editorialBasis?.evidenceTier ==
+          'tier2_institutional_record' &&
+      subject.coveredDimensions == 0) {
+    return null;
+  }
+  return (_legacySpectrumIds.containsKey(subject.spectrumId)
+          ? spectrumFor(subject.key)
+          : null) ??
+      spectrumById(subject.spectrumId) ??
+      spectrumFor(subject.key);
+}
 
 String? normalizeSpectrumFilter(String? value) {
   if (value == null) return null;
@@ -380,7 +388,7 @@ String? normalizeSpectrumFilter(String? value) {
 /// 5: Eras & Regimes Históricos
 /// 6: Partidos & Movimentos
 /// 7: Debate Público & Divulgadores
-/// 8: Parlamentares · Voto Nominal (2003–2024)
+/// 8: Parlamentares · Voto Nominal
 int studyCategoryPriority(StudySubject s) {
   if (s.kind == 'personality') {
     return switch (s.vocation?.id) {
@@ -411,7 +419,7 @@ String studyCategorySectionTitle(StudySubject s) =>
       5 => 'Eras & Regimes Históricos',
       6 => 'Partidos & Movimentos',
       7 => 'Debate Público & Divulgadores',
-      8 => 'Parlamentares · Voto Nominal (2003–2024)',
+      8 => 'Parlamentares · Voto Nominal',
       _ => 'Outros verbetes',
     };
 

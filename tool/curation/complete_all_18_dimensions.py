@@ -344,6 +344,10 @@ def complete_currents() -> None:
 
 
 def complete_extended_personalities() -> None:
+    raise RuntimeError(
+        "EP7a: synthetic dimension completion is blocked pending EP7b; "
+        "do not impute institutional votes or evidence."
+    )
     ext_path = DATA / "personalities_extended.json"
     ext_raw = json.loads(ext_path.read_text(encoding="utf-8"))
     entries = ext_raw["entries"]
@@ -675,6 +679,10 @@ def update_coverage_audit() -> None:
 
 
 def main() -> None:
+    raise RuntimeError(
+        "EP7a: synthetic dimension completion is blocked pending EP7b; "
+        "do not impute institutional votes or evidence."
+    )
     complete_currents()
     complete_atlas_collection("personalities.json", "Personalidades Base")
     complete_extended_personalities()

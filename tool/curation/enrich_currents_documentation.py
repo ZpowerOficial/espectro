@@ -161,6 +161,7 @@ def source_title(basis: dict, url: str) -> str:
 
 
 def enrich_currents(currents: list[dict]) -> dict[str, int]:
+    raise SystemExit('EP7c1: gerador legado bloqueado; nao preencher coordenadas, ajustar distribuicoes ou promover fontes sem revisao documental.')
     added = Counter()
     entries_touched = 0
     for current in currents:
@@ -251,6 +252,7 @@ def enrich_personalities(personalities: list[dict]) -> dict[str, int]:
 
 
 def main() -> None:
+    raise SystemExit('EP7c1: gerador legado bloqueado; nao preencher coordenadas, ajustar distribuicoes ou promover fontes sem revisao documental.')
     titles, metadata = collect_source_maps()
 
     currents_path = DATA / "ideological_currents.json"

@@ -189,7 +189,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('P1.3: Atlas esclarece 1.405 parlamentares (2003–2024) e filtra períodos', (
+  testWidgets('P1.3: Atlas distingue fichas parlamentares de indivíduos e filtra períodos', (
     tester,
   ) async {
     await setViewport(tester, const Size(1440, 900));
@@ -204,16 +204,16 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('bancada parlamentar'), findsNothing);
-    expect(find.text('parlamentares (2003–2024)'), findsOneWidget);
+    expect(find.text('fichas parlamentares'), findsOneWidget);
     expect(find.text('1405'), findsOneWidget);
 
     await tester.tap(find.text('Parlamentares · Voto Nominal (1405)'));
     await tester.pumpAndSettle();
 
-    expect(find.text('Todos (2003–2024 · 1405)'), findsOneWidget);
-    expect(find.textContaining('Atuação recente (2023–2024'), findsOneWidget);
+    expect(find.text('Todas as fichas (1405)'), findsOneWidget);
+    expect(find.textContaining('Registros recentes (2023–2026'), findsOneWidget);
     expect(
-      find.textContaining('Legislaturas anteriores (2003–2022'),
+      find.textContaining('Demais fichas ('),
       findsOneWidget,
     );
     expect(tester.takeException(), isNull);

@@ -165,6 +165,7 @@ def make_triad_note(tid: str, mu: list[float], name: str) -> str:
 
 
 def complete_currents():
+    raise SystemExit('EP7c1: gerador legado bloqueado; nao preencher coordenadas, ajustar distribuicoes ou promover fontes sem revisao documental.')
     data = json.loads(CURRENTS_PATH.read_text(encoding="utf-8"))
     currents = data["currents"]
     print(f"Total de correntes lidas: {len(currents)}")

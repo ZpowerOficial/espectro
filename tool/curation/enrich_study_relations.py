@@ -543,6 +543,16 @@ def main() -> None:
         *reading_list_relations(entries),
         *core_personality_relations(entries),
     ]
+    # EP7b: documentary parliamentary records are not ideological relations.
+    quarantined = {
+        f"personality:{person['id']}"
+        for person in entries['personality']
+        if (person.get('editorialBasis') or {}).get('evidenceTier') == 'tier2_institutional_record'
+    }
+    if any(r['sourceKey'] in quarantined or r['targetKey'] in quarantined for r in existing):
+        raise RuntimeError('EP7b: unreviewed parliamentary relation in active catalog')
+    candidates = [r for r in candidates
+                  if r['sourceKey'] not in quarantined and r['targetKey'] not in quarantined]
     accepted = dedupe_and_validate(candidates, seen, keys)
     accepted.sort(key=lambda item: (item["sourceKey"], item["targetKey"]))
     raw["relations"] = existing + accepted

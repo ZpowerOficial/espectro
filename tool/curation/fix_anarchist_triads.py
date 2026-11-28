@@ -6,6 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 
+raise SystemExit('EP7c1: gerador legado bloqueado; nao preencher coordenadas, ajustar distribuicoes ou promover fontes sem revisao documental.')
+
 # -------------------------------------------------------------
 # 1. Update ideological_currents.json
 # -------------------------------------------------------------

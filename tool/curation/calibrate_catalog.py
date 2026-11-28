@@ -284,6 +284,7 @@ def make_triad_note(tid: str, mu: list[float], name: str) -> str:
     return descriptions.get(tid, f"Composição triádica calibrada para a matriz de {name}.")
 
 def apply_calibration():
+    raise SystemExit('EP7c1: gerador legado bloqueado; nao preencher coordenadas, ajustar distribuicoes ou promover fontes sem revisao documental.')
     data = json.loads(CURRENTS_PATH.read_text(encoding="utf-8"))
     currents = data["currents"]
 

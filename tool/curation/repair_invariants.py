@@ -6,6 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 
+raise SystemExit('EP7c1: gerador legado bloqueado; nao preencher coordenadas, ajustar distribuicoes ou promover fontes sem revisao documental.')
+
 # 1. Fix books_catalog.json (cultura -> controle in arma_teoria_cabral)
 books_path = ROOT / "assets/data/books_catalog.json"
 with open(books_path, "r", encoding="utf-8") as f:

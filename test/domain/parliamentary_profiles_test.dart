@@ -5,6 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:politico/data/app_data.dart';
 import 'package:politico/domain/models/study_models.dart';
 import 'package:politico/domain/models/study_sources.dart';
+import 'package:politico/domain/models/study_relations.dart';
+import 'package:politico/ui/features/atlas/study_taxonomy.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -17,7 +19,7 @@ void main() {
   });
 
   group('Parliamentary Profiles and Nominal Roll-Call Audit', () {
-    test('extended personalities contain 1404 Brazilian parliamentarians scored from roll calls', () {
+    test('extended personalities contain 1404 documentary profiles without inferred positions', () {
       final extJson = jsonDecode(File('assets/data/personalities_extended.json').readAsStringSync()) as Map<String, dynamic>;
       final entries = (extJson['entries'] as List<dynamic>).cast<Map<String, dynamic>>();
       final parliamentarians = entries.where((e) {
@@ -31,7 +33,9 @@ void main() {
         expect(p['id'], isNotEmpty);
         expect(p['name'], contains('('));
         expect(p['origin'], startsWith('Brasil'));
-        expect(p['spectrumId'], isIn(['radical_left', 'left', 'center', 'right', 'far_right', 'libertarian']));
+        expect(p['spectrumId'], isNull);
+        expect(p['quote'], isNull);
+        expect(p['triangles'], isEmpty);
 
         final basis = p['editorialBasis'] as Map<String, dynamic>;
         expect(basis['evidenceTier'], 'tier2_institutional_record');
@@ -47,63 +51,43 @@ void main() {
           );
         }
 
-        // Axes must only contain observed dimensions, with no 0.0 filling
+        // Missing coordinates are absent, never replaced by 0.0.
         final axes = (p['axes'] as Map<String, dynamic>).cast<String, num>();
-        expect(axes.length, inInclusiveRange(1, 12));
+        expect(axes, isEmpty);
+        expect(basis['nativeMatchingEligible'], isFalse);
       }
     });
 
-    test('prominent parliamentarians across all political spectra have verified votes', () {
-      final sample = <String, ({String spectrum, int minAxes})>{
-        'Tabata Amaral (SP)': (spectrum: 'left', minAxes: 10),
-        'Marcel van Hattem (RS)': (spectrum: 'right', minAxes: 10),
-        'Kim Kataguiri (SP)': (spectrum: 'right', minAxes: 10),
-        'Eduardo Bolsonaro (SP)': (spectrum: 'right', minAxes: 10),
-        'Gleisi Hoffmann (PR)': (spectrum: 'left', minAxes: 8),
-        'Guilherme Boulos (SP)': (spectrum: 'radical_left', minAxes: 8),
-        'Erika Hilton (SP)': (spectrum: 'radical_left', minAxes: 8),
-        'Nikolas Ferreira (MG)': (spectrum: 'right', minAxes: 8),
-        'Bia Kicis (DF)': (spectrum: 'far_right', minAxes: 10),
-        'Arthur Lira (AL)': (spectrum: 'far_right', minAxes: 8),
-        'Flávio Bolsonaro (RJ)': (spectrum: 'far_right', minAxes: 6),
-        'Romário (RJ)': (spectrum: 'right', minAxes: 8),
-        'Sergio Moro (PR)': (spectrum: 'right', minAxes: 5),
-      };
-
-      for (final entry in sample.entries) {
-        final matches = catalog.search(entry.key);
-        expect(
-          matches,
-          isNotEmpty,
-          reason: 'Parliamentarian ${entry.key} must be indexed and searchable',
+    test('documentary records remain searchable and cannot be compared', () async {
+      final records = catalog.subjects.where(
+        (s) => s.entry?.editorialBasis?.evidenceTier == 'tier2_institutional_record',
+      ).toList();
+      expect(records, hasLength(1404));
+      final reference = catalog.subjects.firstWhere((s) => s.kind == 'current');
+      for (final s in records) {
+        expect(catalog.find(s.key), isNotNull);
+        expect(s.coveredDimensions, 0);
+        expect(s.spectrumId, isNull);
+        expect(spectrumOf(s), isNull);
+        expect(catalog.compare(s, reference), isNull);
+        expect(relationsForStudy(s.key), isEmpty);
+        final basis = s.entry!.editorialBasis!;
+        final evidence = await data.loadDossierEvidence(
+          s.key,
+          shard: basis.dossierShard!,
+          allowedSourceUrls: basis.sourceUrls,
         );
-
-        final subject = matches.first;
-        expect(subject.entry, isNotNull);
-        expect(subject.spectrumId, entry.value.spectrum);
-        expect(subject.axes.length, greaterThanOrEqualTo(entry.value.minAxes));
-        expect(subject.entry!.highlights.first, contains('votações nominais'));
+        expect(evidence, isEmpty);
       }
-    });
-
-    test('lazy-loaded dimension evidence preserves nominal vote locators and rationales', () async {
-      final tabataSubject = catalog.search('Tabata Amaral').first;
-      final shard = tabataSubject.entry!.editorialBasis!.dossierShard!;
-      final sourceUrls = tabataSubject.entry!.editorialBasis!.sourceUrls;
-
-      final evidence = await data.loadDossierEvidence(
-        tabataSubject.key,
-        shard: shard,
-        allowedSourceUrls: sourceUrls,
-      );
-
-      expect(evidence, isNotEmpty);
-      for (final dim in evidence.values) {
-        expect(dim.status, 'institutional_vote');
-        expect(dim.isInstitutionalVote, isTrue);
-        expect(dim.locator, matches(RegExp(r"(PEC|PL|MPV|PLP|PDC|PDL)\s+\d+/\d+.*voto\s+'(Sim|Não)'")));
-        expect(dim.rationale, contains('votações nominais'));
-        expect(dim.sourceUrls, isNotEmpty);
+      final sample = records.firstWhere((s) => s.ideas.any(
+        (text) => text.contains('Registro nominal:'),
+      ));
+      expect(sample.ideas.any((text) => text.contains('sessão ')), isTrue);
+      expect(catalog.relatedForProfile(sample), isEmpty);
+      final pending = records.where((s) => s.subtitle.contains('identidade em revisão'));
+      expect(pending, hasLength(71));
+      for (final s in pending) {
+        expect(s.ideas.any((text) => text.contains('Registro nominal:')), isFalse);
       }
     });
 

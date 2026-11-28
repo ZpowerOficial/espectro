@@ -53,6 +53,7 @@ class _AtlasExplorerScreenState extends State<AtlasExplorerScreen> {
     return era.contains('2023') ||
         era.contains('2024') ||
         era.contains('2025') ||
+        era.contains('2026') ||
         scope.contains('2024–2025');
   }
 
@@ -166,7 +167,7 @@ class _AtlasExplorerScreenState extends State<AtlasExplorerScreen> {
           }
           // Por padrão em "Personalidade", exibe apenas o cânone intelectual e histórico
           // (Filósofos, Economistas, Cientistas Políticos/Sociólogos/Juristas e Estadistas),
-          // sem misturar os 1.405 parlamentares de voto nominal nem influenciadores de bolha.
+          // sem misturar registros parlamentares nem comunicadores.
           return s.isCanonicalSubject;
         }
         if (_kind != null) {
@@ -280,7 +281,7 @@ class _AtlasExplorerScreenState extends State<AtlasExplorerScreen> {
                             eyebrow: 'Catálogo e personalidades',
                             title: 'Siga uma ideia.\nDescubra as conexões.',
                             description:
-                                '$canonicalPersCount pensadores, economistas e estadistas, ${vm.data.catalog.currents.length} correntes, ${vm.data.atlas.books.length} obras clássicas e $parliamentariansCount indivíduos históricos com votações nominais no Congresso (2003–2024) nos 12 eixos e 6 tríades.',
+                                '$canonicalPersCount pensadores, economistas e estadistas, ${vm.data.catalog.currents.length} correntes, ${vm.data.atlas.books.length} obras clássicas e $parliamentariansCount fichas parlamentares. O painel nominal histórico (2003–2026) está separado das coordenadas em revisão.',
                           ),
                           if (_search.text.isEmpty) ...[
                             const SizedBox(height: 12),
@@ -306,13 +307,13 @@ class _AtlasExplorerScreenState extends State<AtlasExplorerScreen> {
                                     p,
                                     infoBadge: const MetricInfoBadge(
                                       tooltip:
-                                          'Indivíduos distintos com votos nominais registrados no Congresso entre 2003 e 2024 em múltiplas legislaturas — não equivale às cadeiras atualmente em exercício.',
+                                          'Contagem de fichas do Atlas, não de pessoas únicas ou cadeiras em exercício. Há identidades em revisão.',
                                       semanticLabel:
                                           'Explicação sobre a contagem histórica de parlamentares',
                                       size: 13,
                                     ),
                                   ),
-                                  _buildCompactStatItem('18/18', 'dim.', p),
+                                  _buildCompactStatItem('18', 'dim. do modelo', p),
                                 ],
                               )
                             else
@@ -335,11 +336,11 @@ class _AtlasExplorerScreenState extends State<AtlasExplorerScreen> {
                                   _buildStatBadge(
                                     context,
                                     '$parliamentariansCount',
-                                    'parlamentares (2003–2024)',
+                                    'fichas parlamentares',
                                     p,
                                     infoBadge: const MetricInfoBadge(
                                       tooltip:
-                                          'Indivíduos distintos com votos nominais registrados no Congresso entre 2003 e 2024 em múltiplas legislaturas — não equivale às cadeiras atualmente em exercício.',
+                                          'Contagem de fichas do Atlas, não de pessoas únicas ou cadeiras em exercício. Há identidades em revisão.',
                                       semanticLabel:
                                           'Explicação sobre a contagem histórica de parlamentares',
                                       size: 13,
@@ -347,8 +348,8 @@ class _AtlasExplorerScreenState extends State<AtlasExplorerScreen> {
                                   ),
                                   _buildStatBadge(
                                     context,
-                                    '18/18',
-                                    'dimensões por ficha',
+                                    '18',
+                                    'dimensões do modelo',
                                     p,
                                   ),
                                 ],
@@ -498,7 +499,7 @@ class _AtlasExplorerScreenState extends State<AtlasExplorerScreen> {
                           if (_kind == _parliamentaryKindLabel) ...[
                             const SizedBox(height: 12),
                             Text(
-                              'Recorte histórico de $parliamentariansCount indivíduos distintos com votações nominais catalogadas entre 2003 e 2024 em múltiplas legislaturas (não corresponde apenas às cadeiras atualmente em exercício).',
+                              '$parliamentariansCount fichas parlamentares. O painel histórico revisado abrange 2003–2026; não é o histórico legislativo completo. Identidades e coordenadas em revisão são assinaladas nas fichas.',
                               style: Theme.of(context).textTheme.bodySmall?.copyWith(
                                 color: p.inkSoft,
                               ),
@@ -511,15 +512,15 @@ class _AtlasExplorerScreenState extends State<AtlasExplorerScreen> {
                                 for (final (periodId, label) in [
                                   (
                                     null,
-                                    'Todos (2003–2024 · $parliamentariansCount)',
+                                    'Todas as fichas ($parliamentariansCount)',
                                   ),
                                   (
                                     'recent',
-                                    'Atuação recente (2023–2024 · $recentParlCount)',
+                                    'Registros recentes (2023–2026 · $recentParlCount)',
                                   ),
                                   (
                                     'legacy',
-                                    'Legislaturas anteriores (2003–2022 · $legacyParlCount)',
+                                    'Demais fichas ($legacyParlCount)',
                                   ),
                                 ])
                                   ChoiceChip(

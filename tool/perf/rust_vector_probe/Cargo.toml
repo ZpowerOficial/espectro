@@ -1,0 +1,13 @@
+[package]
+name = "epack_rust_probe"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+serde_json = "1.0"
+
+[lib]
+name = "espectro_core"
+path = "src/lib.rs"
+crate-type = ["cdylib", "rlib"]

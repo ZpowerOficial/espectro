@@ -1,0 +1,1643 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c3a",
+  "profiles": {
+    "socialismo_guildista": {
+      "legacyProfile": {
+        "id": "socialismo_guildista",
+        "name": "Socialismo Guildista (Guild Socialism)",
+        "family": "Socialismo descentralizado e democrático",
+        "summary": "Corrente socialista britânica do início do século XX que propôs levar a democracia à organização da indústria mediante associações autogeridas de trabalhadores. Na formulação de G. D. H. Cole, a representação dos produtores deve conviver com instituições voltadas aos consumidores e às funções comunitárias. A referência medieval diz respeito ao princípio do autogoverno industrial, não à restauração da produção medieval.",
+        "keyIdeas": [
+          "Autogoverno industrial por guildas de trabalhadores",
+          "Democracia econômica e participação na direção do trabalho",
+          "Articulação institucional entre produtores, consumidores e comunidade"
+        ],
+        "axes": {
+          "estrutura": {
+            "mu": -0.7,
+            "sigma": 0.26,
+            "relevance": 0.85,
+            "note": "Federação funcional de guildas industriais e comunas autônomas locais."
+          },
+          "representacao": {
+            "mu": -0.88,
+            "sigma": 0.24,
+            "relevance": 0.9,
+            "note": "Democracia funcional direta nos locais de trabalho e eleição de delegados."
+          },
+          "poder": {
+            "mu": 0.6,
+            "sigma": 0.28,
+            "relevance": 0.8,
+            "note": "Rejeição à onipotência estatal e defesa da descentralização corporativa cívica."
+          },
+          "imigracao": {
+            "mu": 0.45,
+            "sigma": 0.32,
+            "relevance": 0.65,
+            "note": "Cooperação entre povos e solidariedade profissional internacional de guildas."
+          },
+          "diplomacia": {
+            "mu": 0.5,
+            "sigma": 0.3,
+            "relevance": 0.7,
+            "note": "Redes federativas globais de produtores para intercâmbio equitativo."
+          },
+          "intervencao": {
+            "mu": 0.1,
+            "sigma": 0.35,
+            "relevance": 0.6,
+            "note": "Coordenação mista entre conselhos municipais e guildas sem lucro capitalista."
+          },
+          "economia": {
+            "mu": -0.88,
+            "sigma": 0.24,
+            "relevance": 0.9,
+            "note": "Propriedade pública confiada à gestão autônoma das guildas operárias."
+          },
+          "controle": {
+            "mu": -0.8,
+            "sigma": 0.26,
+            "relevance": 0.85,
+            "note": "Remuneração regulada democraticamente por normas internas de cada guilda."
+          },
+          "comercio": {
+            "mu": -0.15,
+            "sigma": 0.35,
+            "relevance": 0.5,
+            "note": "Comércio planejado contratualmente entre federações de produtores e consumidores."
+          },
+          "religiao": {
+            "mu": -0.55,
+            "sigma": 0.3,
+            "relevance": 0.7,
+            "note": "Secularismo tolerante com ampla autonomia ética das associações comunitárias."
+          },
+          "moral": {
+            "mu": -0.4,
+            "sigma": 0.32,
+            "relevance": 0.65,
+            "note": "Ética do artesanato, excelência no trabalho e dignidade profissional do trabalhador."
+          },
+          "tecnologia": {
+            "mu": -0.35,
+            "sigma": 0.3,
+            "relevance": 0.7,
+            "note": "Tecnologia industrial humanizada, evitando a desumanização fabril repetitiva."
+          }
+        },
+        "triangles": {
+          "0": {
+            "mu": [
+              0.65,
+              0.25,
+              0.1
+            ],
+            "sigma": 0.24,
+            "relevance": 0.88,
+            "note": "Autogestão cooperativa por guildas e propriedade descentralizada."
+          },
+          "1": {
+            "mu": [
+              0.55,
+              0.3,
+              0.15
+            ],
+            "sigma": 0.26,
+            "relevance": 0.8,
+            "note": "Representação funcional de produtores e consumidores em equilíbrio."
+          },
+          "2": {
+            "mu": [
+              0.7,
+              0.2,
+              0.1
+            ],
+            "sigma": 0.24,
+            "relevance": 0.85,
+            "note": "Igualdade básica e recompensa pela contribuição criativa ao ofício."
+          },
+          "3": {
+            "mu": [
+              0.25,
+              0.35,
+              0.4
+            ],
+            "sigma": 0.28,
+            "relevance": 0.75,
+            "note": "Organização baseada em comunidades produtivas locais autônomas."
+          },
+          "4": {
+            "mu": [
+              0.65,
+              0.25,
+              0.1
+            ],
+            "sigma": 0.25,
+            "relevance": 0.8,
+            "note": "Internacionalismo pacifista ancorado em laços profissionais fraternos."
+          },
+          "5": {
+            "mu": [
+              0.3,
+              0.6,
+              0.1
+            ],
+            "sigma": 0.26,
+            "relevance": 0.8,
+            "note": "Aperfeiçoamento dos métodos produtivos preservando a autonomia do artífice."
+          }
+        },
+        "spectrumId": "left",
+        "editorialBasis": {
+          "status": "editorial_provisional",
+          "reviewedAt": "2026-11-04",
+          "scope": "EP7c2a: revisão parcial da definição e das referências deste recorte. Coordenadas, notas dimensionais, relevâncias e dispersões legadas continuam sem validação.",
+          "sourceUrls": [
+            "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+            "https://www.routledge.com/Guild-Socialism-Restated/Cole/p/book/9780203839584"
+          ],
+          "coordinateMethod": "Inferências editoriais ordinais.",
+          "limitations": [
+            "A revisão atual é bibliográfica e conceitual, não uma validação das 18 dimensões ou do resultado numérico.",
+            "O recorte de Cole não resolve o desenho constitucional de toda a tradição nem posições sobre política externa ou tecnologia.",
+            "Valores legados preservados exclusivamente para regressão; não usar como diagnóstico ou publicação validada."
+          ],
+          "empiricallyValidated": false,
+          "nativeMatchingEligible": true,
+          "diagnosticEligibilityMethod": "Mínimo editorial de 8 dimensões parametrizadas; o motor exige também 60% das dimensões válidas do usuário em comum. Não é certificação histórica ou psicométrica e não depende do espectro ou do caráter do regime.",
+          "sourceMetadata": {
+            "https://www.marxists.org/archive/cole/1922/guild-socialism.htm": "EP7c2a — Texto primário consultado · Encyclopædia Britannica, 12ª ed.; parágrafos iniciais e discussão da organização das guildas; transcrição digital",
+            "https://www.routledge.com/Guild-Socialism-Restated/Cole/p/book/9780203839584": "EP7c2a — Descrição editorial consultada · Descrição editorial e sumário: The Consumer; The Structure of the Commune. Não foi feita leitura integral do livro."
+          },
+          "sourceTitles": {
+            "https://www.marxists.org/archive/cole/1922/guild-socialism.htm": "G. D. H. Cole — Guild Socialism (1922)",
+            "https://www.routledge.com/Guild-Socialism-Restated/Cole/p/book/9780203839584": "G. D. H. Cole — Guild Socialism Restated (1920)"
+          },
+          "dimensionEvidence": {
+            "axis:representacao": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:economia": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:controle": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:estrutura": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:poder": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:imigracao": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:diplomacia": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:intervencao": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:comercio": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:religiao": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:moral": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "axis:tecnologia": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "triad:0": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "triad:1": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "triad:2": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "triad:3": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "triad:4": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            },
+            "triad:5": {
+              "status": "unreviewed",
+              "locator": "EP7c1: revisão documental por trecho pendente.",
+              "rationale": "A referência bibliográfica anterior não demonstra sustentação desta dimensão. A coordenada legada não foi validada; a ausência de revisão não implica ausência de evidência histórica.",
+              "sourceUrls": []
+            }
+          },
+          "coordinateReviewPending": true
+        },
+        "bibliographyAuditBatch": "sources-2026-11-05",
+        "documentationBatch": "documentation-synthesis-2026-11-13"
+      },
+      "legacyProfileSha256": "f7f6ce7d346cad90c6095e42439e44e2fa783a9ce0015c73160aaf433e4b39ef",
+      "activeProfileSha256": "b7524a23618f700797bd559ea2445de21cbf907875ec972dc5830fef69beb8eb",
+      "legacyRelations": [
+        {
+          "sourceKey": "current:socialismo_guildista",
+          "targetKey": "current:anarquismo_filosofico",
+          "label": "Fonte documental compartilhada",
+          "note": "As duas correntes registram o mesmo documento como referência. Compartilhar a fonte não prova acordo doutrinário, influência nem filiação; serve para leitura comparada e para localizar divergências de interpretação.",
+          "sourceUrl": "https://theanarchistlibrary.org/library/godwin-political-justice",
+          "kind": "debate"
+        },
+        {
+          "sourceKey": "personality:william_godwin",
+          "targetKey": "current:socialismo_guildista",
+          "label": "Referência documental da corrente",
+          "note": "A fonte registrada para a corrente 'Socialismo Guildista (Guild Socialism)' é atribuída a William Godwin. O vínculo permite estudar a relação entre autor e tradição; não equivale a filiação a todas as variantes nem a endosso de toda a obra.",
+          "sourceUrl": "https://theanarchistlibrary.org/library/godwin-political-justice",
+          "kind": "tradition"
+        }
+      ],
+      "activeRelations": [
+        {
+          "sourceKey": "current:socialismo_guildista",
+          "targetKey": "current:sindicalismo_revolucionario",
+          "label": "Recepção e distinção do sindicalismo",
+          "note": "Cole (1922) situa a evolução da corrente na discussão do sindicalismo francês e do industrial unionism. Russell (1918), cap. III, distingue o sindicalismo da proposta britânica de articular representação de produtores e consumidores. A relação histórica não implica identidade entre doutrinas ou equivalência de coordenadas.",
+          "sourceUrl": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+          "kind": "reception"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+          "title": "G. D. H. Cole — Guild Socialism (Encyclopædia Britannica, 12ª ed., 1922)",
+          "access": "Transcrição do verbete consultada; relato de participante, não historiografia neutra. Parágrafos sobre origem, League, sindicatos, autogoverno e Estado."
+        },
+        {
+          "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+          "title": "G. D. H. Cole — Guild Socialism Re-Stated (London: Leonard Parsons, 1920), transcrição digital",
+          "access": "Trechos em OCR consultados, com páginas impressas; prefácio e passagens dos caps. I, III, IV, VI, VII, VIII, XI e XII. OCR pode conter erros; não se declara leitura integral nem conferência fac-similar."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File%3AGuild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+          "title": "Guild Socialism Re-Stated (1920) — registro da edição digitalizada",
+          "access": "Registro bibliográfico e acesso ao fac-símile; não utilizado como se todas as páginas tivessem sido lidas."
+        },
+        {
+          "url": "https://www.gutenberg.org/files/690/690-h/690-h.htm",
+          "title": "Bertrand Russell — Proposed Roads to Freedom (1918), cap. III, The Syndicalist Revolt",
+          "access": "Texto consultado no Project Gutenberg; exposição contemporânea de um panfleto da League e comparação com sindicalismo. As preferências de Russell não são posições coletivas do movimento."
+        },
+        {
+          "url": "https://openlibrary.org/books/OL7088886M/National_guilds",
+          "title": "S. G. Hobson — National Guilds: An Inquiry into the Wage System and the Way Out (1914)",
+          "access": "Registro bibliográfico Open Library (G. Bell and Sons); obra não lida integralmente nesta revisão. Cole (1922) identifica Orage como editor."
+        },
+        {
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/09672567.2019.1622753",
+          "title": "Joseph Persky e Kirsten Madden — The economic content of G.D.H. Cole’s guild socialism (2019), EJHET 26(3), 427–463",
+          "access": "DOI 10.1080/09672567.2019.1622753; resumo e notas indexadas consultados, acesso integral não confirmado. Discussão sobre motivações, estrutura institucional e divergências internas."
+        },
+        {
+          "url": "https://academic.oup.com/tcbh/article-abstract/11/2/135/1714678",
+          "title": "David Blaazer — Guild Socialists after Guild Socialism (2000), Twentieth Century British History 11(2), 135–155",
+          "access": "DOI 10.1093/tcbh/11.2.135; resumo consultado, não texto integral. Recepção nos anos 1930 e diferenças entre Cole e Hobson."
+        }
+      ],
+      "findings": [
+        {
+          "dimension": "axis:estrutura",
+          "anchors": [
+            {
+              "uid": "axis:estrutura_01",
+              "item": {
+                "id": "estrutura_01",
+                "axisId": "estrutura",
+                "text": "Estados e municípios devem ter autonomia para decidir sobre seus próprios assuntos, sem depender do governo federal.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 31,
+                    "end": 40,
+                    "term": "Autonomia",
+                    "definition": "Poder de decidir os próprios assuntos sem pedir permissão a um governo superior."
+                  }
+                ],
+                "help": {
+                  "agree": "Estados e municípios decidem sozinhos sobre transporte local, urbanismo e segurança, sem pedir aval ao governo federal.",
+                  "disagree": "O governo federal pode intervir e ter a palavra final em assuntos locais.",
+                  "note": "A pergunta mede quanto poder fica nos governos locais. Quem quer um Estado mínimo, ou nenhum, também concorda: o que importa é tirar poder do centro.",
+                  "agreeExample": "Suíça, onde os cantões definem seus próprios impostos, escolas e polícia.",
+                  "disagreeExample": "França, onde um préfet nomeado pelo governo central representa o Estado em cada departamento."
+                }
+              }
+            },
+            {
+              "uid": "axis:estrutura_21",
+              "item": {
+                "id": "estrutura_21",
+                "axisId": "estrutura",
+                "text": "Cada estado deveria poder definir seu próprio código penal e o rigor das penas aplicadas em seu território.",
+                "agreePole": "LEFT",
+                "weight": 1.25,
+                "terms": [
+                  {
+                    "start": 46,
+                    "end": 58,
+                    "term": "Código penal",
+                    "definition": "Conjunto de leis que define quais condutas são crimes e quais penas se aplicam a cada uma."
+                  }
+                ],
+                "help": {
+                  "agree": "Cada estado elabora suas próprias leis criminais e decide o tamanho das penas para delitos cometidos dentro de suas fronteiras.",
+                  "disagree": "O direito penal continua unificado em lei nacional, com os mesmos crimes e penas em todo o país.",
+                  "note": "Mede o federalismo penal: se a definição de crimes e punições deve ser regionalizada ou idêntica na nação inteira.",
+                  "agreeExample": "Estados Unidos, onde cada um dos 50 estados possui código penal próprio e regras distintas sobre penas.",
+                  "disagreeExample": "Brasil, onde a Constituição reserva exclusivamente à União a competência para legislar sobre direito penal."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. VII, pp. 124–138; Cole (1922), discussão da função do Estado.",
+            "rationale": "Cole propõe organismos funcionais e comunas locais, regionais e nacionais com competências diferenciadas. Essa descentralização é relevante ao polo federal, mas não equivale a defender toda a distribuição de competências entre estados de uma federação contemporânea; Hobson e outros guildistas divergiam sobre o Estado. Não há intensidade numérica demonstrada.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:representacao",
+          "anchors": [
+            {
+              "uid": "axis:representacao_01",
+              "item": {
+                "id": "representacao_01",
+                "axisId": "representacao",
+                "text": "Eleições livres devem ser mantidas mesmo quando elegem governos ruins.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "O resultado de uma eleição livre deve ser respeitado, mesmo quando o povo elege um governo que você considera ruim.",
+                  "disagree": "Quando uma eleição produz um governo ruim, é aceitável limitar ou anular o resultado.",
+                  "note": "Mede se o povo tem a palavra final, mesmo errando. Quem rejeita eleições por rejeitar o Estado deve pensar só em se o povo deve decidir, e não uma elite ou tribunal.",
+                  "agreeExample": "Estados Unidos, onde Al Gore reconheceu a derrota em 2000 depois que a Suprema Corte interrompeu a recontagem na Flórida.",
+                  "disagreeExample": "Romênia, cujo Tribunal Constitucional anulou o primeiro turno da eleição presidencial de 2024."
+                }
+              }
+            },
+            {
+              "uid": "axis:representacao_21",
+              "item": {
+                "id": "representacao_21",
+                "axisId": "representacao",
+                "text": "Uma parcela relevante do orçamento público deveria ser decidida diretamente pelos moradores em votações de orçamento participativo.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 107,
+                    "end": 130,
+                    "term": "Orçamento participativo",
+                    "definition": "Mecanismo em que moradores debatem e votam diretamente em quais obras e serviços uma parte do dinheiro público será aplicada."
+                  }
+                ],
+                "help": {
+                  "agree": "Cidadãos escolhem diretamente em assembleias ou plataformas digitais onde investir parte das verbas públicas de sua cidade ou estado.",
+                  "disagree": "A alocação das verbas públicas fica reservada a técnicos e governantes, sem fatiar o orçamento em votações populares diretas.",
+                  "note": null,
+                  "agreeExample": "Porto Alegre a partir de 1989 e Paris desde 2014, cidades que destinaram fatias expressivas de investimentos à votação direta dos moradores.",
+                  "disagreeExample": "Singapura, onde a alocação orçamentária é planejada integralmente pelo Ministério das Finanças e aprovada sem votações populares locais."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1922), definição da National Guilds League e discussão da eleição de supervisores; Cole (1920), cap. VII, pp. 125–128.",
+            "rationale": "A democracia funcional é constitutiva do projeto: a gestão industrial responde aos trabalhadores e a coordenação incorpora outras organizações e cidadãos. Cole não reduz democracia ao parlamentarismo, e suas comunas não são simplesmente uma democracia direta de todos os assuntos. Não atribuir respostas sobre cada instituição eleitoral moderna.",
+            "sourceUrls": [
+              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:poder",
+          "anchors": [
+            {
+              "uid": "axis:poder_01",
+              "item": {
+                "id": "poder_01",
+                "axisId": "poder",
+                "text": "Operações policiais rigorosas devem ser usadas contra o crime em áreas dominadas por facções.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 85,
+                    "end": 92,
+                    "term": "Facções",
+                    "definition": "Grupos criminosos organizados que costumam controlar territórios e atividades ilegais."
+                  }
+                ],
+                "help": {
+                  "agree": "A polícia usa força e operações duras, como incursões armadas, para retomar áreas dominadas por facções.",
+                  "disagree": "A ação policial nessas áreas é mais contida, com mais inteligência e prevenção do que confronto.",
+                  "note": "A pergunta mede o rigor do Estado contra o crime. Quem quer acabar com a polícia estatal, ou trocá-la por policiamento comunitário ou privado, fica do lado de discordar.",
+                  "agreeExample": "El Salvador, sob regime de exceção desde março de 2022, que suspende garantias legais para combater gangues.",
+                  "disagreeExample": "Escócia, cuja polícia criou em 2005 uma unidade que trata a violência como problema de saúde pública."
+                }
+              }
+            },
+            {
+              "uid": "axis:poder_02",
+              "item": {
+                "id": "poder_02",
+                "axisId": "poder",
+                "text": "O consumo de maconha por adultos não deveria ser crime.",
+                "agreePole": "RIGHT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "Um adulto pode usar maconha sem ser tratado como criminoso.",
+                  "disagree": "Usar maconha continua sendo crime, mesmo para adultos.",
+                  "note": "A pergunta é sobre ser crime. Quem defende descriminalizar, mas manter regras ou tratar o tema como saúde, fica no meio: Neutro ou a opção mais próxima.",
+                  "agreeExample": "Alemanha, que legalizou em 2024 a posse de até 25 gramas de maconha.",
+                  "disagreeExample": "Japão, que tornou crime o próprio uso de maconha em dezembro de 2024, com até sete anos de prisão."
+                }
+              }
+            },
+            {
+              "uid": "axis:poder_03",
+              "item": {
+                "id": "poder_03",
+                "axisId": "poder",
+                "text": "O Estado deveria poder monitorar conversas digitais para combater e prevenir crimes.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "O Estado pode ler e monitorar conversas digitais, como mensagens e chamadas, para prevenir ou investigar crimes.",
+                  "disagree": "O Estado não pode monitorar conversas digitais, nem para combater crimes.",
+                  "note": "Mede o acesso do Estado às comunicações privadas. Quem confia em criptografia e privacidade como direito, seja libertário ou anarquista, discorda.",
+                  "agreeExample": "Reino Unido, cuja Lei de Poderes de Investigação de 2016 permite interceptar comunicações em massa com mandado.",
+                  "disagreeExample": "União Europeia, cujo tribunal superior anulou em 2014 a diretiva de retenção geral de dados."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. VII, pp. 128–129; cap. VIII, pp. 149–151; Cole (1922), discussão da liberdade no trabalho.",
+            "rationale": "A autonomia e a dispersão do poder são objetivos institucionais. Cole admite polícia e um sistema jurídico comunal quando necessários, o que impede inferir rejeição de toda coerção. A liberdade industrial não demonstra uma posição sobre drogas, vigilância digital ou penas criminais.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:imigracao",
+          "anchors": [
+            {
+              "uid": "axis:imigracao_01",
+              "item": {
+                "id": "imigracao_01",
+                "axisId": "imigracao",
+                "text": "Quem imigra para um país deve aprender o idioma e adotar os costumes locais.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "Quem imigra deve aprender o idioma local e adotar os costumes do país, como forma de integração.",
+                  "disagree": "Quem imigra pode manter seu idioma e seus costumes, sem precisar adotar os locais.",
+                  "note": "A pergunta mede o que se espera de quem já vive no país, e não quantas pessoas devem entrar. Quem defende fronteiras abertas, mas espera que o imigrante se integre por conta própria, concorda.",
+                  "agreeExample": "Países Baixos, onde quem chega precisa passar num exame de integração cívica para ficar.",
+                  "disagreeExample": "Canadá, com política oficial de multiculturalismo desde 1971."
+                }
+              }
+            },
+            {
+              "uid": "axis:imigracao_21",
+              "item": {
+                "id": "imigracao_21",
+                "axisId": "imigracao",
+                "text": "A concessão de cidadania a estrangeiros deve exigir aprovação em exame de língua portuguesa e história do Brasil.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 15,
+                    "end": 24,
+                    "term": "Cidadania",
+                    "definition": "Condição legal de membro pleno de um país, com direitos civis e políticos como votar e obter passaporte."
+                  }
+                ],
+                "help": {
+                  "agree": "Para se tornar cidadão, o imigrante precisa passar em prova oficial de idioma nacional e história do país.",
+                  "disagree": "A cidadania pode ser concedida por tempo de residência, sem exigir aprovação em provas de história ou idioma.",
+                  "note": "Mede os requisitos para a naturalização, e não a permissão para visitar ou trabalhar temporariamente no país.",
+                  "agreeExample": "Estados Unidos e Alemanha, que aplicam testes formais de idioma, história e instituições aos candidatos à cidadania.",
+                  "disagreeExample": "Argentina, onde a cidadania após dois anos de residência judicialmente comprovada não exige exame histórico formal."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "insufficient",
+            "locator": "Cole (1920), cap. XII, pp. 208–210 e 216 (relações entre comunidades, não política migratória).",
+            "rationale": "A cooperação internacional e o respeito à diversidade entre comunidades não estabelecem normas de cidadania, admissão de estrangeiros, assimilação ou integração multicultural dentro de um país. As fontes delimitadas não sustentam um polo migratório. Não extrapolar solidariedade operária para imigração.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:diplomacia",
+          "anchors": [
+            {
+              "uid": "axis:diplomacia_01",
+              "item": {
+                "id": "diplomacia_01",
+                "axisId": "diplomacia",
+                "text": "Um país deve manter Forças Armadas fortes para ser respeitado no mundo.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "O país investe em Forças Armadas fortes, porque poder militar é o que garante respeito no cenário internacional.",
+                  "disagree": "O país ganha respeito pela diplomacia, pela economia e pela cultura, sem depender de Forças Armadas fortes.",
+                  "note": "A pergunta mede o valor do poder militar. Quem quer um Estado pequeno por princípio, e não por pacifismo, deve pensar só em se a força militar é o que dá respeito a um país.",
+                  "agreeExample": "Polônia, que gastou 4,3% do PIB com defesa em 2025, a maior proporção da OTAN.",
+                  "disagreeExample": "Irlanda, neutra e com gasto de cerca de 0,2% do PIB em defesa em 2025, o menor da UE."
+                }
+              }
+            },
+            {
+              "uid": "axis:diplomacia_02",
+              "item": {
+                "id": "diplomacia_02",
+                "axisId": "diplomacia",
+                "text": "Negociação e diplomacia devem ser esgotadas antes de qualquer ação militar.",
+                "agreePole": "RIGHT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "Antes de usar a força, o país esgota as negociações e a diplomacia, mesmo que isso demore.",
+                  "disagree": "O país pode agir militarmente sem esgotar antes a negociação, se achar necessário.",
+                  "note": null,
+                  "agreeExample": "Argentina e Chile, que aceitaram a mediação papal sobre o Canal de Beagle em 1978 e assinaram um tratado em 1984.",
+                  "disagreeExample": "Índia, que atacou alvos no Paquistão em maio de 2025, duas semanas após o atentado de Pahalgam."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. VIII, pp. 151–153; cap. XII, pp. 209–211, 216.",
+            "rationale": "Cole almeja cooperação pacífica entre comunidades e critica a intervenção militar aliada no contexto russo. Também admite forças armadas sob controle da comuna nacional enquanto a guerra for possível. Não inferir pacifismo absoluto, desarmamento unilateral ou uma posição em todas as questões modernas de defesa.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:intervencao",
+          "anchors": [
+            {
+              "uid": "axis:intervencao_01",
+              "item": {
+                "id": "intervencao_01",
+                "axisId": "intervencao",
+                "text": "Nenhum país tem o direito de tentar mudar o governo de outro.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "Nenhum país pode tentar derrubar ou trocar o governo de outro, nem por sanção, financiamento de opositores ou golpe.",
+                  "disagree": "Em certos casos, como ditaduras brutais, um país pode tentar mudar o governo de outro.",
+                  "note": "A pergunta mede o direito de interferir em outro país. Quem apoia a derrubada de um governo por razões ideológicas ou de interesse deve discordar, mesmo que ache isso legítimo.",
+                  "agreeExample": "México, cuja Doutrina Estrada, de 1930, se recusa a julgar os governos de outros países.",
+                  "disagreeExample": "Tanzânia, que invadiu Uganda em 1979 e derrubou Idi Amin."
+                }
+              }
+            },
+            {
+              "uid": "axis:intervencao_02",
+              "item": {
+                "id": "intervencao_02",
+                "axisId": "intervencao",
+                "text": "O Brasil deve pressionar outros países quando o interesse nacional está em jogo.",
+                "agreePole": "RIGHT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 48,
+                    "end": 66,
+                    "term": "Interesse nacional",
+                    "definition": "O que o governo considera bom para o país como um todo, como segurança, economia e influência no mundo."
+                  }
+                ],
+                "help": {
+                  "agree": "O país usa pressão política, econômica ou diplomática sobre outros países para defender o interesse nacional.",
+                  "disagree": "O país não pressiona outros países, nem para defender seu interesse nacional.",
+                  "note": "A pergunta liga pressionar outros países ao interesse nacional. Quem apoia pressão por razões humanitárias deve pensar só no interesse nacional.",
+                  "agreeExample": "China, que restringiu importações de cevada, vinho e carvão australianos em 2020 durante uma disputa política.",
+                  "disagreeExample": "Austrália, que respondeu a essas restrições com processos na OMC, não com medidas próprias."
+                }
+              }
+            },
+            {
+              "uid": "axis:intervencao_21",
+              "item": {
+                "id": "intervencao_21",
+                "axisId": "intervencao",
+                "text": "O país deve manter relações diplomáticas com qualquer governo que controle efetivamente outro Estado, sem julgar seu regime interno.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "A diplomacia trata com quem governa de fato outro país, sem usar o reconhecimento diplomático para aprovar ou reprovar regimes estrangeiros.",
+                  "disagree": "O país pode romper relações ou recusar reconhecimento a governos estrangeiros ilegítimos ou hostis aos seus interesses.",
+                  "note": null,
+                  "agreeExample": "Doutrina Estrada, formulada pelo México em 1930, que rejeita usar o reconhecimento diplomático como julgamento político de outros governos.",
+                  "disagreeExample": "Doutrina Betancourt na Venezuela dos anos 1960 e rupturas diplomáticas ocidentais usadas para isolar governos surgidos de golpes."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. XII, pp. 208–213; cap. VIII, pp. 151–153.",
+            "rationale": "A liberdade de cada comunidade para organizar sua vida social e a crítica às operações contra a Rússia oferecem contexto de autonomia internacional. Não definem todas as condições de sanções, alianças ou intervenções humanitárias. O eixo trata de política externa, não de planejamento econômico; a justificativa antiga não corresponde à dimensão.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:economia",
+          "anchors": [
+            {
+              "uid": "axis:economia_01",
+              "item": {
+                "id": "economia_01",
+                "axisId": "economia",
+                "text": "Sou a favor de uma revolução para redistribuir o poder econômico concentrado nas mãos de poucos.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 34,
+                    "end": 46,
+                    "term": "Redistribuir",
+                    "definition": "Tirar de quem tem mais para dar a quem tem menos, por meio de impostos, leis ou programas públicos."
+                  }
+                ],
+                "help": {
+                  "agree": "Uma ruptura revolucionária é aceitável para tirar o poder econômico de poucos e redistribuí-lo.",
+                  "disagree": "O poder econômico não deve ser redistribuído por revolução, seja por preferir reformas legais ou por não querer redistribuir.",
+                  "note": "A pergunta junta redistribuição e revolução. Quem quer redistribuir por vias legais deve pensar só na redistribuição.",
+                  "agreeExample": "México, cuja revolução de 1910 levou à reforma agrária escrita na Constituição de 1917.",
+                  "disagreeExample": "Brasil, que redistribui renda pelo Bolsa Família, criado por lei em 2004."
+                }
+              }
+            },
+            {
+              "uid": "axis:economia_02",
+              "item": {
+                "id": "economia_02",
+                "axisId": "economia",
+                "text": "Serviços públicos deveriam ser prestados por empresas privadas quando houver concorrência.",
+                "agreePole": "RIGHT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "Onde há concorrência, como em transporte ou telefonia, empresas privadas prestam o serviço no lugar do Estado.",
+                  "disagree": "Esses serviços seguem com o Estado, mesmo quando poderia haver concorrência entre empresas.",
+                  "note": "A pergunta compara o Estado com empresas privadas. Quem defende que a comunidade ou os próprios trabalhadores assumam o serviço, sem Estado nem empresa, pode responder Neutro.",
+                  "agreeExample": "Reino Unido, que privatizou a British Telecom em 1984 e a British Gas em 1986.",
+                  "disagreeExample": "Uruguai, onde a estatal Antel ainda detém o monopólio da telefonia fixa."
+                }
+              }
+            },
+            {
+              "uid": "axis:economia_03",
+              "item": {
+                "id": "economia_03",
+                "axisId": "economia",
+                "text": "Empresas consideradas estratégicas devem permanecer sob controle público.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 22,
+                    "end": 34,
+                    "term": "Estratégico",
+                    "definition": "Setor ou empresa essencial para o país funcionar ou se defender, como energia, petróleo, água ou tecnologia."
+                  }
+                ],
+                "help": {
+                  "agree": "Empresas ligadas a setores vitais, como petróleo, energia e telecomunicações, ficam sob controle do Estado.",
+                  "disagree": "Empresas desses setores podem ser privadas, como qualquer outra.",
+                  "note": "Mede o controle público de empresas estratégicas. Quem quer controle dos trabalhadores ou da comunidade, e não do Estado, deve pensar só em se elas ficam fora das mãos de donos privados.",
+                  "agreeExample": "Noruega, cujo Estado detém cerca de dois terços da petroleira Equinor.",
+                  "disagreeExample": "Reino Unido, que vendeu suas últimas ações da BP em 1987."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. XI, pp. 204–207; Cole (1922), parágrafos sobre nacionalização com controle dos trabalhadores; Russell (1918), cap. III, exposição do primeiro panfleto da League.",
+            "rationale": "O núcleo maduro combina propriedade pública ou social dos meios de produção e administração democrática por guildas; não confundir propriedade coletiva com gestão ministerial, nem com propriedade exclusiva dos trabalhadores de uma empresa. A transição admite diferenças setoriais. A direção doutrinária é identificável, mas a magnitude e a tolerância da escala não foram medidas.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+              "https://www.gutenberg.org/files/690/690-h/690-h.htm"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:controle",
+          "anchors": [
+            {
+              "uid": "axis:controle_01",
+              "item": {
+                "id": "controle_01",
+                "axisId": "controle",
+                "text": "O governo deve planejar setores estratégicos como energia, moradia e indústria.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 32,
+                    "end": 44,
+                    "term": "Estratégico",
+                    "definition": "Setor ou empresa essencial para o país funcionar ou se defender, como energia, petróleo, água ou tecnologia."
+                  }
+                ],
+                "help": {
+                  "agree": "O governo faz o plano de setores como energia, moradia e indústria, definindo metas e investimentos.",
+                  "disagree": "O mercado organiza esses setores por conta própria, sem plano do governo.",
+                  "note": "A pergunta compara o planejamento do governo com o mercado. Quem rejeita os dois, por exemplo quem defende coordenação voluntária sem Estado e sem mercado, pode responder Neutro.",
+                  "agreeExample": "França, que definia planos quinquenais nacionais por meio de uma comissão de planejamento criada em 1946.",
+                  "disagreeExample": "Hong Kong, cujo governo chamava sua política de \"não intervencionismo positivo\" a partir dos anos 1970."
+                }
+              }
+            },
+            {
+              "uid": "axis:controle_02",
+              "item": {
+                "id": "controle_02",
+                "axisId": "controle",
+                "text": "Preços e salários deveriam ser definidos pelo mercado, sem intervenção do governo.",
+                "agreePole": "RIGHT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "O mercado define preços e salários livremente, e o governo não pode tabelar nem fixar valores.",
+                  "disagree": "O governo pode intervir nos preços e salários, por exemplo com tabelamento ou piso.",
+                  "note": "A pergunta compara o mercado com a decisão do governo. Quem rejeita os dois, por exemplo quem defende coordenação voluntária sem Estado e sem mercado, pode responder Neutro.",
+                  "agreeExample": "Dinamarca, que não tem salário mínimo legal.",
+                  "disagreeExample": "Alemanha, que criou um salário mínimo nacional em 2015."
+                }
+              }
+            },
+            {
+              "uid": "axis:controle_03",
+              "item": {
+                "id": "controle_03",
+                "axisId": "controle",
+                "text": "O Banco Central deve obedecer ao governo eleito, e não agir com independência total.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 2,
+                    "end": 15,
+                    "term": "Banco Central",
+                    "definition": "Instituição pública que cuida da moeda do país e define a taxa básica de juros."
+                  }
+                ],
+                "help": {
+                  "agree": "O governo eleito manda no Banco Central e pode orientar a política de juros e moeda.",
+                  "disagree": "O Banco Central age com independência total, sem ordens do governo.",
+                  "note": "A pergunta mede se o governo eleito manda no Banco Central. Quem quer abolir o Banco Central para deixar a moeda ao mercado (anarcocapitalista) deve pensar só em quem manda nele enquanto existir, e discorda. Quem quer abolir por rejeitar o Estado e o mercado, como anarquistas, pode responder Neutro.",
+                  "agreeExample": "Reino Unido antes de 1997, quando o Tesouro definia os juros.",
+                  "disagreeExample": "Reino Unido desde 1997, onde o Banco da Inglaterra define os juros por conta própria."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. IV, pp. 71–74; cap. VIII, pp. 146–149; Russell (1918), cap. III, exposição de preços e arbitragem.",
+            "rationale": "Há coordenação deliberada de remunerações, recursos e preços entre instituições, com autonomia de execução e negociação. Isso contrasta com a coordenação exclusivamente competitiva, mas não equivale a planejamento por um Estado unitário. As perguntas contemporâneas sobre Banco Central e intervenção do governo não são automaticamente respondidas.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://www.gutenberg.org/files/690/690-h/690-h.htm"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:comercio",
+          "anchors": [
+            {
+              "uid": "axis:comercio_01",
+              "item": {
+                "id": "comercio_01",
+                "axisId": "comercio",
+                "text": "A indústria nacional deve ser protegida com tarifas sempre que necessário.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 44,
+                    "end": 51,
+                    "term": "Tarifas",
+                    "definition": "Imposto cobrado sobre produtos importados, que os deixa mais caros."
+                  }
+                ],
+                "help": {
+                  "agree": "O governo cobra tarifas sobre produtos importados para proteger a indústria nacional, sempre que for preciso.",
+                  "disagree": "A indústria nacional não é protegida com tarifas, e o comércio fica aberto.",
+                  "note": "Mede o uso de tarifas para proteger a indústria. Quem defende livre comércio unilateral, sem acordos nem tarifas, discorda.",
+                  "agreeExample": "Estados Unidos, que impuseram tarifas de 25% sobre o aço importado em 2018.",
+                  "disagreeExample": "Singapura, que quase não cobra tarifas de importação."
+                }
+              }
+            },
+            {
+              "uid": "axis:comercio_02",
+              "item": {
+                "id": "comercio_02",
+                "axisId": "comercio",
+                "text": "As tarifas deveriam ser quase zeradas, mesmo que algumas indústrias nacionais quebrem.",
+                "agreePole": "RIGHT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 3,
+                    "end": 10,
+                    "term": "Tarifas",
+                    "definition": "Imposto cobrado sobre produtos importados, que os deixa mais caros."
+                  }
+                ],
+                "help": {
+                  "agree": "As tarifas de importação caem para quase zero, mesmo que algumas fábricas nacionais fechem.",
+                  "disagree": "As tarifas são mantidas para evitar que fábricas nacionais quebrem.",
+                  "note": null,
+                  "agreeExample": "Austrália, que reduziu a tarifa sobre carros importados de 57,5% em 1988 para 5% até 2010.",
+                  "disagreeExample": "Brasil, que cobra tarifa de 35% sobre carros importados."
+                }
+              }
+            },
+            {
+              "uid": "axis:comercio_21",
+              "item": {
+                "id": "comercio_21",
+                "axisId": "comercio",
+                "text": "Concessões de petróleo e energia devem exigir um percentual mínimo de máquinas, navios e equipamentos fabricados dentro do país.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 102,
+                    "end": 127,
+                    "term": "Conteúdo local",
+                    "definition": "Regra que obriga empresas a comprar uma porcentagem mínima de peças, máquinas e serviços produzidos pela indústria nacional."
+                  }
+                ],
+                "help": {
+                  "agree": "Regras de conteúdo local usam grandes projetos de energia para encomendar navios, turbinas e peças da indústria doméstica.",
+                  "disagree": "As operadoras devem comprar equipamentos onde forem mais baratos e modernos no mundo, sem cota nacional obrigatória.",
+                  "note": null,
+                  "agreeExample": "Política brasileira de conteúdo local no pré-sal, que exigiu encomendas mínimas a estaleiros e fabricantes instalados no país.",
+                  "disagreeExample": "Noruega nas fases recentes e Reino Unido no Mar do Norte, permitindo aquisição global aberta de equipamentos offshore."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. XII, p. 216.",
+            "rationale": "Cole admite trocas internacionais até entre economias de tipos distintos; nas comunidades livres, imagina intercâmbio de serviços. A passagem não fixa tarifas, proteção industrial, investimento estrangeiro ou liberalização irrestrita. Cooperação comercial é um indício restrito, não uma coordenada de protecionismo/globalismo.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:religiao",
+          "anchors": [
+            {
+              "uid": "axis:religiao_01",
+              "item": {
+                "id": "religiao_01",
+                "axisId": "religiao",
+                "text": "Religião é assunto pessoal e não deve influenciar políticas públicas.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "A fé é assunto pessoal e não deve influenciar leis nem políticas públicas.",
+                  "disagree": "A religião pode influenciar as leis e as políticas públicas.",
+                  "note": "A pergunta mede o papel da religião nas políticas públicas, e não se você tem fé. Uma pessoa religiosa que quer o Estado neutro concorda.",
+                  "agreeExample": "França, cuja lei de 1905 separa as igrejas do Estado.",
+                  "disagreeExample": "Reino Unido, onde 26 bispos da Igreja da Inglaterra têm assento na Câmara dos Lordes."
+                }
+              }
+            },
+            {
+              "uid": "axis:religiao_02",
+              "item": {
+                "id": "religiao_02",
+                "axisId": "religiao",
+                "text": "A religião deve orientar minhas escolhas morais e políticas.",
+                "agreePole": "RIGHT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "Minhas crenças religiosas guiam minhas escolhas morais e políticas.",
+                  "disagree": "Minhas escolhas morais e políticas não são guiadas pela religião.",
+                  "note": null,
+                  "agreeExample": "Indonésia, onde 96% dizem que é preciso crer em Deus para ter moral (Pew, 2019).",
+                  "disagreeExample": "França, onde 15% dizem isso."
+                }
+              }
+            },
+            {
+              "uid": "axis:religiao_03",
+              "item": {
+                "id": "religiao_03",
+                "axisId": "religiao",
+                "text": "As leis devem ser neutras e não seguir os valores de nenhuma religião.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "As leis são neutras e não seguem os valores de nenhuma religião.",
+                  "disagree": "As leis podem seguir valores religiosos.",
+                  "note": "A pergunta é sobre o papel do Estado, e não sobre a sua fé pessoal: uma pessoa religiosa que defende um Estado neutro pode concordar.",
+                  "agreeExample": "Estados Unidos, cuja Primeira Emenda proíbe qualquer lei que estabeleça uma religião.",
+                  "disagreeExample": "Costa Rica, cuja Constituição faz do catolicismo a religião do Estado."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. VII, pp. 117–118, abertura sobre igrejas e associações de crença.",
+            "rationale": "Cole distingue autonomia espiritual de poder coercitivo material e cívico. Isso informa a liberdade de associação religiosa, mas não demonstra irreligiosidade pessoal, uma crença comum ao movimento ou todas as políticas de laicidade. O polo Irreligioso/Religioso mistura essas questões; não converter a autonomia eclesial em crença privada.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:moral",
+          "anchors": [
+            {
+              "uid": "axis:moral_01",
+              "item": {
+                "id": "moral_01",
+                "axisId": "moral",
+                "text": "Casais do mesmo sexo devem ter o mesmo direito de adotar crianças que outros casais.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "Casais do mesmo sexo têm o mesmo direito de adotar que casais de homem e mulher, com os mesmos critérios.",
+                  "disagree": "Casais do mesmo sexo não têm o mesmo direito de adotar que os demais casais.",
+                  "note": "Mede se o direito é igual perante a lei. Quem acha que o Estado não deveria regular adoção para ninguém, mas não quer privilégios para um tipo de casal, concorda.",
+                  "agreeExample": "Espanha, que permitiu a adoção conjunta por casais do mesmo sexo em 2005.",
+                  "disagreeExample": "Itália, onde casais do mesmo sexo não podem adotar em conjunto."
+                }
+              }
+            },
+            {
+              "uid": "axis:moral_02",
+              "item": {
+                "id": "moral_02",
+                "axisId": "moral",
+                "text": "A família tradicional deve servir de modelo para a sociedade.",
+                "agreePole": "RIGHT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "A família tradicional, com pai, mãe e filhos, é o modelo ideal que a sociedade deve valorizar.",
+                  "disagree": "A família tradicional é um modelo entre outros, e a sociedade valoriza vários arranjos familiares.",
+                  "note": "A pergunta é sobre o ideal social, e não sobre proibir outros modelos. Quem prefere a família tradicional para si, mas respeita outros arranjos, deve pensar em qual modelo a sociedade valoriza como referência.",
+                  "agreeExample": "Irlanda, cujos eleitores mantiveram em 2024 a família constitucional baseada no casamento e rejeitaram uma definição mais ampla.",
+                  "disagreeExample": "França, que criou em 1999 a união civil (PACS), aberta a qualquer casal."
+                }
+              }
+            },
+            {
+              "uid": "axis:moral_03",
+              "item": {
+                "id": "moral_03",
+                "axisId": "moral",
+                "text": "A identidade de gênero declarada por cada pessoa deve ser respeitada.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 2,
+                    "end": 22,
+                    "term": "Identidade de gênero",
+                    "definition": "Como cada pessoa se percebe: homem, mulher, ambos ou nenhum, independentemente do sexo de nascimento."
+                  }
+                ],
+                "help": {
+                  "agree": "A identidade de gênero que a pessoa declara deve ser reconhecida e respeitada pelos outros.",
+                  "disagree": "A identidade de gênero declarada não é o único critério, e o sexo biológico também conta.",
+                  "note": "A pergunta é sobre respeitar a identidade declarada. Quem respeita a pessoa, mas acha que o Estado não deve obrigar ninguém a adotar essa linguagem, deve pensar só no respeito.",
+                  "agreeExample": "Argentina, cuja lei de 2012 permite mudar o gênero legal por simples declaração.",
+                  "disagreeExample": "Reino Unido, cuja Suprema Corte decidiu em 2025 que \"mulher\" na Lei de Igualdade significa sexo biológico."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "insufficient",
+            "locator": "Cole (1920), cap. VI, pp. 102–111 (educação e cultura); Cole (1922), descrição do autogoverno industrial.",
+            "rationale": "A liberdade de iniciativa cultural e a dignidade do trabalhador não resolvem o eixo de moral contemporânea, que inclui sexualidade, identidade de gênero, família e costumes. Não foi identificada, no recorte consultado, uma posição comum nesses temas; a ética do ofício da nota antiga não é evidência suficiente.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm"
+            ]
+          }
+        },
+        {
+          "dimension": "axis:tecnologia",
+          "anchors": [
+            {
+              "uid": "axis:tecnologia_01",
+              "item": {
+                "id": "tecnologia_01",
+                "axisId": "tecnologia",
+                "text": "A sociedade deve priorizar a inovação tecnológica e a industrialização.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 54,
+                    "end": 70,
+                    "term": "Industrialização",
+                    "definition": "Transformar a economia para produzir mais em fábricas e com máquinas."
+                  }
+                ],
+                "help": {
+                  "agree": "A sociedade coloca a tecnologia e a indústria à frente da preservação da natureza e de modos de vida tradicionais.",
+                  "disagree": "A sociedade coloca a natureza e os modos de vida tradicionais à frente do avanço tecnológico e industrial.",
+                  "note": "A pergunta contrapõe tecnologia e indústria à natureza e à vida tradicional (o eixo Tecnologia × Biologia). Não compara com outras áreas, como defesa ou saúde. Quem rejeita planejamento estatal, mas quer inovação do mercado, concorda.",
+                  "agreeExample": "Ruhr, na Alemanha, que construiu sua economia sobre carvão e aço a partir do século XIX.",
+                  "disagreeExample": "Nova Zelândia, que deu personalidade jurídica ao rio Whanganui em 2017."
+                }
+              }
+            },
+            {
+              "uid": "axis:tecnologia_02",
+              "item": {
+                "id": "tecnologia_02",
+                "axisId": "tecnologia",
+                "text": "Prefiro um modo de vida simples e natural a uma vida com muita tecnologia.",
+                "agreePole": "RIGHT",
+                "weight": 1.0,
+                "terms": [],
+                "help": {
+                  "agree": "Prefiro uma vida simples, próxima da natureza e com pouca tecnologia, a uma vida cercada de tecnologia.",
+                  "disagree": "Prefiro uma vida com muita tecnologia, como automação, aplicativos e dispositivos, a uma vida simples e natural.",
+                  "note": "É uma pergunta pessoal sobre estilo de vida, e não sobre o que o Estado deve fazer.",
+                  "agreeExample": "Comunidades amish nos Estados Unidos, que limitam carros e internet em casa.",
+                  "disagreeExample": "Estônia, onde quase todos os serviços públicos são online."
+                }
+              }
+            },
+            {
+              "uid": "axis:tecnologia_03",
+              "item": {
+                "id": "tecnologia_03",
+                "axisId": "tecnologia",
+                "text": "Devemos ampliar o uso de IA e automação, mesmo que elimine muitas profissões.",
+                "agreePole": "LEFT",
+                "weight": 1.0,
+                "terms": [
+                  {
+                    "start": 25,
+                    "end": 27,
+                    "term": "Inteligência artificial",
+                    "definition": "Programas de computador capazes de realizar tarefas que normalmente exigem inteligência humana, como entender textos ou reconhecer imagens."
+                  },
+                  {
+                    "start": 30,
+                    "end": 39,
+                    "term": "Automação",
+                    "definition": "Uso de máquinas e programas para fazer trabalhos que antes eram feitos por pessoas."
+                  }
+                ],
+                "help": {
+                  "agree": "IA e automação devem ser ampliadas, mesmo que muitas profissões deixem de existir.",
+                  "disagree": "IA e automação devem ser limitadas para proteger empregos e profissões.",
+                  "note": "Mede se o avanço tecnológico deve ser freado para proteger empregos. Quem quer a automação, mas com renda garantida para quem perde o trabalho, concorda.",
+                  "agreeExample": "Emirados Árabes Unidos, que nomearam um ministro da inteligência artificial em 2017.",
+                  "disagreeExample": "Índia, cujo ministro dos Transportes disse em 2017 que carros sem motorista não seriam permitidos, para proteger os empregos dos motoristas."
+                }
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1922), parágrafos iniciais sobre Penty e a evolução para a indústria moderna; Cole (1920), cap. III, pp. 58–59, nota 4.",
+            "rationale": "Penty criticava a produção em grande escala; o movimento posterior adaptou a autogestão à indústria mecanizada. Cole admite máquinas para reduzir trabalho penoso. Essas posições distintas não sustentam preferência geral por tecnologia contra biologia nem respostas sobre IA, biotecnologia ou automação contemporânea.",
+            "sourceUrls": [
+              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+            ]
+          }
+        },
+        {
+          "dimension": "triad:0",
+          "anchors": [
+            {
+              "uid": "tri:0",
+              "item": {
+                "id": 0,
+                "category": 0,
+                "subcategory": 0,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "A maior parte ou toda a economia deveria ser estatizada."
+              }
+            },
+            {
+              "uid": "tri:9",
+              "item": {
+                "id": 9,
+                "category": 0,
+                "subcategory": 1,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "O capitalismo estritamente regulado é a economia ideal."
+              }
+            },
+            {
+              "uid": "tri:18",
+              "item": {
+                "id": 18,
+                "category": 0,
+                "subcategory": 2,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "Tudo o que puder ser deixado para o mercado livre deveria ser."
+              }
+            },
+            {
+              "uid": "tri:193",
+              "item": {
+                "category": 0,
+                "subcategory": 0,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Recursos minerais estratégicos do subsolo devem permanecer sob propriedade pública.",
+                "id": 193
+              }
+            },
+            {
+              "uid": "tri:233",
+              "item": {
+                "category": 0,
+                "subcategory": 2,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Sinais livres de oferta e procura coordenam a distribuição cotidiana de mercadorias melhor que tabelas oficiais.",
+                "id": 233
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), caps. IV, VIII e XI, pp. 71–74, 146–149, 204–207; Russell (1918), cap. III.",
+            "rationale": "A propriedade social e as guildas administradas por trabalhadores não são sinônimos de estatização administrativa. Há regras comunitárias, negociação e coordenação sem competição capitalista como princípio ordenador. Os vértices Controle, Regulação e Mercados não formam uma proporção inferível desses textos; nenhuma composição foi atribuída.\n\nControle: Propriedade pública com administração funcional e coordenação de recursos, não gestão direta universal do Estado.\nRegulação: Regras, arbitragem de conflitos e decisões compartilhadas de produtores e consumidores; não defesa de capitalismo regulado como sistema final.\nMercados: Trocas e negociação podem existir sem livre concorrência capitalista como princípio central; não há fração de apoio mensurável.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://www.gutenberg.org/files/690/690-h/690-h.htm"
+            ]
+          },
+          "vertices": {
+            "Controle": "Propriedade pública com administração funcional e coordenação de recursos, não gestão direta universal do Estado.",
+            "Regulação": "Regras, arbitragem de conflitos e decisões compartilhadas de produtores e consumidores; não defesa de capitalismo regulado como sistema final.",
+            "Mercados": "Trocas e negociação podem existir sem livre concorrência capitalista como princípio central; não há fração de apoio mensurável."
+          }
+        },
+        {
+          "dimension": "triad:1",
+          "anchors": [
+            {
+              "uid": "tri:27",
+              "item": {
+                "id": 27,
+                "category": 1,
+                "subcategory": 0,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "Não deveria existir força policial."
+              }
+            },
+            {
+              "uid": "tri:39",
+              "item": {
+                "id": 39,
+                "category": 1,
+                "subcategory": 1,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "Protestar contra o governo deveria ser ilegal."
+              }
+            },
+            {
+              "uid": "tri:50",
+              "item": {
+                "id": 50,
+                "category": 1,
+                "subcategory": 2,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "Quem espalha desinformação deveria ser punido."
+              }
+            },
+            {
+              "uid": "tri:282",
+              "item": {
+                "category": 1,
+                "subcategory": 2,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Órgãos públicos devem divulgar bases de dados abertas e auditáveis para que qualquer cidadão confira os números oficiais.",
+                "id": 282
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. III, pp. 58–59; cap. VII, pp. 128–129; cap. VIII, pp. 149–151; Cole (1922), discussão da liberdade e serviço comunitário.",
+            "rationale": "Liberdade significa capacidade efetiva de participar e agir nas próprias funções. Instituições jurídicas e de segurança permanecem na formulação de Cole. O vértice Verdade reúne temas de informação e punição por falsidades, não fundamentados pelo autogoverno industrial. Os três apoios não são intercambiáveis.\n\nLiberdade: Autogoverno, crítica e responsabilidade; não prova de posição sobre cada restrição civil.\nSegurança: Polícia e justiça comunais admitidas quando necessárias; segurança econômica não equivale ao vértice policial.\nVerdade: Não foi localizada posição comum sobre censura informativa, sanções por desinformação ou dados públicos digitais.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm"
+            ]
+          },
+          "vertices": {
+            "Liberdade": "Autogoverno, crítica e responsabilidade; não prova de posição sobre cada restrição civil.",
+            "Segurança": "Polícia e justiça comunais admitidas quando necessárias; segurança econômica não equivale ao vértice policial.",
+            "Verdade": "Não foi localizada posição comum sobre censura informativa, sanções por desinformação ou dados públicos digitais."
+          }
+        },
+        {
+          "dimension": "triad:2",
+          "anchors": [
+            {
+              "uid": "tri:62",
+              "item": {
+                "id": 62,
+                "category": 2,
+                "subcategory": 0,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "O casamento entre pessoas do mesmo sexo deveria ser ilegal."
+              }
+            },
+            {
+              "uid": "tri:74",
+              "item": {
+                "id": 74,
+                "category": 2,
+                "subcategory": 1,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "Se a IA puder governar melhor que os humanos, ela deveria governar."
+              }
+            },
+            {
+              "uid": "tri:330",
+              "item": {
+                "category": 2,
+                "subcategory": 2,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Adultos devem poder escolher livremente suas leituras, músicas e expressões artísticas sem censura moral ou dirigismo oficial.",
+                "id": 330
+              }
+            },
+            {
+              "uid": "tri:331",
+              "item": {
+                "category": 2,
+                "subcategory": 2,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "O Estado deve manter igualdade jurídica estrita entre cidadãos religiosos, agnósticos e ateus, sem privilegiar nenhuma visão.",
+                "id": 331
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. VI, pp. 102–111 e cap. XII, pp. 208–210; Cole (1922), descrição da relação com as guildas medievais.",
+            "rationale": "A referência histórica às guildas não estabelece tradicionalismo moral; a transformação econômica também não estabelece progressismo em todas as pautas culturais atuais. Cole defende diversidade e iniciativa nos serviços culturais. A composição antiga confundia igualdade econômica com Cultura.\n\nTradição: Reaproveitamento de um princípio institucional histórico; não restauração geral dos costumes medievais.\nProgresso: Mudança industrial e educacional; não evidência sobre IA governamental ou todos os itens ambientais e culturais.\nLiberdade: Autonomia de iniciativa artística e educacional; limites sobre drogas, sexualidade e censura contemporânea não foram determinados.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm"
+            ]
+          },
+          "vertices": {
+            "Tradição": "Reaproveitamento de um princípio institucional histórico; não restauração geral dos costumes medievais.",
+            "Progresso": "Mudança industrial e educacional; não evidência sobre IA governamental ou todos os itens ambientais e culturais.",
+            "Liberdade": "Autonomia de iniciativa artística e educacional; limites sobre drogas, sexualidade e censura contemporânea não foram determinados."
+          }
+        },
+        {
+          "dimension": "triad:3",
+          "anchors": [
+            {
+              "uid": "tri:95",
+              "item": {
+                "id": 95,
+                "category": 3,
+                "subcategory": 0,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "A guerra constante é necessária para uma economia prosperar."
+              }
+            },
+            {
+              "uid": "tri:108",
+              "item": {
+                "id": 108,
+                "category": 3,
+                "subcategory": 1,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "Nossa nação se sairia melhor se não se envolvesse com outras nações."
+              }
+            },
+            {
+              "uid": "tri:117",
+              "item": {
+                "id": 117,
+                "category": 3,
+                "subcategory": 2,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "O mundo seria melhor se os países se unissem diplomaticamente em um único governo mundial."
+              }
+            },
+            {
+              "uid": "tri:384",
+              "item": {
+                "category": 3,
+                "subcategory": 2,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Acordos multilaterais de padronização sanitária e ambiental facilitam a convivência e o comércio entre os países.",
+                "id": 384
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. XII, pp. 208–216; cap. VIII, pp. 151–153.",
+            "rationale": "Cole deseja cooperação entre comunidades internamente autônomas, condena a pressão militar sobre a Rússia no contexto de 1920 e admite defesa enquanto necessária. Federação internacional não equivale a um governo mundial unitário nem a aceitação de todas as políticas multilaterais. O antigo argumento sobre organização local não sustentava a tríade.\n\nImperialismo: A crítica à coerção internacional aponta contra a imposição de modelos; não define cada cenário de defesa ou projeção militar.\nIsolacionismo: A cooperação e o comércio entre sociedades contradizem a ideia de isolamento integral.\nGlobalismo: Internacionalismo federativo com pluralidade interna; não inferir centralização mundial nem apoio a cada tratado.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+            ]
+          },
+          "vertices": {
+            "Imperialismo": "A crítica à coerção internacional aponta contra a imposição de modelos; não define cada cenário de defesa ou projeção militar.",
+            "Isolacionismo": "A cooperação e o comércio entre sociedades contradizem a ideia de isolamento integral.",
+            "Globalismo": "Internacionalismo federativo com pluralidade interna; não inferir centralização mundial nem apoio a cada tratado."
+          }
+        },
+        {
+          "dimension": "triad:4",
+          "anchors": [
+            {
+              "uid": "tri:130",
+              "item": {
+                "id": 130,
+                "category": 4,
+                "subcategory": 0,
+                "strength": 4,
+                "multiplier": 1,
+                "text": "O governo seria melhor se o povo votasse diretamente na maioria das questões."
+              }
+            },
+            {
+              "uid": "tri:143",
+              "item": {
+                "id": 143,
+                "category": 4,
+                "subcategory": 1,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "O governo às vezes precisa fazer coisas impopulares pelo bem do povo."
+              }
+            },
+            {
+              "uid": "tri:151",
+              "item": {
+                "id": 151,
+                "category": 4,
+                "subcategory": 2,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "O governo é maior do que precisa ser."
+              }
+            },
+            {
+              "uid": "tri:399",
+              "item": {
+                "category": 4,
+                "subcategory": 0,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Governantes precisam prestar contas periodicamente aos eleitores em processos transparentes e competitivos.",
+                "id": 399
+              }
+            },
+            {
+              "uid": "tri:434",
+              "item": {
+                "category": 4,
+                "subcategory": 2,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Muitas funções hoje acumuladas por ministérios e autarquias seriam resolvidas melhor pela própria sociedade civil.",
+                "id": 434
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), caps. VII–VIII, pp. 119–138, 149–153; Cole (1922), parágrafos sobre divergências quanto ao Estado; Russell (1918), cap. III.",
+            "rationale": "A organização democrática e funcional é central, mas a comuna conserva coordenação, arbitragem e funções coercitivas. O movimento não tem posição constitucional única. O vértice Anarquismo não pode ser preenchido apenas pela crítica ao Estado capitalista; o texto anterior sobre pacifismo era de outra dimensão.\n\nDemocracia: Representação funcional, eleição e autogoverno; não equivalência com plebiscitos em toda matéria.\nAutoridade: Cole prevê coordenação comum e decisões vinculantes; isso não implica autocracia nem culto à liderança.\nAnarquismo: Crítica à soberania estatal abrangente; divergência interna sobre sua substituição ou adaptação impede identificação automática com anarquismo.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+              "https://www.gutenberg.org/files/690/690-h/690-h.htm"
+            ]
+          },
+          "vertices": {
+            "Democracia": "Representação funcional, eleição e autogoverno; não equivalência com plebiscitos em toda matéria.",
+            "Autoridade": "Cole prevê coordenação comum e decisões vinculantes; isso não implica autocracia nem culto à liderança.",
+            "Anarquismo": "Crítica à soberania estatal abrangente; divergência interna sobre sua substituição ou adaptação impede identificação automática com anarquismo."
+          }
+        },
+        {
+          "dimension": "triad:5",
+          "anchors": [
+            {
+              "uid": "tri:453",
+              "item": {
+                "category": 5,
+                "subcategory": 0,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Toda criança deveria ter acesso a ensino básico de excelente qualidade para competir em condições justas na vida adulta.",
+                "id": 453
+              }
+            },
+            {
+              "uid": "tri:472",
+              "item": {
+                "category": 5,
+                "subcategory": 1,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Disparidades extremas de patrimônio entre o topo e a base da sociedade corroem a coesão social e precisam ser reduzidas.",
+                "id": 472
+              }
+            },
+            {
+              "uid": "tri:473",
+              "item": {
+                "category": 5,
+                "subcategory": 1,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Políticas públicas deveriam garantir alimentação básica e acesso a serviços essenciais a quem vive em situação de miséria.",
+                "id": 473
+              }
+            },
+            {
+              "uid": "tri:487",
+              "item": {
+                "category": 5,
+                "subcategory": 2,
+                "strength": 1,
+                "multiplier": 1,
+                "text": "Regras fiscais simples e alíquotas uniformes são mais transparentes do que sistemas cheios de faixas e isenções compensatórias.",
+                "id": 487
+              }
+            }
+          ],
+          "numericDecision": "withheld",
+          "finding": {
+            "status": "qualitative_review",
+            "locator": "Cole (1920), cap. I, pp. 15–16; cap. IV, pp. 71–74; cap. VIII, pp. 146–147; Russell (1918), cap. III, debate sobre remuneração.",
+            "rationale": "A redução de desigualdades materiais é associada à democracia efetiva. Cole prevê proteção de renda, debate diferenças de remuneração na transição e considera igualdade de renda um horizonte, não condição imediata. Não confundir responsabilidade no serviço comunitário com responsabilidade individual por renda, nem fixar quotas relativas.\n\nOportunidade: A desigualdade econômica limita a voz e o acesso efetivo à participação; não há programa completo de meritocracia contemporânea.\nResultado: Horizonte igualitário e renda protegida; Cole admite diferenças transitórias, e o movimento discute regras de remuneração.\nResponsabilidade Individual: Responsabilidade no autogoverno e no serviço comum não é adesão automática a alíquotas uniformes, risco individual ou privatização de serviços.",
+            "sourceUrls": [
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://www.gutenberg.org/files/690/690-h/690-h.htm"
+            ]
+          },
+          "vertices": {
+            "Oportunidade": "A desigualdade econômica limita a voz e o acesso efetivo à participação; não há programa completo de meritocracia contemporânea.",
+            "Resultado": "Horizonte igualitário e renda protegida; Cole admite diferenças transitórias, e o movimento discute regras de remuneração.",
+            "Responsabilidade Individual": "Responsabilidade no autogoverno e no serviço comum não é adesão automática a alíquotas uniformes, risco individual ou privatização de serviços."
+          }
+        }
+      ],
+      "numericReview": "withheld",
+      "documentaryScope": "18 dimensões examinadas qualitativamente nos trechos especificados; não é leitura exaustiva de toda a tradição.",
+      "reviewedAt": "2026-11-28"
+    }
+  }
+}

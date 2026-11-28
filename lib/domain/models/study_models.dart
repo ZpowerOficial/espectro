@@ -322,6 +322,7 @@ class _BaseStudyCatalogCache {
   late final Map<String, StudySubject> byRawId;
   final Map<String, String> searchText = {};
   final Map<String, List<StudyMatch>> relatedAllCache = {};
+  final Map<String, List<StudyMatch>> profileRelatedCache = {};
 }
 
 /// Search and comparison over the existing offline catalog, without changing
@@ -436,16 +437,24 @@ class StudyCatalog {
 
   /// Symmetric, bounded metric over the intersection of supplied dimensions.
   /// Returns null when there is no common dimension, rather than 50%.
-  StudyMatch? compare(StudySubject a, StudySubject b) {
-    final rawEntries =
-        <(
+  StudyMatch? compare(StudySubject a, StudySubject b) =>
+      _compare(a, b, includeDetails: true);
+
+  StudyMatch? _compare(
+    StudySubject a,
+    StudySubject b, {
+    required bool includeDetails,
+  }) {
+    final rawEntries = includeDetails
+        ? <(
           String label,
           bool isTriad,
           double distance,
           String? axisId,
           int? triadCategoryId,
-        )>[];
-    final labelCounts = <String, int>{};
+        )>[]
+        : null;
+    final labelCounts = includeDetails ? <String, int>{} : null;
     var sharedAxes = 0;
     var sharedTriads = 0;
     var unionAxes = 0;
@@ -461,8 +470,11 @@ class StudyCatalog {
       sharedAxes++;
       final d = ((av! - bv!).abs() / 2).clamp(0.0, 1.0);
       sumSquared += d * d;
-      rawEntries.add((axis.label, false, d, axis.id, null));
-      labelCounts[axis.label] = (labelCounts[axis.label] ?? 0) + 1;
+      if (rawEntries != null) {
+        rawEntries.add((axis.label, false, d, axis.id, null));
+        final counts = labelCounts!;
+        counts[axis.label] = (counts[axis.label] ?? 0) + 1;
+      }
     }
     for (final triad in data.sixTriangles.categories) {
       final av = a.triangles[triad.id];
@@ -478,71 +490,142 @@ class StudyCatalog {
       final squared = d0 * d0 + d1 * d1 + d2 * d2;
       final d = math.sqrt(squared / 2).clamp(0.0, 1.0);
       sumSquared += d * d;
-      rawEntries.add((triad.label, true, d, null, triad.id));
-      labelCounts[triad.label] = (labelCounts[triad.label] ?? 0) + 1;
+      if (rawEntries != null) {
+        rawEntries.add((triad.label, true, d, null, triad.id));
+        final counts = labelCounts!;
+        counts[triad.label] = (counts[triad.label] ?? 0) + 1;
+      }
     }
-    if (rawEntries.isEmpty) return null;
+    final sharedCount = sharedAxes + sharedTriads;
+    if (sharedCount == 0) return null;
+    final meanSquared = sumSquared / sharedCount;
+    final similarity = ((1 - math.sqrt(meanSquared)) * 100).clamp(0.0, 100.0);
+    final coverage = sharedCount / (unionAxes + unionTriads);
+    if (rawEntries == null) {
+      // Internal score-only candidate. Never returned to callers: the selected
+      // candidates are materialized through compare() before being exposed.
+      return StudyMatch(
+        subject: b,
+        similarity: similarity,
+        sharedAxes: sharedAxes,
+        sharedTriads: sharedTriads,
+        coverage: coverage,
+        similarities: const <String>[],
+        differences: const <String>[],
+      );
+    }
+    final counts = labelCounts!;
     final dimensions = <StudyComparisonDimension>[
       for (final (label, isTriad, dist, axisId, triadId) in rawEntries)
         StudyComparisonDimension(
           label: label,
           isTriad: isTriad,
           distance: dist,
-          disambiguate: (labelCounts[label] ?? 0) > 1,
+          disambiguate: (counts[label] ?? 0) > 1,
           axisId: axisId,
           triadCategoryId: triadId,
         ),
     ];
-    final meanSquared = sumSquared / rawEntries.length;
     return StudyMatch._lazy(
       subject: b,
-      similarity: ((1 - math.sqrt(meanSquared)) * 100).clamp(0, 100),
+      similarity: similarity,
       sharedAxes: sharedAxes,
       sharedTriads: sharedTriads,
-      coverage: rawEntries.length / (unionAxes + unionTriads),
+      coverage: coverage,
       rawDimensions: dimensions,
       sourceAxes: a.axes,
     );
   }
 
-  List<StudyMatch> related(StudySubject subject, {int limit = 6}) {
-    if (limit <= 0) return const [];
-    // Cache full canonical ranking for catalog entries when no personal evaluations are compared
-    if (subject.record == null && subjects.length == _cache.baseSubjects.length) {
-      final all = _cache.relatedAllCache.putIfAbsent(subject.key, () {
-        final bool restrictToCanonical = subject.isCanonicalSubject;
-        final matches = <StudyMatch>[
-          for (final candidate in _cache.baseSubjects)
-            if (candidate.key != subject.key &&
-                (!restrictToCanonical || candidate.isCanonicalSubject))
-              if (compare(subject, candidate) case final m? when m.supportsRanking)
-                m,
-        ];
-        matches.sort((a, b) {
-          final byScore = b.similarity.compareTo(a.similarity);
-          return byScore == 0 ? a.subject.key.compareTo(b.subject.key) : byScore;
-        });
-        return List.unmodifiable(matches);
-      });
-      return limit >= all.length ? all : all.take(limit).toList(growable: false);
-    }
+  // Only immutable catalog subjects, without personal evaluations, may share
+  // rankings across StudyCatalog instances. A synthetic same-key subject must
+  // never read or overwrite the ranking of the real catalog entry.
+  bool _canCacheRelated(StudySubject subject) =>
+      subjects.length == _cache.baseSubjects.length &&
+      identical(_cache.byKey[subject.key], subject);
 
+  static const int _fullRankingCacheLimit = 2;
+  static const int _profileRankingCacheLimit = 32;
+
+  List<StudyMatch> _cachedRanking(
+    Map<String, List<StudyMatch>> cache,
+    StudySubject subject,
+    int capacity,
+    List<StudyMatch> Function() build,
+  ) {
+    if (!_canCacheRelated(subject)) return build();
+    // Dart's map literal is insertion ordered: remove/reinsert promotes a hit.
+    final matches =
+        cache.remove(subject.key) ?? List<StudyMatch>.unmodifiable(build());
+    cache[subject.key] = matches;
+    while (cache.length > capacity) {
+      cache.remove(cache.keys.first);
+    }
+    return matches;
+  }
+
+  List<StudyMatch> _rankRelated(
+    StudySubject subject, {
+    required bool includeDetails,
+  }) {
     final bool restrictToCanonical = subject.isCanonicalSubject;
     final matches = <StudyMatch>[
       for (final candidate in subjects)
         if (candidate.key != subject.key &&
             (!restrictToCanonical || candidate.isCanonicalSubject))
-          if (compare(subject, candidate) case final m? when m.supportsRanking)
+          if (_compare(subject, candidate, includeDetails: includeDetails)
+              case final m? when m.supportsRanking)
             m,
     ];
     matches.sort((a, b) {
       final byScore = b.similarity.compareTo(a.similarity);
       return byScore == 0 ? a.subject.key.compareTo(b.subject.key) : byScore;
     });
-    return limit >= matches.length
-        ? matches
-        : matches.take(limit).toList(growable: false);
+    return matches;
   }
+
+  List<StudyMatch> related(StudySubject subject, {int limit = 6}) {
+    if (limit <= 0) return const [];
+    final all = _cachedRanking(
+      _cache.relatedAllCache,
+      subject,
+      _fullRankingCacheLimit,
+      () => _rankRelated(subject, includeDetails: true),
+    );
+    return limit >= all.length ? all : all.take(limit).toList(growable: false);
+  }
+
+  /// Compact projection of the full ranking for the profile screen: global
+  /// closest match, three per visible kind, and three farthest currents.
+  /// Preserves exact ranking order (including tie order) and all details for
+  /// visible matches. Personal evaluations remain eligible for global closest.
+  List<StudyMatch> relatedForProfile(StudySubject subject) => _cachedRanking(
+    _cache.profileRelatedCache,
+    subject,
+    _profileRankingCacheLimit,
+    () {
+      final ranked = _rankRelated(subject, includeDetails: false);
+      if (ranked.isEmpty) return const <StudyMatch>[];
+      final selected = <StudyMatch>{ranked.first};
+      for (final kind in const <String>[
+        'current',
+        'personality',
+        'country',
+        'party',
+        'history',
+        'book',
+      ]) {
+        selected.addAll(ranked.where((m) => m.subject.kind == kind).take(3));
+      }
+      selected.addAll(
+        ranked.reversed.where((m) => m.subject.kind == 'current').take(3),
+      );
+      return List<StudyMatch>.unmodifiable([
+        for (final match in ranked)
+          if (selected.contains(match)) compare(subject, match.subject)!,
+      ]);
+    },
+  );
 
   /// Links carry catalog keys only. Personal data are never serialized here;
   /// an evaluation key can reopen only where that local record exists.

@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:typed_data';
 
 import 'package:flutter/services.dart' show AssetBundle, rootBundle;
 
@@ -9,6 +10,7 @@ import '../domain/models/study_relations.dart';
 import '../domain/models/political_models.dart';
 import 'models.dart';
 import 'strict_json.dart';
+import 'epack_reader.dart';
 
 /// Conteúdo embarcado do Espectro: dimensões bipolares, tríades, banco expandido
 /// de perguntas, catálogo calibrado de correntes ideológicas e Atlas Político
@@ -33,6 +35,34 @@ class AppData {
   final AssetBundle _bundle;
   final Map<String, Map<String, Object?>> _dossierShardCache =
       <String, Map<String, Object?>>{};
+  final Map<String, Future<Map<String, Object?>?>> _dossierShardLoads =
+      <String, Future<Map<String, Object?>?>>{};
+
+  /// Compartilha a leitura/decodificação em curso sem reter o JSON textual.
+  /// Falhas e arquivos ausentes não entram no cache de perfis.
+  Future<Map<String, Object?>?> _loadDossierProfiles(String shard) async {
+    final pending = _dossierShardLoads.putIfAbsent(shard, () async {
+      final String? raw = await _tryLoad(
+        _bundle,
+        'assets/data/dossiers/$shard.json',
+      );
+      if (raw == null) return null;
+      final Map<String, Object?> shardObj = readObject(
+        jsonDecode(raw),
+        'dossiers.$shard',
+      );
+      return readObject(shardObj['profiles'], 'dossiers.$shard.profiles');
+    });
+    try {
+      final profiles = await pending;
+      if (profiles != null) _dossierShardCache[shard] = profiles;
+      return profiles;
+    } finally {
+      if (identical(_dossierShardLoads[shard], pending)) {
+        _dossierShardLoads.remove(shard);
+      }
+    }
+  }
 
   /// Carrega sob demanda o detalhamento documental (`dimensionEvidence`) de uma
   /// ficha estendida armazenada em `assets/data/dossiers/$shard.json`.
@@ -44,20 +74,9 @@ class AppData {
     if (!RegExp(r'^shard_[0-9]{2}$').hasMatch(shard)) {
       throw FormatException('Shard de dossiê inválido: $shard');
     }
-    Map<String, Object?>? profiles = _dossierShardCache[shard];
-    if (profiles == null) {
-      final String? raw = await _tryLoad(
-        _bundle,
-        'assets/data/dossiers/$shard.json',
-      );
-      if (raw == null) return const <String, StudyDimensionEvidence>{};
-      final Map<String, Object?> shardObj = readObject(
-        jsonDecode(raw),
-        'dossiers.$shard',
-      );
-      profiles = readObject(shardObj['profiles'], 'dossiers.$shard.profiles');
-      _dossierShardCache[shard] = profiles;
-    }
+    final Map<String, Object?>? profiles =
+        _dossierShardCache[shard] ?? await _loadDossierProfiles(shard);
+    if (profiles == null) return const <String, StudyDimensionEvidence>{};
     final Object? rawDimensions = profiles[subjectKey];
     if (rawDimensions == null) return const <String, StudyDimensionEvidence>{};
     final Map<String, StudyDimensionEvidence> out =
@@ -109,11 +128,62 @@ class AppData {
     return index;
   }
 
-  static Future<AppData> load({AssetBundle? bundle}) async {
-    final AssetBundle source = bundle ?? rootBundle;
+  static const Set<String> _catalogPackDocuments = <String>{
+    'books_catalog.json',
+    'countries.json',
+    'external_catalog.json',
+    'historical_eras.json',
+    'ideological_currents.json',
+    'parties_movements.json',
+    'personalities.json',
+    'personalities_extended.json',
+  };
 
+  /// Loads the catalog documents from the experimental EPACK container when
+  /// [catalogPack] is supplied. All other application assets keep their JSON
+  /// path. Production callers remain on JSON until the pack path is validated.
+  static Future<AppData> load({
+    AssetBundle? bundle,
+    Uint8List? catalogPack,
+  }) async {
+    final AssetBundle source = bundle ?? rootBundle;
+    final EpackReader? catalogReader = catalogPack == null
+        ? null
+        : EpackReader.open(EpackBytes(catalogPack));
+    if (catalogReader != null) {
+      final missing = _catalogPackDocuments
+          .where((path) => !catalogReader.hasDocument(path))
+          .toList();
+      if (missing.isNotEmpty) {
+        throw FormatException(
+          'Catálogo EPACK incompleto: ${missing.join(', ')}',
+        );
+      }
+    }
+
+    Future<Map<String, Object?>?> loadCatalogDocument(
+      String file, {
+      bool required = false,
+    }) async {
+      if (catalogReader != null) {
+        if (!_catalogPackDocuments.contains(file)) {
+          throw FormatException('Documento não permitido no EPACK: $file');
+        }
+        return catalogReader.materializeDocument(file);
+      }
+      final String? raw = required
+          ? await source.loadString('assets/data/$file', cache: false)
+          : await _tryLoad(source, 'assets/data/$file');
+      if (raw == null) {
+        return null;
+      }
+      return readObject(jsonDecode(raw), file);
+    }
+
+    // Os modelos carregados já permanecem em AppData. Não manter também
+    // os textos JSON no cache de strings do AssetBundle.
     final Object? twelveRaw = jsonDecode(
-      await source.loadString('assets/data/twelve_axes.json'),
+      await source.loadString('assets/data/twelve_axes.json', cache: false),
     );
     final TwelveAxesData baseTwelve = TwelveAxesData.fromJson(
       readObject(twelveRaw, 'twelve_axes'),
@@ -160,7 +230,7 @@ class AppData {
     );
 
     final Object? sixRaw = jsonDecode(
-      await source.loadString('assets/data/six_triangles.json'),
+      await source.loadString('assets/data/six_triangles.json', cache: false),
     );
     final SixTrianglesData baseSix = SixTrianglesData.fromJson(
       readObject(sixRaw, 'six_triangles'),
@@ -200,21 +270,18 @@ class AppData {
       questions: allSixQuestions,
     );
 
-    final Object? currentsRaw = jsonDecode(
-      await source.loadString('assets/data/ideological_currents.json'),
-    );
-    IdeologicalCatalog catalog = IdeologicalCatalog.fromJson(
-      readObject(currentsRaw, 'ideological_currents'),
-    );
+    final Map<String, Object?> currentsRaw = (await loadCatalogDocument(
+      'ideological_currents.json',
+      required: true,
+    ))!;
+    IdeologicalCatalog catalog = IdeologicalCatalog.fromJson(currentsRaw);
 
     Future<List<AtlasEntry>> loadAtlas(String file, AtlasKind kind) async {
-      final String? raw = await _tryLoad(source, 'assets/data/$file.json');
-      if (raw == null) return const <AtlasEntry>[];
-      return PoliticalAtlas.parseEntriesJson(
-        readObject(jsonDecode(raw), file),
-        kind,
-        file,
+      final Map<String, Object?>? root = await loadCatalogDocument(
+        '$file.json',
       );
+      if (root == null) return const <AtlasEntry>[];
+      return PoliticalAtlas.parseEntriesJson(root, kind, file);
     }
 
     final List<AtlasEntry> corePersonalities = await loadAtlas(
@@ -252,15 +319,10 @@ class AppData {
 
     // Catálogo opcional de dados licenciados. Fica separado dos arquivos
     // editoriais para que uma importação nunca sobrescreva uma ficha revisada.
-    final String? externalRaw = await _tryLoad(
-      source,
-      'assets/data/external_catalog.json',
+    final Map<String, Object?>? external = await loadCatalogDocument(
+      'external_catalog.json',
     );
-    if (externalRaw != null) {
-      final Map<String, Object?> external = readObject(
-        jsonDecode(externalRaw),
-        'external_catalog',
-      );
+    if (external != null) {
       catalog = _mergeExternalCurrents(catalog, external);
       atlas = _mergeExternalAtlas(atlas, external);
     }
@@ -397,7 +459,7 @@ class AppData {
 
   static Future<String?> _tryLoad(AssetBundle source, String key) async {
     try {
-      return await source.loadString(key);
+      return await source.loadString(key, cache: false);
     } on Object {
       return null;
     }

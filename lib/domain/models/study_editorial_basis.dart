@@ -11,6 +11,7 @@ class StudyEditorialBasis {
     required this.empiricallyValidated,
     this.sourceTitles = const {},
     this.nativeMatchingEligible = true,
+    this.coordinateReviewPending = false,
     this.dimensionEvidence = const {},
     this.classificationNote,
     this.sourceMetadata = const {},
@@ -30,6 +31,7 @@ class StudyEditorialBasis {
   final bool empiricallyValidated;
   final Map<String, String> sourceTitles;
   final bool nativeMatchingEligible;
+  final bool coordinateReviewPending;
   final String? classificationNote;
   final Map<String, String> sourceMetadata;
   final Map<String, StudyDimensionEvidence> dimensionEvidence;
@@ -60,6 +62,7 @@ class StudyEditorialBasis {
       empiricallyValidated: empiricallyValidated,
       sourceTitles: sourceTitles,
       nativeMatchingEligible: nativeMatchingEligible,
+      coordinateReviewPending: coordinateReviewPending,
       dimensionEvidence: Map.unmodifiable({...loaded, ...dimensionEvidence}),
       classificationNote: classificationNote,
       sourceMetadata: sourceMetadata,
@@ -154,6 +157,7 @@ class StudyEditorialBasis {
       ),
       dimensionEvidence: Map.unmodifiable(dimensions),
       nativeMatchingEligible: row['nativeMatchingEligible'] != false,
+      coordinateReviewPending: row['coordinateReviewPending'] == true,
       empiricallyValidated: row['empiricallyValidated'] as bool,
       evidenceTier: rawTier ?? _inferDefaultTier(dimensions),
       dossierShard: shard,
@@ -180,6 +184,9 @@ class StudyDimensionEvidence {
   /// citação literal página a página. Não se confunde com leitura primária
   /// direta nem com respostas reconstruídas do questionário.
   bool get isSynthesis => status == 'editorial_synthesis';
+
+  /// Reading without a validated numerical translation.
+  bool get isQualitativeReview => status == 'qualitative_review';
   bool get hasDocumentedBasis =>
       hasPrimarySupport ||
       isReconstructed ||
@@ -193,6 +200,7 @@ class StudyDimensionEvidence {
       'editorial_reconstruction',
       'institutional_vote',
       'editorial_synthesis',
+      'qualitative_review',
       'insufficient',
       'unreviewed',
     ].contains(status)) {
@@ -205,7 +213,8 @@ class StudyDimensionEvidence {
     if ((status == 'primary_supported' ||
             status == 'editorial_reconstruction' ||
             status == 'institutional_vote' ||
-            status == 'editorial_synthesis') &&
+            status == 'editorial_synthesis' ||
+            status == 'qualitative_review') &&
         urls.isEmpty) {
       throw FormatException('$path: suporte sem fonte');
     }
