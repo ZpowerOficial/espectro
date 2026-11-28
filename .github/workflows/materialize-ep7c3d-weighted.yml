@@ -1,0 +1,32 @@
+name: Materialize weighted EP7c3d
+on:
+  push:
+    branches: [ep7/materialize-c3d-weighted]
+permissions:
+  contents: write
+jobs:
+  materialize:
+    if: github.repository == 'ZpowerOficial/espectro' && github.ref == 'refs/heads/ep7/materialize-c3d-weighted'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reconstruct and verify only the guild profile
+        shell: bash
+        run: |
+          set -euo pipefail
+          git checkout --detach c7684a150f43f60c2e7a1e7d32ed6ec5162c8e4a
+          test "$(git rev-parse HEAD)" = 'c7684a150f43f60c2e7a1e7d32ed6ec5162c8e4a'
+          python3 tool/guild_doctrinal_inference.py --apply
+          git add -- assets/data/ideological_currents.json
+          git diff --cached --check
+          python3 tool/audit_current_provenance.py
+          python3 tool/validate_atlas.py currents assets/data/ideological_currents.json 289
+          python3 -m unittest discover -s tool -p 'test_audit_*.py' -v
+          git -c user.name=espectro-audit -c user.email=espectro-audit@users.noreply.github.com commit -m "EP7c3d: materializar reconstrução ponderada verificada"
+          git push origin HEAD:refs/heads/ep7/guild-doctrinal-inference
