@@ -1,5 +1,7 @@
 # EP7c3a — Dossiê individual: Socialismo Guildista
 
+Registro da primeira etapa. Para a conferência fac-similar adicional, divergências com Hobson e limites da medição, consultar [EP7c3b](ep7c3b-socialismo-guildista-medicao.md). Os dados ativos incorporam essa revisão posterior.
+
 **Revisão: 28 de novembro de 2026.**
 
 **Estado:** 18/18 dimensões examinadas no corpus delimitado; 16 com análise qualitativa, 2 com lacuna; 0/18 coordenadas ativas. A revisão não certifica um vetor nem equivale à leitura exaustiva do movimento.

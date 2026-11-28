@@ -8655,13 +8655,13 @@
       "id": "socialismo_guildista",
       "name": "Socialismo Guildista (Guild Socialism)",
       "family": "Socialismo descentralizado e democrático",
-      "summary": "Tradição socialista britânica que se desenvolveu entre 1906 e o começo dos anos 1920. A crítica inicial à indústria de A. J. Penty evoluiu, nos escritos de S. G. Hobson, A. R. Orage e G. D. H. Cole, para propostas de autogoverno industrial baseadas no movimento sindical moderno. A National Guilds League, criada em 1915, defendia superar o sistema de trabalho assalariado por guildas democráticas articuladas com outras organizações da comunidade. A propriedade pública e o controle pelos trabalhadores não significavam administração estatal direta nem propriedade exclusiva da guilda. A forma constitucional e a função do Estado eram objeto de divergência interna. O recorte descreve o movimento britânico e a formulação de Cole de 1920, não um regime histórico consolidado.",
+      "summary": "Tradição socialista britânica que se desenvolveu entre 1906 e o começo dos anos 1920. A crítica inicial à indústria de A. J. Penty evoluiu, nos escritos de S. G. Hobson, A. R. Orage e G. D. H. Cole, para propostas de autogoverno industrial baseadas no movimento sindical moderno. A National Guilds League, criada em 1915, defendia superar o sistema de trabalho assalariado por guildas democráticas articuladas com outras organizações da comunidade. A propriedade pública e o controle pelos trabalhadores não significavam administração estatal direta nem propriedade exclusiva da guilda. A forma constitucional e a função do Estado eram objeto de divergência interna. O recorte descreve o movimento britânico e a formulação de Cole de 1920, não um regime histórico consolidado. Em 1919, Hobson defendia concentrar a função econômica nas guildas e manter o Estado como expressão da soberania cidadã, distinguindo sua proposta das formulações de Cole então debatidas.",
       "keyIdeas": [
         "Autogoverno industrial: trabalhadores de diferentes funções participam da administração da produção.",
         "Propriedade social ou pública e gestão democrática, sem subordinar as guildas à administração estatal direta.",
         "Representação de consumidores e cidadãos ao lado dos produtores, com coordenação entre instituições.",
         "Superação da dependência do assalariamento e busca de segurança material, com divergências sobre distribuição e transição.",
-        "Pluralidade de propostas constitucionais: não atribuir o modelo de Cole a todos os guildistas."
+        "Pluralidade constitucional: Hobson (1919) e Cole divergem sobre soberania, representação dos consumidores e distribuição de competências; não tratar uma proposta individual como programa uniforme."
       ],
       "axes": {},
       "triangles": {},
@@ -8669,7 +8669,7 @@
       "editorialBasis": {
         "status": "editorial_provisional",
         "reviewedAt": "2026-11-28",
-        "scope": "EP7c3a: revisão individual do Socialismo Guildista britânico (1906–1922), distinguindo história do movimento, programa da National Guilds League e a formulação pessoal de Cole (1920). As 18 dimensões foram examinadas no recorte documental consultado. Nenhum número foi validado.",
+        "scope": "EP7c3a–EP7c3b: revisão individual do Socialismo Guildista britânico (1906–1922), distinguindo o programa da National Guilds League, a posição de Hobson (1919) e a formulação pessoal de Cole (1920). Os 18 temas foram examinados qualitativamente; a medição numérica não foi identificada pelas fontes.",
         "sourceUrls": [
           "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
           "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
@@ -8677,16 +8677,17 @@
           "https://www.gutenberg.org/files/690/690-h/690-h.htm",
           "https://openlibrary.org/books/OL7088886M/National_guilds",
           "https://www.tandfonline.com/doi/abs/10.1080/09672567.2019.1622753",
-          "https://academic.oup.com/tcbh/article-abstract/11/2/135/1714678"
+          "https://academic.oup.com/tcbh/article-abstract/11/2/135/1714678",
+          "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf"
         ],
-        "coordinateMethod": "Revisão qualitativa por dimensão e confronto com itens reais do instrumento. As antigas coordenadas, dispersões e pesos foram arquivados fora dos assets; nenhum valor substituto, neutro ou imputado. Não há reconstrução de respostas Likert ou calibração de magnitude, tolerância e relevância neste recorte.",
+        "coordinateMethod": "Confronto qualitativo com fontes históricas e 58 enunciados do instrumento. A auditoria de cobertura usa as 1.104 perguntas do banco completo como denominador; nenhum item recebeu resposta Likert. O vetor anterior está arquivado. Não há magnitude, dispersão ou relevância estimada por esta revisão.",
         "limitations": [
           "O recorte histórico não representa posições individuais de todos os guildistas nem uma ideologia contemporânea homogênea.",
           "O prefácio de Cole (1920) distingue a proposta do autor de uma ortodoxia coletiva; fontes contemporâneas registram divergências sobre Estado, remuneração e estratégia.",
-          "A edição de 1920 foi consultada em trechos de OCR, não em leitura fac-similar integral; o registro de Hobson é bibliográfico e os estudos acadêmicos foram consultados no nível indicado.",
+          "Cole: trechos em OCR e conferência visual limitada do fac-símile da reimpressão de 1921. Hobson (1914): referência bibliográfica, não leitura integral; Hobson (1919): prefácio e passagens das pp. 23, 118–119, 138–139 conferidos visualmente. Acesso a estudos acadêmicos continua limitado conforme metadados.",
           "A revisão examina as 18 dimensões e os três vértices de cada tríade, mas não determina numericamente respostas, dispersões ou pesos. Lacunas não são neutralidade nem rejeição dos polos.",
           "Sem vetor ativo: não participa de compatibilidade, sugestões por proximidade ou pontos Nolan. Relações históricas permanecem independentes.",
-          "Ainda faltam uma regra de reconstrução auditável das intensidades e calibração de sigma/relevância, além da conferência de outras fontes primárias. Não é validação psicométrica nem aceite para publicação de resultados numéricos."
+          "Os 58 itens de confronto têm justificativas individuais de não imputação. Os outros 1.046 itens foram inventariados, não avaliados semanticamente um a um. Os parâmetros de intensidade, sigma e relevância não são identificados pelos textos. Não há validação psicométrica, leitura integral de toda a tradição nem autorização de resultados numéricos."
         ],
         "empiricallyValidated": false,
         "nativeMatchingEligible": false,
@@ -8694,38 +8695,44 @@
         "sourceMetadata": {
           "https://www.marxists.org/archive/cole/1922/guild-socialism.htm": "Transcrição do verbete consultada; relato de participante, não historiografia neutra. Parágrafos sobre origem, League, sindicatos, autogoverno e Estado.",
           "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated": "Trechos em OCR consultados, com páginas impressas; prefácio e passagens dos caps. I, III, IV, VI, VII, VIII, XI e XII. OCR pode conter erros; não se declara leitura integral nem conferência fac-similar.",
-          "https://commons.wikimedia.org/wiki/File%3AGuild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf": "Registro bibliográfico e acesso ao fac-símile; não utilizado como se todas as páginas tivessem sido lidas.",
+          "https://commons.wikimedia.org/wiki/File%3AGuild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf": "Fac-símile da edição Leonard Parsons: folha de rosto, verso de publicação, prefácio (página digital 9) e p. 125 (página digital 129) conferidos visualmente. O restante dos localizadores de Cole conserva o acesso por transcrição de trechos registrado na fonte 2.",
           "https://www.gutenberg.org/files/690/690-h/690-h.htm": "Texto consultado no Project Gutenberg; exposição contemporânea de um panfleto da League e comparação com sindicalismo. As preferências de Russell não são posições coletivas do movimento.",
           "https://openlibrary.org/books/OL7088886M/National_guilds": "Registro bibliográfico Open Library (G. Bell and Sons); obra não lida integralmente nesta revisão. Cole (1922) identifica Orage como editor.",
           "https://www.tandfonline.com/doi/abs/10.1080/09672567.2019.1622753": "DOI 10.1080/09672567.2019.1622753; resumo e notas indexadas consultados, acesso integral não confirmado. Discussão sobre motivações, estrutura institucional e divergências internas.",
-          "https://academic.oup.com/tcbh/article-abstract/11/2/135/1714678": "DOI 10.1093/tcbh/11.2.135; resumo consultado, não texto integral. Recepção nos anos 1930 e diferenças entre Cole e Hobson."
+          "https://academic.oup.com/tcbh/article-abstract/11/2/135/1714678": "DOI 10.1093/tcbh/11.2.135; resumo consultado, não texto integral. Recepção nos anos 1930 e diferenças entre Cole e Hobson.",
+          "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf": "Edição Macmillan / G. Bell, 1919, digitalizada pela Cornell University Library. Conferência visual do prefácio, p. v, e pp. 23, 118–119 e 138–139; não se declara leitura integral. Distinção de opiniões do autor e de suas críticas à formulação anterior de Cole."
         },
         "sourceTitles": {
           "https://www.marxists.org/archive/cole/1922/guild-socialism.htm": "G. D. H. Cole — Guild Socialism (Encyclopædia Britannica, 12ª ed., 1922)",
           "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated": "G. D. H. Cole — Guild Socialism Re-Stated (London: Leonard Parsons, 1920), transcrição digital",
-          "https://commons.wikimedia.org/wiki/File%3AGuild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf": "Guild Socialism Re-Stated (1920) — registro da edição digitalizada",
+          "https://commons.wikimedia.org/wiki/File%3AGuild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf": "G. D. H. Cole — Guild Socialism Re-Stated (1920; reimpressão de novembro de 1921)",
           "https://www.gutenberg.org/files/690/690-h/690-h.htm": "Bertrand Russell — Proposed Roads to Freedom (1918), cap. III, The Syndicalist Revolt",
           "https://openlibrary.org/books/OL7088886M/National_guilds": "S. G. Hobson — National Guilds: An Inquiry into the Wage System and the Way Out (1914)",
           "https://www.tandfonline.com/doi/abs/10.1080/09672567.2019.1622753": "Joseph Persky e Kirsten Madden — The economic content of G.D.H. Cole’s guild socialism (2019), EJHET 26(3), 427–463",
-          "https://academic.oup.com/tcbh/article-abstract/11/2/135/1714678": "David Blaazer — Guild Socialists after Guild Socialism (2000), Twentieth Century British History 11(2), 135–155"
+          "https://academic.oup.com/tcbh/article-abstract/11/2/135/1714678": "David Blaazer — Guild Socialists after Guild Socialism (2000), Twentieth Century British History 11(2), 135–155",
+          "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf": "S. G. Hobson — National Guilds and the State (1919)"
         },
         "dimensionEvidence": {
           "axis:estrutura": {
             "status": "qualitative_review",
-            "locator": "Cole (1920), cap. VII, pp. 124–138; Cole (1922), discussão da função do Estado.",
-            "rationale": "Cole propõe organismos funcionais e comunas locais, regionais e nacionais com competências diferenciadas. Essa descentralização é relevante ao polo federal, mas não equivale a defender toda a distribuição de competências entre estados de uma federação contemporânea; Hobson e outros guildistas divergiam sobre o Estado. Não há intensidade numérica demonstrada.",
+            "locator": "Cole (1920), cap. VII, pp. 124–138; Cole (1922), discussão da função do Estado. Hobson (1919), p. 138; Cole (1920), p. 125, fac-símile.",
+            "rationale": "Cole propõe organismos funcionais e comunas locais, regionais e nacionais com competências diferenciadas. Essa descentralização é relevante ao polo federal, mas não equivale a defender toda a distribuição de competências entre estados de uma federação contemporânea; Hobson e outros guildistas divergiam sobre o Estado. Não há intensidade numérica demonstrada. Hobson reconhece a soberania cidadã expressa pelo Estado e concentra funções econômicas nas guildas; a descentralização funcional não determina federalismo territorial.",
             "sourceUrls": [
               "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
-              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm"
+              "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+              "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+              "https://commons.wikimedia.org/wiki/File%3AGuild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf"
             ]
           },
           "axis:representacao": {
             "status": "qualitative_review",
-            "locator": "Cole (1922), definição da National Guilds League e discussão da eleição de supervisores; Cole (1920), cap. VII, pp. 125–128.",
-            "rationale": "A democracia funcional é constitutiva do projeto: a gestão industrial responde aos trabalhadores e a coordenação incorpora outras organizações e cidadãos. Cole não reduz democracia ao parlamentarismo, e suas comunas não são simplesmente uma democracia direta de todos os assuntos. Não atribuir respostas sobre cada instituição eleitoral moderna.",
+            "locator": "Cole (1922), definição da National Guilds League e discussão da eleição de supervisores; Cole (1920), cap. VII, pp. 125–128. Cole (1920), p. 125, fac-símile; Hobson (1919), pp. 23, 138–139.",
+            "rationale": "A democracia funcional é constitutiva do projeto: a gestão industrial responde aos trabalhadores e a coordenação incorpora outras organizações e cidadãos. Cole não reduz democracia ao parlamentarismo, e suas comunas não são simplesmente uma democracia direta de todos os assuntos. Não atribuir respostas sobre cada instituição eleitoral moderna. Cole prevê representação funcional plural; Hobson distingue a cidadania da representação econômica. Não confundir esses arranjos com sufrágio direto universal em cada decisão.",
             "sourceUrls": [
               "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
-              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://commons.wikimedia.org/wiki/File%3AGuild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+              "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf"
             ]
           },
           "axis:poder": {
@@ -8747,18 +8754,20 @@
           },
           "axis:diplomacia": {
             "status": "qualitative_review",
-            "locator": "Cole (1920), cap. VIII, pp. 151–153; cap. XII, pp. 209–211, 216.",
-            "rationale": "Cole almeja cooperação pacífica entre comunidades e critica a intervenção militar aliada no contexto russo. Também admite forças armadas sob controle da comuna nacional enquanto a guerra for possível. Não inferir pacifismo absoluto, desarmamento unilateral ou uma posição em todas as questões modernas de defesa.",
+            "locator": "Cole (1920), cap. VIII, pp. 151–153; cap. XII, pp. 209–211, 216. Hobson (1919), pp. 118–119.",
+            "rationale": "Cole almeja cooperação pacífica entre comunidades e critica a intervenção militar aliada no contexto russo. Também admite forças armadas sob controle da comuna nacional enquanto a guerra for possível. Não inferir pacifismo absoluto, desarmamento unilateral ou uma posição em todas as questões modernas de defesa. Hobson admite defesa armada diante de ataque e propõe cooperação moral e econômica; não se trata de pacifismo absoluto.",
             "sourceUrls": [
-              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf"
             ]
           },
           "axis:intervencao": {
             "status": "qualitative_review",
-            "locator": "Cole (1920), cap. XII, pp. 208–213; cap. VIII, pp. 151–153.",
-            "rationale": "A liberdade de cada comunidade para organizar sua vida social e a crítica às operações contra a Rússia oferecem contexto de autonomia internacional. Não definem todas as condições de sanções, alianças ou intervenções humanitárias. O eixo trata de política externa, não de planejamento econômico; a justificativa antiga não corresponde à dimensão.",
+            "locator": "Cole (1920), cap. XII, pp. 208–213; cap. VIII, pp. 151–153. Hobson (1919), pp. 118–119.",
+            "rationale": "A liberdade de cada comunidade para organizar sua vida social e a crítica às operações contra a Rússia oferecem contexto de autonomia internacional. Não definem todas as condições de sanções, alianças ou intervenções humanitárias. O eixo trata de política externa, não de planejamento econômico; a justificativa antiga não corresponde à dimensão. Hobson propõe auxílio aos elementos democráticos de outros países por exemplo e ajuda material. Isso não estabelece apoio à coerção para trocar governos nem um não intervencionismo absoluto.",
             "sourceUrls": [
-              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf"
             ]
           },
           "axis:economia": {
@@ -8773,19 +8782,21 @@
           },
           "axis:controle": {
             "status": "qualitative_review",
-            "locator": "Cole (1920), cap. IV, pp. 71–74; cap. VIII, pp. 146–149; Russell (1918), cap. III, exposição de preços e arbitragem.",
-            "rationale": "Há coordenação deliberada de remunerações, recursos e preços entre instituições, com autonomia de execução e negociação. Isso contrasta com a coordenação exclusivamente competitiva, mas não equivale a planejamento por um Estado unitário. As perguntas contemporâneas sobre Banco Central e intervenção do governo não são automaticamente respondidas.",
+            "locator": "Cole (1920), cap. IV, pp. 71–74; cap. VIII, pp. 146–149; Russell (1918), cap. III, exposição de preços e arbitragem. Hobson (1919), pp. 23, 138–139.",
+            "rationale": "Há coordenação deliberada de remunerações, recursos e preços entre instituições, com autonomia de execução e negociação. Isso contrasta com a coordenação exclusivamente competitiva, mas não equivale a planejamento por um Estado unitário. As perguntas contemporâneas sobre Banco Central e intervenção do governo não são automaticamente respondidas. A controvérsia sobre consumidores e competência econômica das guildas impede atribuir uma arquitetura única de planejamento estatal a todo o movimento.",
             "sourceUrls": [
               "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
-              "https://www.gutenberg.org/files/690/690-h/690-h.htm"
+              "https://www.gutenberg.org/files/690/690-h/690-h.htm",
+              "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf"
             ]
           },
           "axis:comercio": {
             "status": "qualitative_review",
-            "locator": "Cole (1920), cap. XII, p. 216.",
-            "rationale": "Cole admite trocas internacionais até entre economias de tipos distintos; nas comunidades livres, imagina intercâmbio de serviços. A passagem não fixa tarifas, proteção industrial, investimento estrangeiro ou liberalização irrestrita. Cooperação comercial é um indício restrito, não uma coordenada de protecionismo/globalismo.",
+            "locator": "Cole (1920), cap. XII, p. 216. Hobson (1919), pp. 118–119.",
+            "rationale": "Cole admite trocas internacionais até entre economias de tipos distintos; nas comunidades livres, imagina intercâmbio de serviços. A passagem não fixa tarifas, proteção industrial, investimento estrangeiro ou liberalização irrestrita. Cooperação comercial é um indício restrito, não uma coordenada de protecionismo/globalismo. Hobson prevê intercâmbio externo, inclusive enquanto as demais economias permaneçam capitalistas; não fixa uma política de tarifas.",
             "sourceUrls": [
-              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf"
             ]
           },
           "axis:religiao": {
@@ -8816,11 +8827,12 @@
           },
           "triad:0": {
             "status": "qualitative_review",
-            "locator": "Cole (1920), caps. IV, VIII e XI, pp. 71–74, 146–149, 204–207; Russell (1918), cap. III.",
-            "rationale": "A propriedade social e as guildas administradas por trabalhadores não são sinônimos de estatização administrativa. Há regras comunitárias, negociação e coordenação sem competição capitalista como princípio ordenador. Os vértices Controle, Regulação e Mercados não formam uma proporção inferível desses textos; nenhuma composição foi atribuída.\n\nControle: Propriedade pública com administração funcional e coordenação de recursos, não gestão direta universal do Estado.\nRegulação: Regras, arbitragem de conflitos e decisões compartilhadas de produtores e consumidores; não defesa de capitalismo regulado como sistema final.\nMercados: Trocas e negociação podem existir sem livre concorrência capitalista como princípio central; não há fração de apoio mensurável.",
+            "locator": "Cole (1920), caps. IV, VIII e XI, pp. 71–74, 146–149, 204–207; Russell (1918), cap. III. Hobson (1919), pp. 23, 138–139.",
+            "rationale": "A propriedade social e as guildas administradas por trabalhadores não são sinônimos de estatização administrativa. Há regras comunitárias, negociação e coordenação sem competição capitalista como princípio ordenador. Os vértices Controle, Regulação e Mercados não formam uma proporção inferível desses textos; nenhuma composição foi atribuída. A divergência sobre o papel dos consumidores e do Estado afeta a estrutura da coordenação; não identifica proporções entre controle, regulação e mercados.\n\nControle: Propriedade pública com administração funcional e coordenação de recursos, não gestão direta universal do Estado.\nRegulação: Regras, arbitragem de conflitos e decisões compartilhadas de produtores e consumidores; não defesa de capitalismo regulado como sistema final.\nMercados: Trocas e negociação podem existir sem livre concorrência capitalista como princípio central; não há fração de apoio mensurável.",
             "sourceUrls": [
               "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
-              "https://www.gutenberg.org/files/690/690-h/690-h.htm"
+              "https://www.gutenberg.org/files/690/690-h/690-h.htm",
+              "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf"
             ]
           },
           "triad:1": {
@@ -8843,20 +8855,23 @@
           },
           "triad:3": {
             "status": "qualitative_review",
-            "locator": "Cole (1920), cap. XII, pp. 208–216; cap. VIII, pp. 151–153.",
-            "rationale": "Cole deseja cooperação entre comunidades internamente autônomas, condena a pressão militar sobre a Rússia no contexto de 1920 e admite defesa enquanto necessária. Federação internacional não equivale a um governo mundial unitário nem a aceitação de todas as políticas multilaterais. O antigo argumento sobre organização local não sustentava a tríade.\n\nImperialismo: A crítica à coerção internacional aponta contra a imposição de modelos; não define cada cenário de defesa ou projeção militar.\nIsolacionismo: A cooperação e o comércio entre sociedades contradizem a ideia de isolamento integral.\nGlobalismo: Internacionalismo federativo com pluralidade interna; não inferir centralização mundial nem apoio a cada tratado.",
+            "locator": "Cole (1920), cap. XII, pp. 208–216; cap. VIII, pp. 151–153. Hobson (1919), pp. 118–119.",
+            "rationale": "Cole deseja cooperação entre comunidades internamente autônomas, condena a pressão militar sobre a Rússia no contexto de 1920 e admite defesa enquanto necessária. Federação internacional não equivale a um governo mundial unitário nem a aceitação de todas as políticas multilaterais. O antigo argumento sobre organização local não sustentava a tríade. A defesa armada condicional e a cooperação internacional discutidas por Hobson não determinam uma proporção entre os três vértices.\n\nImperialismo: A crítica à coerção internacional aponta contra a imposição de modelos; não define cada cenário de defesa ou projeção militar.\nIsolacionismo: A cooperação e o comércio entre sociedades contradizem a ideia de isolamento integral.\nGlobalismo: Internacionalismo federativo com pluralidade interna; não inferir centralização mundial nem apoio a cada tratado.",
             "sourceUrls": [
-              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated"
+              "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+              "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf"
             ]
           },
           "triad:4": {
             "status": "qualitative_review",
-            "locator": "Cole (1920), caps. VII–VIII, pp. 119–138, 149–153; Cole (1922), parágrafos sobre divergências quanto ao Estado; Russell (1918), cap. III.",
-            "rationale": "A organização democrática e funcional é central, mas a comuna conserva coordenação, arbitragem e funções coercitivas. O movimento não tem posição constitucional única. O vértice Anarquismo não pode ser preenchido apenas pela crítica ao Estado capitalista; o texto anterior sobre pacifismo era de outra dimensão.\n\nDemocracia: Representação funcional, eleição e autogoverno; não equivalência com plebiscitos em toda matéria.\nAutoridade: Cole prevê coordenação comum e decisões vinculantes; isso não implica autocracia nem culto à liderança.\nAnarquismo: Crítica à soberania estatal abrangente; divergência interna sobre sua substituição ou adaptação impede identificação automática com anarquismo.",
+            "locator": "Cole (1920), caps. VII–VIII, pp. 119–138, 149–153; Cole (1922), parágrafos sobre divergências quanto ao Estado; Russell (1918), cap. III. Hobson (1919), pp. 138–139; Cole (1920), p. 125, fac-símile.",
+            "rationale": "A organização democrática e funcional é central, mas a comuna conserva coordenação, arbitragem e funções coercitivas. O movimento não tem posição constitucional única. O vértice Anarquismo não pode ser preenchido apenas pela crítica ao Estado capitalista; o texto anterior sobre pacifismo era de outra dimensão. Hobson identifica o Estado como expressão da soberania cidadã e distingue-o da função econômica das guildas. Sua crítica à proposta anterior de Cole não é prova de uma posição coletiva sobre abolição do Estado.\n\nDemocracia: Representação funcional, eleição e autogoverno; não equivalência com plebiscitos em toda matéria.\nAutoridade: Cole prevê coordenação comum e decisões vinculantes; isso não implica autocracia nem culto à liderança.\nAnarquismo: Crítica à soberania estatal abrangente; divergência interna sobre sua substituição ou adaptação impede identificação automática com anarquismo.",
             "sourceUrls": [
               "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
               "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
-              "https://www.gutenberg.org/files/690/690-h/690-h.htm"
+              "https://www.gutenberg.org/files/690/690-h/690-h.htm",
+              "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+              "https://commons.wikimedia.org/wiki/File%3AGuild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf"
             ]
           },
           "triad:5": {

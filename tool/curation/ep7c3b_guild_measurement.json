@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c3b",
+  "currentId": "socialismo_guildista",
+  "bankSha256": "64830c23127b1edc56fa5469f12e0464fd0af313849e112812665f0b6728eaef",
+  "bankItems": 1104,
+  "decision": "numeric_withheld",
+  "confrontedItems": 58,
+  "unexaminedItems": 1046,
+  "codedAnswers": 0,
+  "dimensionCoverage": {
+    "axis:estrutura": {
+      "bank_items": 50,
+      "bank_weight_quarters": 210,
+      "confronted_items": 2,
+      "confronted_weight_quarters": 9,
+      "coded_answers": 0
+    },
+    "axis:representacao": {
+      "bank_items": 50,
+      "bank_weight_quarters": 210,
+      "confronted_items": 2,
+      "confronted_weight_quarters": 8,
+      "coded_answers": 0
+    },
+    "axis:poder": {
+      "bank_items": 50,
+      "bank_weight_quarters": 210,
+      "confronted_items": 3,
+      "confronted_weight_quarters": 12,
+      "coded_answers": 0
+    },
+    "axis:imigracao": {
+      "bank_items": 50,
+      "bank_weight_quarters": 212,
+      "confronted_items": 2,
+      "confronted_weight_quarters": 8,
+      "coded_answers": 0
+    },
+    "axis:diplomacia": {
+      "bank_items": 50,
+      "bank_weight_quarters": 212,
+      "confronted_items": 2,
+      "confronted_weight_quarters": 8,
+      "coded_answers": 0
+    },
+    "axis:intervencao": {
+      "bank_items": 50,
+      "bank_weight_quarters": 212,
+      "confronted_items": 3,
+      "confronted_weight_quarters": 12,
+      "coded_answers": 0
+    },
+    "axis:economia": {
+      "bank_items": 50,
+      "bank_weight_quarters": 214,
+      "confronted_items": 3,
+      "confronted_weight_quarters": 12,
+      "coded_answers": 0
+    },
+    "axis:controle": {
+      "bank_items": 50,
+      "bank_weight_quarters": 214,
+      "confronted_items": 3,
+      "confronted_weight_quarters": 12,
+      "coded_answers": 0
+    },
+    "axis:comercio": {
+      "bank_items": 50,
+      "bank_weight_quarters": 214,
+      "confronted_items": 3,
+      "confronted_weight_quarters": 12,
+      "coded_answers": 0
+    },
+    "axis:religiao": {
+      "bank_items": 50,
+      "bank_weight_quarters": 212,
+      "confronted_items": 3,
+      "confronted_weight_quarters": 12,
+      "coded_answers": 0
+    },
+    "axis:moral": {
+      "bank_items": 50,
+      "bank_weight_quarters": 212,
+      "confronted_items": 3,
+      "confronted_weight_quarters": 12,
+      "coded_answers": 0
+    },
+    "axis:tecnologia": {
+      "bank_items": 50,
+      "bank_weight_quarters": 212,
+      "confronted_items": 3,
+      "confronted_weight_quarters": 12,
+      "coded_answers": 0
+    },
+    "triad:0": {
+      "bank_items": 84,
+      "bank_weight_quarters": 454,
+      "confronted_items": 5,
+      "confronted_weight_quarters": 29,
+      "coded_answers": 0
+    },
+    "triad:1": {
+      "bank_items": 84,
+      "bank_weight_quarters": 454,
+      "confronted_items": 4,
+      "confronted_weight_quarters": 25,
+      "coded_answers": 0
+    },
+    "triad:2": {
+      "bank_items": 84,
+      "bank_weight_quarters": 458,
+      "confronted_items": 4,
+      "confronted_weight_quarters": 22,
+      "coded_answers": 0
+    },
+    "triad:3": {
+      "bank_items": 84,
+      "bank_weight_quarters": 454,
+      "confronted_items": 4,
+      "confronted_weight_quarters": 25,
+      "coded_answers": 0
+    },
+    "triad:4": {
+      "bank_items": 84,
+      "bank_weight_quarters": 458,
+      "confronted_items": 5,
+      "confronted_weight_quarters": 23,
+      "coded_answers": 0
+    },
+    "triad:5": {
+      "bank_items": 84,
+      "bank_weight_quarters": 456,
+      "confronted_items": 4,
+      "confronted_weight_quarters": 16,
+      "coded_answers": 0
+    }
+  },
+  "assessments": [
+    {
+      "uid": "axis:estrutura_01",
+      "dimension": "axis:estrutura",
+      "statementSha256": "a41c65ce76fa69012c2433329a0cb5b8287001d1ba93ada7baf9c1eb6a42b381",
+      "status": "analogy_only",
+      "rationale": "Autogoverno funcional e comunas não equivalem à autonomia de estados e municípios de uma federação contemporânea.",
+      "response": null
+    },
+    {
+      "uid": "axis:estrutura_21",
+      "dimension": "axis:estrutura",
+      "statementSha256": "9a056272cb80de7449682212e613d9dcf10f51e79775c72ad0dcd9d84fb44db8",
+      "status": "not_established",
+      "rationale": "Cole admite funções jurídicas comunais; não estabelece códigos penais estaduais distintos.",
+      "response": null
+    },
+    {
+      "uid": "axis:representacao_01",
+      "dimension": "axis:representacao",
+      "statementSha256": "de0cea6df0c21a6954bacf50c6d87ae3b7d0bece6dabc9af0884ee140db4a2b8",
+      "status": "analogy_only",
+      "rationale": "Autogoverno e representação funcional não especificam esta regra eleitoral nem todas as hipóteses de alternância.",
+      "response": null
+    },
+    {
+      "uid": "axis:representacao_21",
+      "dimension": "axis:representacao",
+      "statementSha256": "fe17bf5f8cb284990535bfdaacae4b805232ec3bc2fde1dea657ebebc72b6c2d",
+      "status": "analogy_only",
+      "rationale": "Controle comunal e representação de cidadãos não definem percentual do orçamento decidido diretamente por moradores.",
+      "response": null
+    },
+    {
+      "uid": "axis:poder_01",
+      "dimension": "axis:poder",
+      "statementSha256": "5d595c1bc1ab43a0b820adb59adb602ecf19dfb50924f3fe57affc765433f441",
+      "status": "context_mismatch",
+      "rationale": "A polícia comunal de Cole não define táticas contra facções criminosas em contexto contemporâneo.",
+      "response": null
+    },
+    {
+      "uid": "axis:poder_02",
+      "dimension": "axis:poder",
+      "statementSha256": "70f09d4b62130243a1ed9f8fdee8e02e73aa0887488e1ea8bc1786f05c8968ac",
+      "status": "not_established",
+      "rationale": "A liberdade industrial não responde à criminalização do consumo adulto de maconha.",
+      "response": null
+    },
+    {
+      "uid": "axis:poder_03",
+      "dimension": "axis:poder",
+      "statementSha256": "5e19dda88f4cccad89f89bf892bfdf83b1404f09ca9e70ebdb80945356989155",
+      "status": "context_mismatch",
+      "rationale": "As fontes históricas não tratam de vigilância de conversas digitais.",
+      "response": null
+    },
+    {
+      "uid": "axis:imigracao_01",
+      "dimension": "axis:imigracao",
+      "statementSha256": "84d17c74da390239de7182e435358ab0b589a2b5df46aa7c1fbcc926114cc1c8",
+      "status": "not_established",
+      "rationale": "Pluralidade das comunidades não define dever de assimilação cultural de imigrantes.",
+      "response": null
+    },
+    {
+      "uid": "axis:imigracao_21",
+      "dimension": "axis:imigracao",
+      "statementSha256": "53f8268a33e7909d8ed32fbd20c00a6d47bb03befcde9ed5a5d3cc5e8406f184",
+      "status": "context_mismatch",
+      "rationale": "Não há regra de naturalização ou exames sobre língua e história do Brasil nesse corpus.",
+      "response": null
+    },
+    {
+      "uid": "axis:diplomacia_01",
+      "dimension": "axis:diplomacia",
+      "statementSha256": "69a65a17fb039d8ea10164ec375b0a4f118bf2f639924cd2976943b2898a0a20",
+      "status": "analogy_only",
+      "rationale": "Admissão de defesa quando necessária não é defesa de força militar forte como instrumento de prestígio.",
+      "response": null
+    },
+    {
+      "uid": "axis:diplomacia_02",
+      "dimension": "axis:diplomacia",
+      "statementSha256": "537bfd29b91119b230bf82ac4c36e400e4a05bd7633de74f137fd58960879711",
+      "status": "analogy_only",
+      "rationale": "Preferência por cooperação não fornece regra geral de exaustão de negociações antes de qualquer ação armada.",
+      "response": null
+    },
+    {
+      "uid": "axis:intervencao_01",
+      "dimension": "axis:intervencao",
+      "statementSha256": "43a346db70081a4208d7224e3f68d5d1e5c32fc49eaa3218248aaee1be28e5b7",
+      "status": "analogy_only",
+      "rationale": "A crítica de Cole a operações na Rússia não estabelece proibição universal; Hobson discute ajuda externa sem definir mudança coercitiva de governo.",
+      "response": null
+    },
+    {
+      "uid": "axis:intervencao_02",
+      "dimension": "axis:intervencao",
+      "statementSha256": "0757fd691ce12ece127abc08b087a65b4cabeb4362d06c060de7abcce95c0206",
+      "status": "context_mismatch",
+      "rationale": "As passagens sobre relações entre sociedades não respondem à pressão internacional em nome do interesse brasileiro.",
+      "response": null
+    },
+    {
+      "uid": "axis:intervencao_21",
+      "dimension": "axis:intervencao",
+      "statementSha256": "8127b24e32f791950fa3e4596d3d25cd5de7c5351df79bb05766368c282379cc",
+      "status": "not_established",
+      "rationale": "Não há regra completa de reconhecimento diplomático de governos efetivos; Hobson admite ruptura em condições específicas.",
+      "response": null
+    },
+    {
+      "uid": "axis:economia_01",
+      "dimension": "axis:economia",
+      "statementSha256": "438a16094b6463a17aedd6407a1ca33f637572931496aba857013c001ba80f47",
+      "status": "internal_variation",
+      "rationale": "A transformação da propriedade e do controle é central, mas a League não adota método revolucionário uniforme; o item combina objetivo e método.",
+      "response": null
+    },
+    {
+      "uid": "axis:economia_02",
+      "dimension": "axis:economia",
+      "statementSha256": "02ec7444d83682615788ca29ae12e4a89ebb2e3f26cf5e35b559d8bb97b2cb75",
+      "status": "doctrine_not_intensity",
+      "rationale": "A propriedade social e a gestão por guildas distinguem-se da administração privada concorrencial; a frase exige regra geral sobre serviços públicos e intensidade Likert.",
+      "response": null
+    },
+    {
+      "uid": "axis:economia_03",
+      "dimension": "axis:economia",
+      "statementSha256": "3f851f9d0c2f7e8a922283c1f8a1adea2e27bfffc14f04b03cb67cdd10834e83",
+      "status": "doctrine_not_intensity",
+      "rationale": "Há base para propriedade social e nacionalização setorial com autogoverno, mas o conceito de controle público precisa distinguir titularidade e administração.",
+      "response": null
+    },
+    {
+      "uid": "axis:controle_01",
+      "dimension": "axis:controle",
+      "statementSha256": "e38c1707f65072b848b6aeb6ae9223ea81035a15769297510ac79a16f11fe8e8",
+      "status": "internal_variation",
+      "rationale": "Coordenação deliberada não é planejamento por governo unitário; competência estatal e guildista é discutida de modos diferentes.",
+      "response": null
+    },
+    {
+      "uid": "axis:controle_02",
+      "dimension": "axis:controle",
+      "statementSha256": "4d6e21aa6c8ad4d154d4ca1bdfd50bb40fcfcdbd8d914788c8783e0f10d646b0",
+      "status": "analogy_only",
+      "rationale": "A formação de preços e a remuneração não seguem concorrência capitalista irrestrita; a expressão intervenção do governo não cobre as instituições funcionais propostas.",
+      "response": null
+    },
+    {
+      "uid": "axis:controle_03",
+      "dimension": "axis:controle",
+      "statementSha256": "bbda9db5cb4b7e825332f0631db3e68c669441a7d07de3f83d5935c42129976f",
+      "status": "not_established",
+      "rationale": "A organização do crédito ou dos recursos não estabelece independência de um Banco Central perante um governo eleito contemporâneo.",
+      "response": null
+    },
+    {
+      "uid": "axis:comercio_01",
+      "dimension": "axis:comercio",
+      "statementSha256": "c5a5032e85914737f7dde80910fd8cbdc19c9d8be00b815686acb27d86d77d6d",
+      "status": "not_established",
+      "rationale": "As trocas internacionais previstas não especificam política tarifária de proteção industrial.",
+      "response": null
+    },
+    {
+      "uid": "axis:comercio_02",
+      "dimension": "axis:comercio",
+      "statementSha256": "f2461366230bec43d3c1859393480b1f113271bf7f9f2e253a4e2b5412fbad21",
+      "status": "not_established",
+      "rationale": "As trocas previstas não implicam tarifas quase nulas nem aceitação da quebra industrial.",
+      "response": null
+    },
+    {
+      "uid": "axis:comercio_21",
+      "dimension": "axis:comercio",
+      "statementSha256": "08312db25ba8d6ef10fda050fe4cf1acf81250b0ed493f6da7eb59ec23ad85d2",
+      "status": "context_mismatch",
+      "rationale": "Não há regra sobre percentual de conteúdo nacional em concessões de petróleo ou energia.",
+      "response": null
+    },
+    {
+      "uid": "axis:religiao_01",
+      "dimension": "axis:religiao",
+      "statementSha256": "185f41e26b403bb91713ec55cc42c8526897854be33147c909a7d77153006a69",
+      "status": "analogy_only",
+      "rationale": "Cole distingue associações religiosas e poder coercitivo, sem definir toda influência da religião sobre políticas públicas.",
+      "response": null
+    },
+    {
+      "uid": "axis:religiao_02",
+      "dimension": "axis:religiao",
+      "statementSha256": "553a1a41e65e5679917d65c71c08004a6d3c32517ec5779bf9c2f62eed49eb07",
+      "status": "not_established",
+      "rationale": "A autonomia religiosa institucional não revela crenças e escolhas morais pessoais do movimento.",
+      "response": null
+    },
+    {
+      "uid": "axis:religiao_03",
+      "dimension": "axis:religiao",
+      "statementSha256": "708c6408e9b311a761b52c2a49664bcca9bd96602b2daddd1b34d099db82df87",
+      "status": "analogy_only",
+      "rationale": "Autonomia espiritual não basta para atribuir uma regra completa de neutralidade legislativa.",
+      "response": null
+    },
+    {
+      "uid": "axis:moral_01",
+      "dimension": "axis:moral",
+      "statementSha256": "23e5443860ede303a081089e5a32dd55cc438ac18b2a48435a4ca18a02ae2e8e",
+      "status": "not_established",
+      "rationale": "Não se estabeleceu posição específica sobre adoção por casais do mesmo sexo.",
+      "response": null
+    },
+    {
+      "uid": "axis:moral_02",
+      "dimension": "axis:moral",
+      "statementSha256": "4b52ed02c9052120bf38066ebaa8a5e5ce6bc744e45073b0bdb224c45ca8b920",
+      "status": "not_established",
+      "rationale": "Organização comunitária e econômica não estabelece um modelo normativo uniforme de família.",
+      "response": null
+    },
+    {
+      "uid": "axis:moral_03",
+      "dimension": "axis:moral",
+      "statementSha256": "ddec6470d925854b57830d2f7429513c2d41b3764fc86782907f15e00241fbd6",
+      "status": "context_mismatch",
+      "rationale": "O corpus não responde à formulação contemporânea sobre identidade de gênero declarada.",
+      "response": null
+    },
+    {
+      "uid": "axis:tecnologia_01",
+      "dimension": "axis:tecnologia",
+      "statementSha256": "4ca2ca9b013e9580a67f2f60476dc56c15086fa5570d47d2824828abd2383859",
+      "status": "internal_variation",
+      "rationale": "O movimento evoluiu da crítica artesanal de Penty à organização da indústria moderna; inovação prioritária não é posição uniforme.",
+      "response": null
+    },
+    {
+      "uid": "axis:tecnologia_02",
+      "dimension": "axis:tecnologia",
+      "statementSha256": "61a16256dddfb49a6206dea39be3ff3c1353ba1a59537fe842df7a5c5c7ac597",
+      "status": "internal_variation",
+      "rationale": "As diferentes formulações sobre produção em escala não determinam preferência pessoal uniforme por um modo de vida natural.",
+      "response": null
+    },
+    {
+      "uid": "axis:tecnologia_03",
+      "dimension": "axis:tecnologia",
+      "statementSha256": "fef0142129e3743dfe166deadab01fd4455149b8eb85a332a7cf4a85c5cb80fa",
+      "status": "context_mismatch",
+      "rationale": "As fontes não contemplam IA moderna nem a aceitação da eliminação de profissões por automação.",
+      "response": null
+    },
+    {
+      "uid": "tri:0",
+      "dimension": "triad:0",
+      "statementSha256": "86b0dcc5d3dcea40a58d4924c400a41462cba37af028f814f6c841080a7630e2",
+      "status": "analogy_only",
+      "rationale": "Propriedade social não equivale a estatização administrativa geral; a frase funde titularidade e administração.",
+      "response": null
+    },
+    {
+      "uid": "tri:9",
+      "dimension": "triad:0",
+      "statementSha256": "592fdfddc27f68ae5e239926c06b1c5c6642a7a95722a2153fefa964f1d053f1",
+      "status": "doctrine_not_intensity",
+      "rationale": "A superação do assalariamento distingue o projeto de capitalismo regulado como ideal final; não fixa intensidade nem resposta de todos os autores.",
+      "response": null
+    },
+    {
+      "uid": "tri:18",
+      "dimension": "triad:0",
+      "statementSha256": "7efef1bbf3321dde2a77056ef7f6daf43292230db14fdbd1addb1c43c7277a23",
+      "status": "analogy_only",
+      "rationale": "As propostas de coordenação não definem o contrafactual genérico de tudo que possa ser deixado ao mercado livre.",
+      "response": null
+    },
+    {
+      "uid": "tri:193",
+      "dimension": "triad:0",
+      "statementSha256": "a7cd710a827a84919e3bc788b695e2f4753286dc48828e06ece954aa69d29219",
+      "status": "doctrine_not_intensity",
+      "rationale": "A nacionalização das minas com controle operário é documentada; ela não define isoladamente o regime jurídico contemporâneo de todos os minerais estratégicos.",
+      "response": null
+    },
+    {
+      "uid": "tri:233",
+      "dimension": "triad:0",
+      "statementSha256": "54fe7b30961197b6e9d2f962508650d36360560c8fc416e7b19cd7db5c2ef252",
+      "status": "analogy_only",
+      "rationale": "A coordenação de preços entre instituições não é uma escolha simples entre sinais livres e tabelas oficiais.",
+      "response": null
+    },
+    {
+      "uid": "tri:27",
+      "dimension": "triad:1",
+      "statementSha256": "cc7b83011bd6db85e0c6ca1e29d0ac39e8d702718f672c4d251e0dcf2f5cde16",
+      "status": "analogy_only",
+      "rationale": "Cole admite polícia sob controle comunal; não se conclui intensidade de resposta coletiva à abolição de toda força policial.",
+      "response": null
+    },
+    {
+      "uid": "tri:39",
+      "dimension": "triad:1",
+      "statementSha256": "fb40b8b5c02eb1e74090513f10552f00b453afce03258747c3499f9784d1237c",
+      "status": "not_established",
+      "rationale": "A defesa de autogoverno não fornece norma jurídica completa sobre a criminalização de protestos.",
+      "response": null
+    },
+    {
+      "uid": "tri:50",
+      "dimension": "triad:1",
+      "statementSha256": "5ce116faf218b955f1a7ce2d893c53a575d1c9ad86e680d27adf2f06b0aa9a21",
+      "status": "not_established",
+      "rationale": "O corpus não estabelece sanções para desinformação, nem critério de verdade pública.",
+      "response": null
+    },
+    {
+      "uid": "tri:282",
+      "dimension": "triad:1",
+      "statementSha256": "042d75cd7d47889fa25a4fdd193f484315fdd1a2a542be90d986a0f6070ab318",
+      "status": "context_mismatch",
+      "rationale": "Não há política contemporânea de bases de dados abertas e auditáveis.",
+      "response": null
+    },
+    {
+      "uid": "tri:62",
+      "dimension": "triad:2",
+      "statementSha256": "de41b631a23cfc11b70167ac65100829ff66e53e64d3526a59c23f9bbadd4f27",
+      "status": "not_established",
+      "rationale": "Não se estabeleceu posição específica do movimento sobre proibição de casamento entre pessoas do mesmo sexo.",
+      "response": null
+    },
+    {
+      "uid": "tri:74",
+      "dimension": "triad:2",
+      "statementSha256": "c29d0174e020ecf3d71450e564c1a01b40dea5f84a992435845fb687c6232649",
+      "status": "context_mismatch",
+      "rationale": "O questionamento sobre governo por IA não existe nesse corpus histórico.",
+      "response": null
+    },
+    {
+      "uid": "tri:330",
+      "dimension": "triad:2",
+      "statementSha256": "2bd7e0bba711b81e871a5ed6688cece38cf51e10ad30987532f0d3d6e84b15bb",
+      "status": "analogy_only",
+      "rationale": "Autonomia de associações culturais não define todas as regras sobre censura e liberdade artística.",
+      "response": null
+    },
+    {
+      "uid": "tri:331",
+      "dimension": "triad:2",
+      "statementSha256": "cf0c66fdf14c4b7394d827d709053b909d6bec026bcef366ba7698e880a1f529",
+      "status": "analogy_only",
+      "rationale": "A separação de funções espirituais e coercitivas não fixa o regime de igualdade jurídica de todas as crenças.",
+      "response": null
+    },
+    {
+      "uid": "tri:95",
+      "dimension": "triad:3",
+      "statementSha256": "07889f070989321e040ce9574938f2c08318087285971e72e64c8d8faa3a2f0e",
+      "status": "analogy_only",
+      "rationale": "Cooperação internacional e defesa condicional não sustentam a tese de guerra permanente como requisito econômico.",
+      "response": null
+    },
+    {
+      "uid": "tri:108",
+      "dimension": "triad:3",
+      "statementSha256": "08e3dc0662bb4f50aad8fc7618a8ff5995a050d922f282053b9c7eb5a2bb6e8d",
+      "status": "doctrine_not_intensity",
+      "rationale": "O intercâmbio e a cooperação são propostas expressas; não se atribui uma intensidade coletiva de rejeição ao isolamento.",
+      "response": null
+    },
+    {
+      "uid": "tri:117",
+      "dimension": "triad:3",
+      "statementSha256": "aa13c37d1818887787cb3a515580fa0e0aedc24798e4458c759b1d9f9bd49239",
+      "status": "analogy_only",
+      "rationale": "Federação e cooperação entre comunidades não equivalem a um governo mundial unitário.",
+      "response": null
+    },
+    {
+      "uid": "tri:384",
+      "dimension": "triad:3",
+      "statementSha256": "f13d34a637a7c8fff6fb92db0e66def5a780f06c956d8558100b4f9e43313fb9",
+      "status": "context_mismatch",
+      "rationale": "Não foram estabelecidas regras contemporâneas de padronização sanitária e ambiental multilateral.",
+      "response": null
+    },
+    {
+      "uid": "tri:130",
+      "dimension": "triad:4",
+      "statementSha256": "815effe031e5e8e67288a1e7fb850625429c048d495700fefdc7a357cf80193a",
+      "status": "analogy_only",
+      "rationale": "A representação funcional é central, sem decisão plebiscitária da maioria das questões.",
+      "response": null
+    },
+    {
+      "uid": "tri:143",
+      "dimension": "triad:4",
+      "statementSha256": "d19aa15c23ee14b9ebc74deadb5ee23d57c0553c710bc77d9808cdda6522bd5a",
+      "status": "not_established",
+      "rationale": "A coordenação comum não define quais decisões impopulares seriam legítimas em nome do bem público.",
+      "response": null
+    },
+    {
+      "uid": "tri:151",
+      "dimension": "triad:4",
+      "statementSha256": "7030ff65f4841f706a893b5609fa831442e19313c7529840170c53a1a0280dac",
+      "status": "internal_variation",
+      "rationale": "O papel do Estado divide o movimento; tamanho governamental não é o mesmo que autonomia industrial.",
+      "response": null
+    },
+    {
+      "uid": "tri:399",
+      "dimension": "triad:4",
+      "statementSha256": "525fd14920b7c1ce14e99a3e90ba9bd4d13b3aba64021861b23d5ff3285ac37f",
+      "status": "analogy_only",
+      "rationale": "Autogoverno e prestação de contas funcional não estabelecem processos eleitorais transparentes e competitivos específicos.",
+      "response": null
+    },
+    {
+      "uid": "tri:434",
+      "dimension": "triad:4",
+      "statementSha256": "92539081582b6a2925895ad4aec9a6edee154c999535342a70aa9be23dd7e1a5",
+      "status": "doctrine_not_intensity",
+      "rationale": "Transferência de funções produtivas para guildas é central, mas não equivale à desestatização de ministérios e autarquias indiscriminadamente.",
+      "response": null
+    },
+    {
+      "uid": "tri:453",
+      "dimension": "triad:5",
+      "statementSha256": "9431ec8d1c53d2e98b078f399426ccab68bfcee2693b48227e862a9cb01881bc",
+      "status": "analogy_only",
+      "rationale": "A organização da educação e da vida cívica não implica adoção do objetivo de competição meritocrática do item.",
+      "response": null
+    },
+    {
+      "uid": "tri:472",
+      "dimension": "triad:5",
+      "statementSha256": "6a05344ba6570ebe92203e39ea0e4b9ce8deb783a3d2c3f95efdbb479cd02124",
+      "status": "doctrine_not_intensity",
+      "rationale": "A crítica ao poder econômico privado e à desigualdade é substantiva, mas a intensidade de adesão a esta frase não foi mensurada.",
+      "response": null
+    },
+    {
+      "uid": "tri:473",
+      "dimension": "triad:5",
+      "statementSha256": "28868048276370bb380a3602cb77eb856c7b5910f1a5d0011874882d02b537e1",
+      "status": "analogy_only",
+      "rationale": "Segurança material e proteção da renda são documentadas; a frase especifica política pública contemporânea sem arquitetura definida nas fontes.",
+      "response": null
+    },
+    {
+      "uid": "tri:487",
+      "dimension": "triad:5",
+      "statementSha256": "edc66ee220c1a735d41ed3194a94fa1a8c002f1239438e45db46fbaa18d3f30a",
+      "status": "not_established",
+      "rationale": "Não se estabeleceu preferência por alíquotas fiscais uniformes e regras sem compensações.",
+      "response": null
+    }
+  ]
+}

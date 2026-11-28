@@ -15,6 +15,7 @@ MANIFEST = Path('tool/curation/ep7c1_current_review_manifest.json')
 REVIEWS = Path('tool/curation/ep7c2a_doctrinal_reviews.json')
 REVIEWS_B = Path('tool/curation/ep7c2b_doctrinal_reviews.json')
 INDIVIDUAL_REVIEWS = Path('tool/curation/ep7c3_individual_reviews.json')
+MEASUREMENT_REVIEW = Path('tool/curation/ep7c3b_guild_measurement.json')
 RELATIONS = Path('assets/data/study_relations_extended.json')
 BIBLIOGRAPHY = ('sourceUrls', 'sourceTitles', 'sourceMetadata')
 REVIEW_FIELDS = (*BIBLIOGRAPHY, 'scope', 'limitations')
@@ -272,6 +273,74 @@ def read_bank(root: Path) -> dict:
     return result
 
 
+def audit_guild_measurement(individual: dict, bank: dict, ledger: dict) -> dict:
+    """Check the scope of the confrontation, not the truth of source interpretations.
+
+    Confronted items are NOT answered items. Use the entire bank as denominator
+    for this diagnostic ceiling; it is not a claim of psychometric validity.
+    """
+    def require(condition: bool, message: str) -> None:
+        if not condition:
+            raise ValueError(message)
+
+    cid = 'socialismo_guildista'
+    require(ledger.get('schemaVersion') == 1 and ledger.get('phase') == 'EP7c3b'
+            and ledger.get('currentId') == cid and ledger.get('decision') == 'numeric_withheld',
+            'EP7c3b: manifesto de medicao invalido')
+    require(len(bank) == 1104 and ledger['bankItems'] == len(bank)
+            and ledger['bankSha256'] == sha256(bank), 'EP7c3b: banco completo divergente')
+    anchors = {}
+    for finding in individual['profiles'][cid]['findings']:
+        for anchor in finding['anchors']:
+            uid = anchor['uid']
+            require(uid not in anchors, f'EP7c3b: ancora duplicada {uid}')
+            anchors[uid] = (finding['dimension'], anchor['item'])
+    assessments = ledger['assessments']
+    require(len(anchors) == len(assessments) == ledger['confrontedItems'] == 58
+            and {a['uid'] for a in assessments} == set(anchors)
+            and ledger['unexaminedItems'] == len(bank) - len(anchors)
+            and ledger['codedAnswers'] == 0, 'EP7c3b: inventario de confronto divergente')
+    statuses = {'analogy_only', 'not_established', 'context_mismatch',
+                'internal_variation', 'doctrine_not_intensity'}
+    for a in assessments:
+        uid = a['uid']
+        dimension, item = anchors[uid]
+        require(a['dimension'] == dimension and a['statementSha256'] == sha256(item)
+                and item == bank[uid] and a['status'] in statuses
+                and isinstance(a['rationale'], str) and bool(a['rationale'].strip())
+                and 'response' in a and a['response'] is None,
+                f'EP7c3b: resposta ou justificativa invalida {uid}')
+    counts = {}
+    for uid, item in bank.items():
+        if 'axisId' in item:
+            dimension = 'axis:' + item['axisId']
+            raw_weight = item['weight'] * 4
+            require(raw_weight > 0 and raw_weight == int(raw_weight),
+                    f'EP7c3b: peso nao representavel {uid}')
+            weight4 = int(raw_weight)
+        else:
+            dimension = 'triad:' + str(item['category'])
+            # UnifiedQuestion.weight = 0.75 + 0.25 * strength.
+            weight4 = 3 + item['strength']
+        row = counts.setdefault(dimension, dict(bank_items=0, bank_weight_quarters=0,
+            confronted_items=0, confronted_weight_quarters=0, coded_answers=0))
+        row['bank_items'] += 1
+        row['bank_weight_quarters'] += weight4
+        if uid in anchors:
+            row['confronted_items'] += 1
+            row['confronted_weight_quarters'] += weight4
+    require(len(counts) == 18 and counts == ledger['dimensionCoverage'],
+            'EP7c3b: denominador dimensional divergente')
+    ceiling = max(v['confronted_weight_quarters'] / v['bank_weight_quarters']
+                  for v in counts.values())
+    return dict(guild_bank_items=len(bank), guild_items_confronted=len(anchors),
+                guild_items_not_individually_examined=len(bank)-len(anchors),
+                guild_coded_answers=0, guild_max_hypothetical_weight_coverage=round(ceiling, 6),
+                guild_dimensions_at_half_bank_weight=sum(
+                    2*v['confronted_weight_quarters'] >= v['bank_weight_quarters']
+                    for v in counts.values()), guild_numeric_measurement='withheld')
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=ROOT)
@@ -282,11 +351,14 @@ def main() -> int:
         review_path = args.root / REVIEWS
         reviews = json.loads(review_path.read_text(encoding='utf-8'))
         reviews_b = json.loads((args.root / REVIEWS_B).read_text(encoding='utf-8'))
+        individual = json.loads((args.root / INDIVIDUAL_REVIEWS).read_text(encoding='utf-8'))
+        bank = read_bank(args.root)
         result = audit_individual(
             json.loads((args.root / CATALOG).read_text(encoding='utf-8')),
             json.loads((args.root / MANIFEST).read_text(encoding='utf-8')), reviews, reviews_b,
-            json.loads((args.root / INDIVIDUAL_REVIEWS).read_text(encoding='utf-8')),
-            json.loads((args.root / RELATIONS).read_text(encoding='utf-8')), read_bank(args.root))
+            individual, json.loads((args.root / RELATIONS).read_text(encoding='utf-8')), bank)
+        result.update(audit_guild_measurement(individual, bank,
+            json.loads((args.root / MEASUREMENT_REVIEW).read_text(encoding='utf-8'))))
     except (ValueError, KeyError, TypeError, OSError) as e:
         print(f'EP7C1 ERROR {e}')
         return 1
