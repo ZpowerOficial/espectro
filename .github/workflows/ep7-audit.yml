@@ -1,0 +1,67 @@
+name: EP7 audit
+
+on:
+  pull_request:
+    branches:
+      - perf/espectro-ep
+  push:
+    branches:
+      - perf/espectro-ep
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ep7-audit-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  data-integrity:
+    name: EP7 offline data integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check cached legislative records
+        run: python3 tool/audit_legislative_rollcalls.py
+      - name: Check parliamentary quarantine
+        run: python3 tool/audit_parliamentary_quarantine.py
+      - name: Check doctrinal provenance
+        run: python3 tool/audit_current_provenance.py
+      - name: Run audit regression tests
+        run: python3 -m unittest discover -s tool -p 'test_audit_*.py' -v
+
+  flutter-regression:
+    name: EP7 Flutter regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+      - name: Show SDK versions
+        run: flutter --version
+      - name: Resolve locked dependencies
+        run: flutter pub get --enforce-lockfile
+      - name: Run static analysis
+        run: flutter analyze --no-pub --no-fatal-infos
+      - name: Run targeted EP7 regression tests
+        run: >-
+          flutter test --no-pub
+          test/domain/parliamentary_profiles_test.dart
+          test/domain/tiered_catalog_expansion_test.dart
+          test/data/app_data_cache_test.dart
+          test/domain/current_provenance_review_test.dart
+          test/domain/catalog_expansion_test.dart
+          test/data_assets_test.dart
