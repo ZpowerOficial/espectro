@@ -52,39 +52,7 @@ jobs:
           cache: true
       - name: Show SDK versions
         run: flutter --version
-      # Temporary SDK migration: record the generated lockfile diff.
-      - name: Resolve SDK lockfile migration
-        run: |
-          flutter pub get
-          git --no-pager diff -- pubspec.lock
-          python3 - <<'PY'
-          import pathlib
-          import re
-          import subprocess
-
-          def packages(text):
-              return dict(re.findall(r'^  ([a-zA-Z0-9_]+):\n((?:^    .*\n)+)', text, re.M))
-
-          before = packages(subprocess.check_output(
-              ['git', 'show', 'HEAD:pubspec.lock'], text=True))
-          after = packages(pathlib.Path('pubspec.lock').read_text())
-          expected = {
-              'listen': '1.0.1',
-              'meta': '1.19.0',
-              'test_api': '0.7.14',
-              'vector_math': '2.4.4',
-          }
-          changed = {name for name in before.keys() | after.keys()
-                     if before.get(name) != after.get(name)}
-          if not changed <= expected.keys():
-              raise SystemExit(f'Unexpected lockfile changes: {sorted(changed - expected.keys())}')
-          for name, version in expected.items():
-              match = re.search(r'^    version: "([^"]+)"$', after.get(name, ''), re.M)
-              if not match or match.group(1) != version:
-                  raise SystemExit(f'Unexpected resolved version: {name}')
-          print('EP7_LOCKFILE_MIGRATION_OK', sorted(changed))
-          PY
-      - name: Verify resolved lockfile
+      - name: Resolve locked dependencies
         run: flutter pub get --enforce-lockfile
       - name: Run static analysis
         run: flutter analyze --no-pub --no-fatal-infos
