@@ -1,0 +1,28 @@
+name: Materialize EP7c3d
+on:
+  push:
+    branches: [ep7/materialize-c3d]
+permissions:
+  contents: write
+jobs:
+  materialize:
+    if: github.repository == 'ZpowerOficial/espectro' && github.ref == 'refs/heads/ep7/materialize-c3d'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply and verify the documented profile
+        run: |
+          set -euo pipefail
+          git checkout --detach c7b83392bb7947ff533a86abd0f1f23b1c472cf7
+          python3 tool/guild_doctrinal_inference.py --apply
+          git add -- assets/data/ideological_currents.json
+          git diff --cached --check
+          python3 tool/audit_current_provenance.py
+          python3 -m unittest discover -s tool -p 'test_audit_*.py'
+          git -c user.name=espectro-audit -c user.email=espectro-audit@users.noreply.github.com commit -m "EP7c3d: materializar coordenadas documentais do socialismo guildista"
+          git push origin HEAD:refs/heads/ep7/guild-doctrinal-inference
