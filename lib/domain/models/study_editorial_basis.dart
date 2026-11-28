@@ -237,10 +237,8 @@ class StudyDimensionEvidence {
             '$path.reconstructedAnswers',
           ),
     ];
-    final usesAnswers =
-        status == 'editorial_reconstruction' || status == 'doctrinal_inference';
-    if ((usesAnswers && answers.isEmpty) ||
-        (!usesAnswers && answers.isNotEmpty) ||
+    if ((status == 'editorial_reconstruction' && answers.isEmpty) ||
+        (status != 'editorial_reconstruction' && answers.isNotEmpty) ||
         answers.map((a) => a.questionUid).toSet().length != answers.length) {
       throw FormatException('$path: reconstrução editorial inválida');
     }

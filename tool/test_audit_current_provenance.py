@@ -12,7 +12,7 @@ from audit_current_provenance import (ROOT, CATALOG, MANIFEST, REVIEWS, REVIEWS_
     INDIVIDUAL_REVIEWS, RELATIONS, MEASUREMENT_REVIEW, audit, audit_individual,
     audit_guild_measurement, read_bank, sha256)
 from validate_atlas import check_currents
-from guild_doctrinal_inference import REVIEW, WEIGHTED_REVIEW, verify_active
+from guild_doctrinal_inference import REVIEW, verify_active
 
 
 class CurrentProvenanceTest(unittest.TestCase):
@@ -25,8 +25,7 @@ class CurrentProvenanceTest(unittest.TestCase):
         cls.measurement = json.loads((ROOT / MEASUREMENT_REVIEW).read_text(encoding="utf-8"))
         # Replay the archived qualitative profile for EP7c3a/b regressions.
         cls.active, _ = verify_active(cls.active,
-            json.loads((ROOT / REVIEW).read_text(encoding='utf-8')), cls.individual, cls.bank,
-            json.loads((ROOT / WEIGHTED_REVIEW).read_text(encoding='utf-8')))
+            json.loads((ROOT / REVIEW).read_text(encoding='utf-8')), cls.individual, cls.bank)
         cls.catalog = copy.deepcopy(cls.active)
         for i, c in enumerate(cls.catalog['currents']):
             if c['id'] in cls.individual['profiles']:

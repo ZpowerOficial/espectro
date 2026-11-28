@@ -353,11 +353,10 @@ def main() -> int:
         reviews_b = json.loads((args.root / REVIEWS_B).read_text(encoding='utf-8'))
         individual = json.loads((args.root / INDIVIDUAL_REVIEWS).read_text(encoding='utf-8'))
         bank = read_bank(args.root)
-        from guild_doctrinal_inference import REVIEW, WEIGHTED_REVIEW, verify_active
+        from guild_doctrinal_inference import REVIEW, verify_active
         restored, inference_result = verify_active(
             json.loads((args.root / CATALOG).read_text(encoding='utf-8')),
-            json.loads((args.root / REVIEW).read_text(encoding='utf-8')), individual, bank,
-            json.loads((args.root / WEIGHTED_REVIEW).read_text(encoding='utf-8')))
+            json.loads((args.root / REVIEW).read_text(encoding='utf-8')), individual, bank)
         result = audit_individual(
             restored,
             json.loads((args.root / MANIFEST).read_text(encoding='utf-8')), reviews, reviews_b,
