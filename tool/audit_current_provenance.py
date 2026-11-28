@@ -359,6 +359,8 @@ def main() -> int:
             individual, json.loads((args.root / RELATIONS).read_text(encoding='utf-8')), bank)
         result.update(audit_guild_measurement(individual, bank,
             json.loads((args.root / MEASUREMENT_REVIEW).read_text(encoding='utf-8'))))
+        from guild_documentary_bounds import DIRECTION_REVIEW, verify
+        result.update(verify(bank, json.loads((args.root / DIRECTION_REVIEW).read_text(encoding='utf-8'))))
     except (ValueError, KeyError, TypeError, OSError) as e:
         print(f'EP7C1 ERROR {e}')
         return 1
