@@ -616,7 +616,7 @@ class _StudyProfileScreenState extends State<StudyProfileScreen> {
                     )
                   else if (s.current != null && basis?.hasDoctrinalInference == true)
                     const Text(
-                      'Inferências doutrinárias ordinais, não respostas observadas. As dimensões indeterminadas permanecem ausentes. Proximidades exigem a cobertura mínima; a projeção Nolan parcial não é exibida.',
+                      'Reconstruções doutrinárias ponderadas, não respostas observadas. As dimensões indeterminadas permanecem ausentes. Proximidades exigem a cobertura mínima; a projeção Nolan parcial não é exibida.',
                     )
                   else if (s.current != null && basis?.coordinateReviewPending == true)
                     const Text(
@@ -627,7 +627,7 @@ class _StudyProfileScreenState extends State<StudyProfileScreen> {
                       s.current != null && basis?.nativeMatchingEligible == false && s.coveredDimensions == 0
                           ? '${basis!.dimensionEvidence.values.where((e) => e.isQualitativeReview).length}/18 dimensões com revisão qualitativa; ${basis.dimensionEvidence.values.where((e) => e.status == 'insufficient').length}/18 com lacuna documental no recorte. Sem tradução numérica validada.'
                           : basis?.hasDoctrinalInference == true
-                          ? '${basis!.dimensionEvidence.values.where((e) => e.isDoctrinalInference).length}/18 dimensões inferidas a partir de fatos documentados; ${basis.dimensionEvidence.values.where((e) => e.status == 'insufficient').length}/18 indeterminadas. Magnitudes, tolerâncias e pesos são convenções editoriais.'
+                          ? '${basis!.dimensionEvidence.values.where((e) => e.isDoctrinalInference).length}/18 dimensões inferidas a partir de fatos documentados; ${basis.dimensionEvidence.values.where((e) => e.status == 'insufficient').length}/18 indeterminadas. Veja as respostas atribuídas, a cobertura do banco e os envelopes condicionais em cada dimensão.'
                           : basis?.evidenceTier == 'tier2_institutional_record'
                           ? '${basis!.dimensionEvidence.values.where((e) => e.isInstitutionalVote).length}/18 dimensões observadas em votações nominais / atos oficiais. Dimensões sem votação nominal permanecem ausentes.'
                           : (basis?.evidenceTier ==
@@ -1964,7 +1964,7 @@ class _DimensionEvidenceView extends StatelessWidget {
                   : evidence?.hasPrimarySupport == true
                   ? 'Fonte primária e interpretação'
                   : evidence?.isDoctrinalInference == true
-                  ? 'Inferência doutrinária, fontes e incerteza'
+                  ? 'Reconstrução ponderada, respostas e fontes'
                   : evidence?.isQualitativeReview == true
                   ? 'Revisão qualitativa e fontes (sem coordenada)'
                   : evidence?.isSynthesis == true
@@ -2009,7 +2009,8 @@ class _DimensionEvidenceView extends StatelessWidget {
                         ),
                       ),
                     ],
-                    if (evidence?.isReconstructed == true) ...[
+                    if (evidence?.isReconstructed == true ||
+                        evidence?.isDoctrinalInference == true) ...[
                       const SizedBox(height: 12),
                       const Text(
                         'Simulação editorial: o autor não respondeu ao teste. As respostas abaixo traduzem a leitura das fontes para o banco do Espectro; as intensidades e a seleção dos itens podem ser questionadas.',

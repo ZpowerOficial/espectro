@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""EP7c3d: reproducible ordinal documentary inference; not empirical scoring."""
+"""EP7c3d: weighted documentary reconstruction; not empirical scoring."""
 from __future__ import annotations
 
 import argparse
@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 
 from audit_current_provenance import ROOT, CATALOG, INDIVIDUAL_REVIEWS, read_bank, sha256
+from guild_weighted_reconstruction import WEIGHTED_REVIEW, METHOD, calculate, build_detail
 
 REVIEW = "tool/curation/ep7c3d_guild_doctrinal_inference.json"
 CID = "socialismo_guildista"
@@ -41,12 +42,7 @@ def dimension(q):
     return "axis:" + q["axisId"] if "axisId" in q else "triad:" + str(q["category"])
 
 
-def check_grade(n):
-    require(type(n) is int and -4 <= n <= 4, "grau ordinal invalido")
-    return n
-
-
-def build_profile(review, individual, bank):
+def build_profile(review, individual, bank, weighted):
     require(review.get("schemaVersion") == 1 and review.get("phase") == "EP7c3d"
             and review.get("currentId") == CID and review.get("method") == "doctrinal_ordinal_v1",
             "cabecalho invalido")
@@ -60,7 +56,9 @@ def build_profile(review, individual, bank):
     require(set(review["dimensions"]) == {dimension(q) for q in bank.values()}
             == set(prior["editorialBasis"]["dimensionEvidence"]), "inventario dimensional")
     sources = review["sources"]
-    facts = review["evidence"]
+    scores, tolerances = calculate(bank, review, weighted)
+    facts = {**review["evidence"], **weighted["additionalEvidence"]}
+    decisions = weighted["decisions"]
     require(set(sources) == {"cole22", "cole20", "russell18", "hobson19", "hodgson23", "archive"},
             "inventario de fontes")
     for src in sources.values():
@@ -80,13 +78,15 @@ def build_profile(review, individual, bank):
         # Preserve earlier access records instead of replacing them.
         basis["sourceMetadata"][u] = (basis["sourceMetadata"].get(u, "") +
                                       " EP7c3d: " + src["access"]).strip()
-    basis["scope"] = review["scope"] + " Revisão individual das 18 dimensões, com 11 estimativas ordinais e sete indeterminadas."
+    basis["scope"] = review["scope"] + " Decisões para 18 dimensões; 11 reconstruções ponderadas com 239 enunciados e sete dimensões indeterminadas."
     basis["coordinateMethod"] = (
-        "Inferência doutrinária ordinal v1. Os fatos e localizadores sustentam a direção; "
-        "a magnitude é uma escolha editorial discreta de -4 a +4, não uma resposta medida. "
-        "Eixos: grau/4; tríades: apoios (grau+4)/8 normalizados pela soma. "
-        "Sigma é tolerância operacional e relevância é peso de adequação doutrinária. "
-        "As perguntas são referências de significado e contrapesos, não respostas atribuídas."
+        "Reconstrução documental ponderada v1. As respostas Likert atribuídas aos enunciados "
+        "semanticamente pertinentes são agregadas pelo mesmo cálculo do Espectro: média assinada "
+        "ponderada nos eixos e vértices, normalização dos apoios nas tríades. "
+        "As perguntas sem suporte não recebem resposta nem entram no denominador selecionado. "
+        "A cobertura do banco integral é informada separadamente. Não há observação de respondentes. "
+        "A tolerância usa o maior afastamento no envelope de intensidades plausíveis, limitada à faixa "
+        "do esquema; relevância permanece uma convenção editorial de adequação."
     )
     basis["limitations"] = [
         "Recorte britânico maduro, não posições de todo autor, país ou fase da tradição.",
@@ -94,9 +94,10 @@ def build_profile(review, individual, bank):
         "O programa citado no verbete de 1922 e no relato contemporâneo de Russell não substitui as atas originais.",
         "Acesso e extensão de leitura constam em cada fonte. O PDF de Hobson não reabriu nesta rodada, "
         "a nova captura visual de Cole falhou, e os estudos secundários não foram lidos integralmente.",
-        "Onze coordenadas são inferências editoriais ordinais, não porcentagens de adeptos nem respostas do questionário. "
-        "Sete dimensões sem direção suficiente são omitidas, não preenchidas com zero. "
-        "As tolerâncias e os pesos não foram calibrados empiricamente.",
+        "239 respostas foram reconstruídas para 11 dimensões; as 865 restantes não são respostas neutras. "
+        "As sete dimensões indeterminadas permanecem ausentes. A seleção é documental, não amostra representativa. "
+        "A cobertura varia entre dimensões; os limites condicionais não são intervalos de confiança. "
+        "Tolerância e relevância não foram calibradas empiricamente.",
         "O diagnóstico exige a cobertura já adotada pelo motor; comparação parcial não demonstra afinidade geral. "
         "O Atlas explicita a interseção dimensional; nenhuma dimensão desconhecida contribui à distância.",
         "O EP7c3c permanece um diagnóstico de respostas hipotéticas completas, não requisito para inferir doutrina. "
@@ -106,8 +107,8 @@ def build_profile(review, individual, bank):
                  empiricallyValidated=False, coordinateReviewPending=True,
                  nativeMatchingEligible=True, evidenceTier="tier1_editorial_reconstruction",
                  individualAuditStatus=AUDIT_STATUS,
-                 diagnosticEligibilityMethod="11 dimensões inferidas; usar os limites de cobertura preexistentes do motor. "
-                 "Sem preenchimento das sete dimensões indeterminadas.")
+                 diagnosticEligibilityMethod="11 dimensões reconstruídas em subconjuntos documentados; aplicar a cobertura mínima do motor. "
+                 "Não imputar as sete dimensões indeterminadas nem interpretar a proximidade como validação histórica.")
     active = []
     for key, r in review["dimensions"].items():
         refs = r["refs"]
@@ -117,6 +118,8 @@ def build_profile(review, individual, bank):
                 and all(uid in bank and dimension(bank[uid]) == key for uid in r["anchors"]),
                 "ancoras invalidas " + key)
         require(r["bridge"].strip() and r["limit"].strip(), "decisao sem justificativa " + key)
+        answers = [(uid, a) for uid, a in decisions.items() if a["dimension"] == key]
+        refs = list(dict.fromkeys([*refs, *(x for _, a in answers for x in a["refs"])]))
         source_ids = list(dict.fromkeys(facts[x]["source"] for x in refs))
         require(any(sources[s]["role"] in ("primary_author", "primary_movement_account")
                     for s in source_ids), "sem fonte primaria " + key)
@@ -124,7 +127,16 @@ def build_profile(review, individual, bank):
         locators = "; ".join(sources[facts[x]["source"]]["url"].split("/")[2] + ": " +
                             facts[x]["locator"] for x in refs)
         axis, ident = key.split(":")
-        text = r["bridge"] + "\n\nLimite: " + r["limit"]
+        bridges = {
+            "axis:poder": "A liberdade de expressão e de relações privadas e a preferência autoral por defesa voluntária sustentam orientação à liberdade no subconjunto. A maioria do banco penal e de vigilância continua sem resposta.",
+            "triad:0": "O banco mistura propriedade social e gestão estatal: rejeitar capitalismo não implica administração ministerial. Os três escores assinados podem ser baixos; a maior participação relativa não equivale a apoio absoluto ao controle.",
+            "triad:3": "Cooperação e pluralidade nacional coexistem com defesa condicional. A composição favorece relativamente Globalismo, mas o apoio à centralização mundial não é deduzido.",
+            "triad:5": "O banco chama de Oportunidade um conjunto que inclui recompensa meritocrática e renda por produtividade. A oposição a esses princípios reduz esse vértice sem negar igualdade de acesso ou participação. Resultado é favorecido pela segurança material e socialização.",
+        }
+        limits = {
+            "triad:0": "O banco não possui vértice próprio de autogoverno com propriedade comunal. Composição relativa não significa aceitação de gestão estatal.",
+        }
+        text = bridges.get(key, r["bridge"]) + "\n\nLimite: " + limits.get(key, r["limit"])
         if axis == "triad":
             reasons = r["vertexReasons"]
             require(len(reasons) == 3 and all(reason.startswith(v + ":")
@@ -135,31 +147,32 @@ def build_profile(review, individual, bank):
         if r["decision"] == "inferred":
             require(r["quality"] in CLASSES, "classe invalida " + key)
             params = CLASSES[r["quality"]]
-            if axis == "axis":
-                grade = check_grade(r["grade"])
-                # A mixed axis can be zero in the general rubric, but not in this profile.
-                require(grade != 0 and "grades" not in r, "eixo sem direcao " + key)
-                mu = grade / 4
-                sigma = params["axisSigma"]
-                detail = f"Grau ordinal {grade:+d}/4; mu={mu:+.2f}."
-                dest = p["axes"]
-            else:
-                grades = [check_grade(x) for x in r["grades"]]
-                require(len(grades) == 3 and sum(g + 4 for g in grades) > 0
-                        and "grade" not in r, "composicao indefinida " + key)
-                supports = [g + 4 for g in grades]
-                mu = [x / sum(supports) for x in supports]
-                sigma = params["triadSigma"]
-                detail = "Graus ordinais " + str(grades) + "; composição relativa dos apoios, não apoio absoluto."
-                dest = p["triangles"]
-            text += (f"\n\nInferência editorial: {detail} Classe {r['quality']}; "
-                     f"tolerância operacional {sigma:.2f}; peso {params['relevance']:.2f}. "
+            require(bool(answers), "inferencia sem respostas " + key)
+            mu = scores["axes" if axis == "axis" else "triangles"][ident]
+            sigma = tolerances[key]["operational"]
+            dest = p["axes" if axis == "axis" else "triangles"]
+            detail = build_detail(key, scores, tolerances, decisions)
+            text += (f"\n\nInferência editorial: {detail} "
+                     f"Classe de adequação {r['quality']}; relevância {params['relevance']:.2f}. "
                      "Não são parâmetros empíricos.")
-            rec.update(status=STATUS, rationale=text)
+            reconstructed = []
+            for uid, a in answers:
+                locations = []
+                for ref in a["refs"]:
+                    fact = facts[ref]
+                    url = sources[fact["source"]]["url"]
+                    locations.append(basis["sourceTitles"][url] + " — " + fact["locator"])
+                reconstructed.append(dict(questionUid=uid, statement=a["statement"],
+                    answer=a["answer"], rationale=a["rationale"] + "\nFontes: "
+                    + "; ".join(locations) + ". Alternativas de intensidade: "
+                    + str(a["plausible"]) + ". Escopo: "
+                    + ("princípios relatados do movimento, com contexto" if a["scope"] == "movement_account_plus_context"
+                       else "posição autoral ou convergência interpretativa") + "."))
+            rec.update(status=STATUS, rationale=text, reconstructedAnswers=reconstructed)
             dest[ident] = dict(mu=mu, sigma=sigma, relevance=params["relevance"], note=text)
             active.append(key)
         else:
-            require(r["decision"] == "undetermined" and not ({"grade", "grades", "quality"} & r.keys()),
+            require(r["decision"] == "undetermined" and not answers and not ({"grade", "grades", "quality"} & r.keys()),
                     "imputacao em lacuna " + key)
         basis["dimensionEvidence"][key] = rec
     require(len(p["axes"]) == 7 and len(p["triangles"]) == 4 and len(active) == 11,
@@ -167,9 +180,9 @@ def build_profile(review, individual, bank):
     return p
 
 
-def verify_active(catalog, review, individual, bank):
+def verify_active(catalog, review, individual, bank, weighted):
     """Validate current data, then return a copy with archived EP7c3b for replay."""
-    expected = build_profile(review, individual, bank)
+    expected = build_profile(review, individual, bank, weighted)
     matches = [i for i, p in enumerate(catalog["currents"]) if p["id"] == CID]
     require(len(matches) == 1, "ficha ausente ou duplicada")
     idx = matches[0]
@@ -185,7 +198,9 @@ def verify_active(catalog, review, individual, bank):
         guild_doctrinal_empirically_validated=False,
         guild_doctrinal_decision="editorial_inference_provisional",
         guild_doctrinal_native_matching_eligible=True,
-        guild_doctrinal_method="doctrinal_ordinal_v1",
+        guild_doctrinal_method=METHOD,
+        guild_doctrinal_reconstructed_answers=len(weighted["decisions"]),
+        guild_doctrinal_unanswered_bank_items=len(bank)-len(weighted["decisions"]),
     )
 
 
@@ -197,8 +212,9 @@ def main():
     root = args.root
     catalog, review, individual = (load(root, p) for p in (CATALOG, REVIEW, INDIVIDUAL_REVIEWS))
     bank = read_bank(root)
+    weighted = load(root, WEIGHTED_REVIEW)
     if args.apply:
-        expected = build_profile(review, individual, bank)
+        expected = build_profile(review, individual, bank, weighted)
         indices = [i for i, c in enumerate(catalog["currents"]) if c["id"] == CID]
         require(len(indices) == 1, "ficha ausente ou duplicada")
         i = indices[0]
@@ -222,7 +238,7 @@ def main():
             require(json.loads(updated) == wanted, "outra ficha alterada")
             path.write_text(updated, encoding="utf-8")
             catalog = wanted
-    _, result = verify_active(catalog, review, individual, bank)
+    _, result = verify_active(catalog, review, individual, bank, weighted)
     print("EP7C3D RESULT " + json.dumps(result, sort_keys=True))
     return 0
 

@@ -29,9 +29,9 @@ void main() {
           'intervencao', 'economia', 'controle',
         });
         expect(current.triangles.keys.toSet(), {0, 3, 4, 5});
-        expect(current.axes['representacao']!.mu, -0.75);
-        expect(current.axes['economia']!.mu, -0.75);
-        expect(current.axes['poder']!.mu, 0.25);
+        expect(current.axes['representacao']!.mu, closeTo(-81 / 122, 1e-12));
+        expect(current.axes['economia']!.mu, closeTo(-62 / 89, 1e-12));
+        expect(current.axes['poder']!.mu, closeTo(0.58, 1e-12));
         expect(basis.dimensionEvidence, hasLength(18));
         for (final entry in basis.dimensionEvidence.entries) {
           final evidence = entry.value;
@@ -41,16 +41,18 @@ void main() {
               : current.triangles.containsKey(int.parse(key.last));
           expect(evidence.hasDocumentedBasis, active);
           expect(evidence.sourceUrls, isNotEmpty);
-          expect(evidence.reconstructedAnswers, isEmpty);
           if (active) {
+            expect(evidence.reconstructedAnswers, isNotEmpty);
             expect(evidence.isDoctrinalInference, isTrue);
             expect(evidence.rationale, contains('Inferência editorial'));
             inferred++;
           } else {
             expect(evidence.status, 'insufficient');
+            expect(evidence.reconstructedAnswers, isEmpty);
             gaps++;
           }
         }
+        expect(basis.dimensionEvidence.values.expand((e) => e.reconstructedAnswers).length, 239);
         continue;
       }
       expect(basis.nativeMatchingEligible, isTrue);

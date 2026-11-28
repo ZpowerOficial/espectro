@@ -2,9 +2,9 @@
 
 ## Mudança de método
 
-As fontes históricas não precisam responder literalmente às 1.104 perguntas. A tarefa é inferir a orientação doutrinária a partir de fatos, explicitar a ponte entre o fato e o construto, e parametrizar sua intensidade com uma convenção editorial auditável. A hipótese de respostas hipotéticas completas do EP7c3c é preservada como diagnóstico de sensibilidade, não é requisito de aceite.
+As fontes históricas não precisam responder literalmente às 1.104 perguntas. A tarefa é inferir a orientação doutrinária a partir de fatos, explicitar a ponte entre o fato e o construto, e reconstruir as respostas pertinentes e calcular as coordenadas pelo instrumento. A hipótese de respostas hipotéticas completas do EP7c3c é preservada como diagnóstico de sensibilidade, não é requisito de aceite.
 
-O dossiê individual `tool/curation/ep7c3d_guild_doctrinal_inference.json` conserva a ficha qualitativa anterior integralmente (hash verificado), 18 decisões, 21 registros de evidência com localizadores, referências ao banco e contrapesos. Os fatos não são os números. Os números são aproximações editoriais derivadas de uma rubrica explícita, revisável.
+O dossiê individual `tool/curation/ep7c3d_guild_doctrinal_inference.json` conserva a ficha qualitativa anterior integralmente (hash verificado), 18 decisões, 21 registros de evidência com localizadores, referências ao banco e contrapesos. Os fatos não são os números. O protótipo ordinal deste dossiê não foi aprovado: `grau / 4` discretizava artificialmente as coordenadas. As decisões qualitativas são preservadas, mas os graus antigos não alimentam o cálculo.
 
 **Recorte:** movimento britânico maduro, 1915–1922, distinguindo programa comum, Cole e Hobson. Penty é precursor. A posição de um autor não é automaticamente a de todos.
 
@@ -17,45 +17,42 @@ O dossiê individual `tool/curation/ep7c3d_guild_doctrinal_inference.json` conse
 - [Hodgson (2023)](https://ideas.repec.org/a/oup/cambje/v47y2023i1p21-43..html): resumo, crítica ao potencial de centralização do modelo de Cole. Não é fonte de intenções ou posição da League. Texto integral não abriu.
 - [Nuffield College, Oxford](https://www.nuffield.ox.ac.uk/the-college/library/special-collections-and-archives/archive/): 14 caixas da Guild Socialism Collection; inventário localizado, atas não examinadas.
 
-## Regra de conversão (versão 1)
+## Reconstrução ponderada (substitui a regra ordinal)
 
-Grau ordinal assinado: ±1 fraco, ±2 moderado, ±3 forte, ±4 categórico. Zero exige tensão mista demonstrada, nunca falta de evidência. Indeterminado significa ausência de coordenada. Magnitude é avaliação editorial, não percentagem histórica.
+O manifesto `tool/curation/ep7c3d_guild_weighted_reconstruction.json` contém 239 decisões vinculadas aos enunciados exatos, aos fatos e aos localizadores do dossiê. Nesta rodada foram reconsultados o verbete integral de Cole (1922) e trechos da transcrição OCR de Cole (1920), incluindo pp. 101–114 sobre serviços cívicos, pp. 128–129 sobre competências locais e polícia, pp. 139–155 sobre preço, coerção e comunas, e pp. 208–216 sobre cooperação. Não se declara reabertura integral das obras de Hobson ou Penty, nem leitura das atas da League.
 
-Eixos: mu = grau / 4. Tríades: suporte = (grau + 4) / 8; composição = suporte / soma dos suportes. A normalização não implica endosso absoluto. Não se exporta número de respondentes, erro-padrão, nem respostas de questionário.
+- Respostas ±2: adesão/rejeição direta ou constitutiva na leitura documentada; ±1: inferência condicionada. Posição de autor continua identificada como tal. Os enunciados sem evidência suficiente não recebem resposta (nem zero).
+- Eixos e vértices: soma de peso × polaridade × resposta/2 dividida pelo peso dos itens respondidos. Pesos e polaridades são os originais. Tríades: apoio = (escore de vértice + 1)/2, normalizado pela soma dos apoios. Não há perturbação ou arredondamento na coordenada gravada.
+- Cobertura estrutural: >=4 itens, ambos chaveamentos e >=2 temas em eixos; >=2 itens, ambos chaveamentos e >=2 temas por vértice em tríades. Isso não demonstra representatividade. A fração ponderada do banco inteiro é computada separadamente; os 865 enunciados restantes continuam não codificados. São hipóteses documentais, não um questionário completo.
+- Sensibilidade: respostas fortes variam entre magnitudes 1 e 2; respostas condicionadas incluem alternativa neutra e intensidade mais forte. Extremos exatos da média e oito cantos dos apoios produzem envelopes condicionais; não são intervalos de confiança nem capturam viés de seleção. A tolerância operacional é o afastamento máximo desses cenários em relação ao valor nominal, limitada às faixas do esquema (eixos .14–.70, tríades .12–.50). A relevância preserva a classe de adequação documentada (1/.75/.40), convenção ainda não calibrada empiricamente.
 
-| Adequação | Sigma eixo | Sigma tríade | Relevância |
-|---|---:|---:|---:|
-| Núcleo explícito (core) | 0,30 | 0,24 | 1,00 |
-| Apoio com contrapesos ou construto misto (mixed) | 0,45 | 0,35 | 0,75 |
-| Inferência limitada ou autoral (limited) | 0,65 | 0,48 | 0,40 |
+### Resultados centrais e sensibilidade condicional
 
-São convenções de tolerância operacional e adequação, não variâncias estatísticas calibradas. Não ajustar níveis para produzir um vencedor ou uma cobertura desejada.
+| Eixo | Itens | Cobertura ponderada | Mu | Envelope |
+|---|---:|---:|---:|---:|
+| Estrutura | 11/50 | 21,90% | −0,391304 | [−0,804348; +0,108696] |
+| Representação | 15/50 | 29,05% | −0,663934 | [−1; −0,163934] |
+| Poder | 6/50 | 11,90% | +0,580000 | [+0,08; +1] |
+| Diplomacia | 11/50 | 21,23% | +0,455556 | [0; +0,866667] |
+| Intervenção | 9/50 | 16,98% | −0,500000 | [−1; 0] |
+| Economia | 21/50 | 41,59% | −0,696629 | [−0,955056; −0,196629] |
+| Controle | 9/50 | 18,22% | −0,551282 | [−1; −0,051282] |
 
-| Dimensão | Resultado | Justificativa resumida |
-|---|---|---|
-| Estrutura | −0,50 | Administração local/regional e coordenação nacional; não federalismo constitucional brasileiro. |
-| Representação | −0,75 | Autogoverno democrático funcional, não plebiscito universal. |
-| Poder | +0,25 | Limitar coerção privada e responsabilizar a força; justiça e polícia permanecem. |
-| Imigração | indeterminada | Cooperação entre povos não fixa integração de imigrantes. |
-| Diplomacia | +0,50 | Paz e força defensiva condicional. |
-| Intervenção | −0,25 | Pluralidade nacional, crítica à coerção externa; auxílio admitido. |
-| Economia | −0,75 | Propriedade social e rejeição do lucro capitalista. |
-| Controle | −0,50 | Coordenação deliberada, negociação e arbitragem, não comando ministerial. |
-| Comércio | indeterminada | Comércio admitido, regime de tarifas e capitais não estabelecido. |
-| Religião | indeterminada | Autonomia espiritual não implica irreligiosidade. |
-| Moral | indeterminada | Não deduzir preferências morais contemporâneas. |
-| Tecnologia | indeterminada | Crítica artesanal e indústria moderna não fixam este eixo. |
-| Economia (tríade) | graus [0,0,−3] → 44,44 / 44,44 / 11,11% | Controle e regulação são construtos mistos; rejeita primazia capitalista. |
-| Liberdade Individual | indeterminada | Verdade e sanções informativas sem fundamento comum. |
-| Cultura | indeterminada | Posições parciais sobre autonomia cultural não completam três vértices. |
-| Política Externa | [−1,−2,+2] → 27,27 / 18,18 / 54,55% | Cooperação sem governo mundial; defesa condicional. |
-| Governo | [+3,−2,0] → 53,85 / 15,38 / 30,77% | Democracia funcional; dissenso sobre Estado, não minarquia uniforme. |
-| Igualdade | [+1,+2,−2] → 38,46 / 46,15 / 15,38% | Segurança material e igualdade, sem supor remuneração igual imediata. |
+Imigração, Comércio, Religião, Moral e Tecnologia permanecem indeterminados no recorte. Estrutura cruza o centro no envelope de intensidades; Poder tem apenas seis itens e é fortemente condicionado pelo recorte de expressão, relações privadas e conscrição. A pontuação de Economia inclui a ressalva sobre propriedade exclusiva dos trabalhadores versus titularidade comunal. Intervenção é exatamente −0,5 porque resulta da média, não porque foi escolhida numa grade.
 
-Onze de 18 coordenadas inferidas; sete lacunas decididas. A avaliação dos 18 temas está concluída **no recorte consultado**, não uma leitura exaustiva de toda a tradição, validação independente ou fim da revisão global. A ficha não é declarada empiricamente validada.
+| Tríade | Itens | Composição relativa, em ordem do banco | Engajamento editorial |
+|---|---:|---|---:|
+| Economia | 36/84 | 56,6933 / 28,4023 / 14,9044% | 0,258593 |
+| Política Externa | 31/84 | 25,0878 / 25,4560 / 49,4562% | 0,356591 |
+| Governo | 50/84 | 55,4873 / 25,0736 / 19,4391% | 0,379414 |
+| Igualdade | 40/84 | 18,8795 / 69,2077 / 11,9128% | 0,344030 |
 
-## Integração
+Liberdade Individual e Cultura permanecem sem composição. No triângulo econômico, os três vértices têm escores assinados negativos: maior parcela relativa de Controle não significa apoio absoluto à administração estatal. O vértice Oportunidade reúne meritocracia competitiva e remuneração por produtividade, razão pela qual sua participação é menor que Resultado; isso não implica rejeitar igualdade de acesso. O manifesto contém escores assinados, coberturas por vértice e envelopes.
 
-O gerador verifica o hash da ficha qualitativa e do banco, reproduz as coordenadas e altera apenas essa ficha. O auditor reconstrói a versão EP7c3b para repetir as verificações anteriores sem modificar seus manifestos. Os limites de cobertura de ranking são preservados; teste parcial insuficiente não entra no ranking. Gráficos do Atlas usam os valores inferidos sem recalibração estética adicional. O ponto Nolan parcial não é apresentado como completo. Não há alteração dos outros 288 perfis, perguntas, fórmula de avaliação pessoal ou EPACK compilado. O EPACK terá de ser regenerado/validado antes da publicação.
+### Verificação e limites
 
-Reprodução: `python3 tool/guild_doctrinal_inference.py --apply`, `python3 tool/audit_current_provenance.py` e CI EP7.
+O gerador Python reproduz a média com pesos em quartos inteiros e registra as respostas e as fontes na ficha. O teste Flutter confronta os mesmos 239 itens e seus oito cenários extremos com o motor real, verifica o denominador selecionado versus o banco apresentado integralmente e compara o catálogo ativo. O auditor restaura a ficha EP7c3b para reexecutar suas verificações históricas. Os valores de grau arquivados no primeiro protótipo não interferem no resultado.
+
+Este conjunto ainda é uma reconstrução editorial provisória. A cobertura numérica de 11/18 não equivale à cobertura de perguntas, não comprova validade histórica nem representatividade e não autoriza publicar a base como validada. Os 865 itens não codificados não foram individualmente justificados nesta nova etapa. Nenhuma outra corrente, banco, fórmula de pontuação pessoal ou EPACK compilado alterado; o EPACK exige regeneração antes de publicar. O PR permanece em rascunho até a avaliação da metodologia.
+
+Reproduzir: `python3 tool/guild_doctrinal_inference.py --apply`, `python3 tool/audit_current_provenance.py`, `flutter test test/domain/guild_weighted_reconstruction_test.dart`.
