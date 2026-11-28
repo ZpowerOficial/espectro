@@ -36,9 +36,6 @@ class StudyEditorialBasis {
   final Map<String, String> sourceMetadata;
   final Map<String, StudyDimensionEvidence> dimensionEvidence;
 
-  bool get hasDoctrinalInference =>
-      dimensionEvidence.values.any((e) => e.isDoctrinalInference);
-
   String get evidenceTierBadge => switch (evidenceTier) {
     'tier1_editorial_reconstruction' => 'Nível 1 · Reconstrução primária',
     'tier2_institutional_record' =>
@@ -78,7 +75,7 @@ class StudyEditorialBasis {
     Map<String, StudyDimensionEvidence> dimensions,
   ) {
     if (dimensions.values.any(
-      (e) => e.hasPrimarySupport || e.isReconstructed || e.isDoctrinalInference,
+      (e) => e.hasPrimarySupport || e.isReconstructed,
     )) {
       return 'tier1_editorial_reconstruction';
     }
@@ -190,14 +187,11 @@ class StudyDimensionEvidence {
 
   /// Reading without a validated numerical translation.
   bool get isQualitativeReview => status == 'qualitative_review';
-
-  /// Numerical editorial interpretation of documented doctrinal positions.
-  bool get isDoctrinalInference => status == 'doctrinal_inference';
   bool get hasDocumentedBasis =>
       hasPrimarySupport ||
       isReconstructed ||
       isInstitutionalVote ||
-      isSynthesis || isDoctrinalInference;
+      isSynthesis;
   static StudyDimensionEvidence parse(Object? raw, String path) {
     final row = readObject(raw, path);
     final status = readString(row['status'], '$path.status');
@@ -207,7 +201,6 @@ class StudyDimensionEvidence {
       'institutional_vote',
       'editorial_synthesis',
       'qualitative_review',
-      'doctrinal_inference',
       'insufficient',
       'unreviewed',
     ].contains(status)) {
@@ -221,8 +214,7 @@ class StudyDimensionEvidence {
             status == 'editorial_reconstruction' ||
             status == 'institutional_vote' ||
             status == 'editorial_synthesis' ||
-            status == 'qualitative_review' ||
-            status == 'doctrinal_inference') &&
+            status == 'qualitative_review') &&
         urls.isEmpty) {
       throw FormatException('$path: suporte sem fonte');
     }
