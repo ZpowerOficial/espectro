@@ -1,0 +1,69 @@
+name: Materialize EP7c3b once
+
+on:
+  push:
+    branches:
+      - ep7/materialize-c3b
+
+permissions:
+  contents: write
+
+jobs:
+  apply-exact-patch:
+    if: github.ref == 'refs/heads/ep7/materialize-c3b' && github.repository == 'ZpowerOficial/espectro'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify patch and apply to pinned audit base
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp .github/ep7-materialize/c3b.patch "$RUNNER_TEMP/ep7c3b.patch"
+          echo '64288343216cc2f31bf1123358b0f0b3b3c5e1e733bea7db0c6ed7aa931eb785  '"$RUNNER_TEMP/ep7c3b.patch" | sha256sum -c -
+          git checkout --detach 11afd2499a56ae72ab4e614487d132157c010ba5
+          test "$(git rev-parse HEAD)" = '11afd2499a56ae72ab4e614487d132157c010ba5'
+          git apply --check --index "$RUNNER_TEMP/ep7c3b.patch"
+          git apply --index "$RUNNER_TEMP/ep7c3b.patch"
+          git diff --cached --check
+          python3 - <<'PY'
+          import json
+          import subprocess
+
+          expected = {
+              'assets/data/ideological_currents.json': '4f8f61a',
+              'docs/ep7c3a-socialismo-guildista.md': '3e2ea11',
+              'docs/ep7c3b-socialismo-guildista-medicao.md': '237619c',
+              'tool/audit_current_provenance.py': 'a3bc603',
+              'tool/curation/ep7c3_individual_reviews.json': 'b6e8c12',
+              'tool/curation/ep7c3b_guild_measurement.json': 'dc2d5f0',
+              'tool/integrate_primary_readings.py': 'ecc3b64',
+              'tool/review_primary_profiles.py': '389c896',
+              'tool/test_audit_current_provenance.py': 'c92b998',
+          }
+          def git(*args):
+              return subprocess.check_output(['git', *args], text=True)
+          actual = set(git('diff', '--cached', '--name-only').splitlines())
+          if actual != set(expected):
+              raise SystemExit(f'Unexpected paths: {actual ^ set(expected)}')
+          for path, sha in expected.items():
+              if not git('rev-parse', ':' + path).strip().startswith(sha):
+                  raise SystemExit(f'Unexpected blob: {path}')
+          path = 'assets/data/ideological_currents.json'
+          before = json.loads(git('show', 'HEAD:' + path))['currents']
+          after = json.loads(git('show', ':' + path))['currents']
+          if len(before) != 289 or len(after) != 289:
+              raise SystemExit('Unexpected catalog length')
+          if [a['id'] for a, b in zip(before, after) if a != b] != ['socialismo_guildista']:
+              raise SystemExit('Unexpected profile changes')
+          print('EP7C3B exact patch and single-profile scope verified')
+          PY
+      - name: Commit and publish only the proposed audit branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'EP7c3b: document guild socialism sources and measurement limitations'
+          git push origin HEAD:refs/heads/ep7/guild-documentary-measurement
+          git rev-parse HEAD
