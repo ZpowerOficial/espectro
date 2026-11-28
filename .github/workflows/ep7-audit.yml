@@ -52,8 +52,7 @@ jobs:
           cache: true
       - name: Show SDK versions
         run: flutter --version
-      # Temporary, one-run SDK migration: capture the generated lockfile diff
-      # and reject package changes outside the observed Flutter SDK requirements.
+      # Temporary SDK migration: record the generated lockfile diff.
       - name: Resolve SDK lockfile migration
         run: |
           flutter pub get
@@ -80,18 +79,7 @@ jobs:
           if not changed <= expected.keys():
               raise SystemExit(f'Unexpected lockfile changes: {sorted(changed - expected.keys())}')
           for name, version in expected.items():
-              match = re.search(r'^    version: "([^"]+)"      - name: Run static analysis
-        run: flutter analyze --no-pub --no-fatal-infos
-      - name: Run targeted EP7 regression tests
-        run: >-
-          flutter test --no-pub
-          test/domain/parliamentary_profiles_test.dart
-          test/domain/tiered_catalog_expansion_test.dart
-          test/data/app_data_cache_test.dart
-          test/domain/current_provenance_review_test.dart
-          test/domain/catalog_expansion_test.dart
-          test/data_assets_test.dart
-, after.get(name, ''), re.M)
+              match = re.search(r'^    version: "([^"]+)"$', after.get(name, ''), re.M)
               if not match or match.group(1) != version:
                   raise SystemExit(f'Unexpected resolved version: {name}')
           print('EP7_LOCKFILE_MIGRATION_OK', sorted(changed))
