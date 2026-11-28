@@ -7,6 +7,8 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if (ROOT/'tool/curation/ep7c1_current_review_manifest.json').exists():
+    raise SystemExit('EP7c3b: integracao legada bloqueada; preserva a auditoria EP7.')
 AXES = [a['id'] for a in json.loads((ROOT/'assets/data/twelve_axes.json').read_text())['axes']]
 DOCS = {
     'doctrine': ['Benito Mussolini, com Giovanni Gentile', 'What is Fascism / Doutrina do Fascismo', '1932', 'Documento doutrinário primário; excertos em tradução inglesa no Fordham IHSP. Não confundir com a introdução do editor.', 'https://sourcebooks.web.fordham.edu/mod/mussolini-fascism.asp'],

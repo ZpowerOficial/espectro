@@ -9,7 +9,8 @@ import unittest
 from pathlib import Path
 
 from audit_current_provenance import (ROOT, CATALOG, MANIFEST, REVIEWS, REVIEWS_B,
-    INDIVIDUAL_REVIEWS, RELATIONS, audit, audit_individual, read_bank, sha256)
+    INDIVIDUAL_REVIEWS, RELATIONS, MEASUREMENT_REVIEW, audit, audit_individual,
+    audit_guild_measurement, read_bank, sha256)
 from validate_atlas import check_currents
 
 
@@ -20,6 +21,7 @@ class CurrentProvenanceTest(unittest.TestCase):
         cls.individual = json.loads((ROOT / INDIVIDUAL_REVIEWS).read_text(encoding='utf-8'))
         cls.relations = json.loads((ROOT / RELATIONS).read_text(encoding='utf-8'))
         cls.bank = read_bank(ROOT)
+        cls.measurement = json.loads((ROOT / MEASUREMENT_REVIEW).read_text(encoding="utf-8"))
         cls.catalog = copy.deepcopy(cls.active)
         for i, c in enumerate(cls.catalog['currents']):
             if c['id'] in cls.individual['profiles']:
@@ -34,6 +36,45 @@ class CurrentProvenanceTest(unittest.TestCase):
                                 ledger if ledger is not None else self.individual,
                                 relations if relations is not None else self.relations,
                                 bank if bank is not None else self.bank)
+
+    def test_guild_full_bank_coverage(self):
+        r = audit_guild_measurement(self.individual, self.bank, self.measurement)
+        self.assertEqual(r['guild_bank_items'], 1104)
+        self.assertEqual(r['guild_items_confronted'], 58)
+        self.assertEqual(r['guild_items_not_individually_examined'], 1046)
+        self.assertEqual(r['guild_coded_answers'], 0)
+        self.assertEqual(r['guild_dimensions_at_half_bank_weight'], 0)
+        self.assertAlmostEqual(r['guild_max_hypothetical_weight_coverage'], 29/454, places=6)
+
+    def test_guild_rejects_numeric_imputation(self):
+        ledger = copy.deepcopy(self.measurement)
+        ledger['assessments'][0]['response'] = 0
+        with self.assertRaisesRegex(ValueError, 'resposta ou justificativa invalida'):
+            audit_guild_measurement(self.individual, self.bank, ledger)
+
+    def test_guild_rejects_shrunk_denominator(self):
+        ledger = copy.deepcopy(self.measurement)
+        ledger['dimensionCoverage']['axis:economia']['bank_weight_quarters'] = 12
+        with self.assertRaisesRegex(ValueError, 'denominador dimensional divergente'):
+            audit_guild_measurement(self.individual, self.bank, ledger)
+
+    def test_guild_rejects_unexamined_item_drift(self):
+        bank = copy.deepcopy(self.bank)
+        anchors = {a['uid'] for a in self.measurement['assessments']}
+        item = next(v for uid, v in bank.items() if uid not in anchors)
+        item['text'] += ' Alteracao.'
+        with self.assertRaisesRegex(ValueError, 'banco completo divergente'):
+            audit_guild_measurement(self.individual, bank, self.measurement)
+
+    def test_legacy_integrators_cannot_overwrite_review(self):
+        before = sha256(json.loads((ROOT / CATALOG).read_text(encoding='utf-8')))
+        for script in ('integrate_primary_readings.py', 'review_primary_profiles.py'):
+            with self.subTest(script=script):
+                p = subprocess.run([sys.executable, str(ROOT/'tool'/script)],
+                                   capture_output=True, text=True)
+                self.assertNotEqual(p.returncode, 0)
+                self.assertIn('EP7c3b: integracao legada bloqueada', p.stdout + p.stderr)
+        self.assertEqual(sha256(json.loads((ROOT / CATALOG).read_text(encoding='utf-8'))), before)
 
     def test_individual_review(self):
         r = self.check_individual()

@@ -33,6 +33,8 @@ def has_coordinate(row, dimension, current=False):
             and all(number(v) and v >= 0 for v in value) and sum(value) > 0)
 
 def run():
+    if (ROOT/'tool/curation/ep7c1_current_review_manifest.json').exists():
+        raise SystemExit('EP7c3b: integracao legada bloqueada; preserva a auditoria EP7.')
     catalogs, rows = {}, {}
     for kind, filename, key in SPECS:
         data = json.loads((ROOT/f'assets/data/{filename}.json').read_text())
