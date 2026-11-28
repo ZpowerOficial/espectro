@@ -277,7 +277,12 @@ abstract final class EspectroNolanEngine {
     return fromEvaluation(axes: synthAxes, triads: synthTriads);
   }
 
+  static bool supportsCurrentProjection(IdeologicalCurrent current) =>
+      current.editorialBasis?.hasDoctrinalInference != true ||
+      (current.axes.length == 12 && current.triangles.length == 6);
+
   static NolanReferencePin? fromCurrent(IdeologicalCurrent current) {
+    if (!supportsCurrentProjection(current)) return null;
     final NolanCoordinates? coords = fromRawMaps(
       axes: <String, double>{
         for (final MapEntry<String, CurrentAxisProfile> e
@@ -1081,6 +1086,7 @@ abstract final class EspectroAtlasEngine {
       userAxes: userAxes,
       userTriads: userTriads,
       compatibility: match?.compatibilityPercent,
+      includeNolanTarget: EspectroNolanEngine.supportsCurrentProjection(current),
       alignmentDetails: match?.details ?? const <DimensionAlignmentDetail>[],
     );
   }
@@ -1097,6 +1103,7 @@ abstract final class EspectroAtlasEngine {
     required List<BipolarDimensionScore> userAxes,
     required List<TriadDimensionScore> userTriads,
     required double? compatibility,
+    bool includeNolanTarget = true,
     List<DimensionAlignmentDetail> alignmentDetails =
         const <DimensionAlignmentDetail>[],
   }) {
@@ -1138,10 +1145,9 @@ abstract final class EspectroAtlasEngine {
         axes: userAxes,
         triads: userTriads,
       ),
-      nolanTarget: EspectroNolanEngine.fromRawMaps(
-        axes: targetAxes,
-        triangles: targetTriads,
-      ),
+      nolanTarget: includeNolanTarget
+          ? EspectroNolanEngine.fromRawMaps(axes: targetAxes, triangles: targetTriads)
+          : null,
       axisDeltas: Map.unmodifiable(axisDeltas),
       triadDeltas: Map.unmodifiable(triadDeltas),
       userAxes: {

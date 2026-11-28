@@ -59,7 +59,8 @@ class StudySubject {
   /// Eixos calibrados para exibição realista (evitando teto artificial de 100% em correntes teóricas,
   /// enquanto perfis do Atlas e avaliações pessoais mantêm suas coordenadas autênticas).
   Map<String, double> get displayAxes {
-    if (record != null || entry != null) return axes;
+    if (record != null || entry != null ||
+        current?.editorialBasis?.hasDoctrinalInference == true) return axes;
     var cached = _displayAxesCache[this];
     if (cached == null) {
       cached = RealismCalibration.calibrateAxesMap(
@@ -75,7 +76,8 @@ class StudySubject {
 
   /// Tríades calibradas para exibição realista temperada.
   Map<int, List<double>> get displayTriangles {
-    if (record != null || entry != null) return triangles;
+    if (record != null || entry != null ||
+        current?.editorialBasis?.hasDoctrinalInference == true) return triangles;
     var cached = _displayTrianglesCache[this];
     if (cached == null) {
       cached = RealismCalibration.calibrateTrianglesMap(triangles);

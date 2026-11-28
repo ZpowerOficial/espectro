@@ -64,5 +64,6 @@ jobs:
           test/data/app_data_cache_test.dart
           test/domain/current_provenance_review_test.dart
           test/domain/guild_documentary_bounds_test.dart
+          test/domain/guild_weighted_reconstruction_test.dart
           test/domain/catalog_expansion_test.dart
           test/data_assets_test.dart

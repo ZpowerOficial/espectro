@@ -82,8 +82,14 @@ void main() {
           expect(basis['nativeMatchingEligible'], false);
           continue;
         }
-        expect(axes, hasLength(12));
-        expect(triangles, hasLength(6));
+        if (basis['individualAuditStatus'] == 'doctrinal_inference_partial_numeric') {
+          expect(row['id'], 'socialismo_guildista');
+          expect(axes, hasLength(7));
+          expect(triangles, hasLength(4));
+        } else {
+          expect(axes, hasLength(12));
+          expect(triangles, hasLength(6));
+        }
         for (final axis in axes.entries) {
           final value = axis.value as Map<String, dynamic>;
           expect(value['note'], isNotEmpty);
