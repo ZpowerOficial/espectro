@@ -9,7 +9,16 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test('EP7c1 retains legacy data with explicit pending review', () async {
-    final catalog = (await AppData.load()).catalog;
+    final data = await AppData.load();
+    final catalog = data.catalog;
+    final bank = <String, UnifiedQuestion>{
+      for (final q in data.twelveAxes.questions)
+        'axis:${q.id}': UnifiedQuestion.bipolar(q),
+      for (final q in data.sixTriangles.questions)
+        'tri:${q.id}': UnifiedQuestion.triad(q),
+    };
+    final usedUids = <String>{};
+    expect(bank, hasLength(1104));
     expect(catalog.currents, hasLength(289));
     expect(catalog.hasPendingCoordinateReview, isTrue);
     var pending = 0;
@@ -43,6 +52,18 @@ void main() {
           expect(evidence.sourceUrls, isNotEmpty);
           if (active) {
             expect(evidence.reconstructedAnswers, isNotEmpty);
+            for (final answer in evidence.reconstructedAnswers) {
+              expect(usedUids.add(answer.questionUid), isTrue);
+              final question = bank[answer.questionUid]!;
+              final dimension = question.axisQuestion != null
+                  ? 'axis:${question.axisQuestion!.axisId}'
+                  : 'triad:${question.sixQuestion!.category}';
+              expect(dimension, entry.key);
+              expect(answer.statement, question.text);
+              expect(answer.answer, isIn([-2, -1, 1, 2]));
+              expect(answer.rationale, contains('Fontes:'));
+              expect(answer.rationale, contains('Alternativas de intensidade:'));
+            }
             expect(evidence.isDoctrinalInference, isTrue);
             expect(evidence.rationale, contains('Inferência editorial'));
             inferred++;
@@ -74,6 +95,7 @@ void main() {
       }
     }
     expect(pending, 5015);
+    expect(usedUids, hasLength(239));
     expect(inferred, 11);
     expect(gaps, 7);
     expect(primary, 131);
