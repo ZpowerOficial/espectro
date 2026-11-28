@@ -63,11 +63,24 @@ def check_currents(path: Path, min_count: int = 80) -> list[str]:
                            for v in basis.get("dimensionEvidence", {}).values())):
                 errors.append(f"{cid}: ficha qualitativa deve permanecer sem vetor numerico")
             continue
-        if set(axes.keys()) != set(AXES_IDS):
+        inferred = basis.get("individualAuditStatus") == "doctrinal_inference_partial_numeric"
+        if inferred:
+            expected = {f"axis:{k}" for k in AXES_IDS} | {f"triad:{k}" for k in TRIAD_IDS}
+            active = {f"axis:{k}" for k in axes} | {f"triad:{k}" for k in c.get("triangles", {})}
+            ev = basis.get("dimensionEvidence", {})
+            if (not active or not active <= expected or set(ev) != expected
+                    or basis.get("empiricallyValidated") is not False
+                    or basis.get("coordinateReviewPending") is not True
+                    or basis.get("nativeMatchingEligible") is not True
+                    or any(v.get("status") != ("doctrinal_inference" if k in active else "insufficient")
+                           or not v.get("sourceUrls") for k, v in ev.items())):
+                errors.append(f"{cid}: inferência doutrinária inválida")
+                continue
+        elif set(axes.keys()) != set(AXES_IDS):
             errors.append(f"{cid}: eixos inválidos {set(axes.keys()) ^ set(AXES_IDS)}")
             continue
 
-        for aid in AXES_IDS:
+        for aid in axes:
             ap = axes[aid]
             mu = float(ap["mu"])
             sigma = float(ap["sigma"])
@@ -83,11 +96,11 @@ def check_currents(path: Path, min_count: int = 80) -> list[str]:
                 errors.append(f"{cid}.{aid}: note muito curto")
 
         tris = c.get("triangles", {})
-        if set(tris.keys()) != set(TRIAD_IDS):
+        if not inferred and set(tris.keys()) != set(TRIAD_IDS):
             errors.append(f"{cid}: triades inválidas {set(tris.keys()) ^ set(TRIAD_IDS)}")
             continue
 
-        for tid in TRIAD_IDS:
+        for tid in tris:
             tp = tris[tid]
             mu_list = [float(x) for x in tp["mu"]]
             sigma = float(tp["sigma"])

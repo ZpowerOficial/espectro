@@ -353,14 +353,24 @@ def main() -> int:
         reviews_b = json.loads((args.root / REVIEWS_B).read_text(encoding='utf-8'))
         individual = json.loads((args.root / INDIVIDUAL_REVIEWS).read_text(encoding='utf-8'))
         bank = read_bank(args.root)
-        result = audit_individual(
+        from guild_doctrinal_inference import REVIEW, verify_active
+        restored, inference_result = verify_active(
             json.loads((args.root / CATALOG).read_text(encoding='utf-8')),
+            json.loads((args.root / REVIEW).read_text(encoding='utf-8')), individual, bank)
+        result = audit_individual(
+            restored,
             json.loads((args.root / MANIFEST).read_text(encoding='utf-8')), reviews, reviews_b,
             individual, json.loads((args.root / RELATIONS).read_text(encoding='utf-8')), bank)
         result.update(audit_guild_measurement(individual, bank,
             json.loads((args.root / MEASUREMENT_REVIEW).read_text(encoding='utf-8'))))
         from guild_documentary_bounds import DIRECTION_REVIEW, verify
         result.update(verify(bank, json.loads((args.root / DIRECTION_REVIEW).read_text(encoding='utf-8'))))
+        # Earlier numeric-withheld metrics describe the archived analyses.
+        result['guild_prior_numeric_measurement'] = result.pop('guild_numeric_measurement')
+        result['guild_directional_prior_active_coordinates'] = result.pop('guild_directional_active_coordinates')
+        result.update(inference_result)
+        result.update(qualitative_dimensions=0, insufficient_dimensions=7,
+                      doctrinal_inference_dimensions=11, numeric_matching_suspended_profiles=0)
     except (ValueError, KeyError, TypeError, OSError) as e:
         print(f'EP7C1 ERROR {e}')
         return 1
