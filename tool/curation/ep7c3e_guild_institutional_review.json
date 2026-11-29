@@ -1,0 +1,1545 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c3e-institutional-review",
+  "currentId": "socialismo_guildista",
+  "bankSha256": "64830c23127b1edc56fa5469f12e0464fd0af313849e112812665f0b6728eaef",
+  "scope": "Núcleo da tradição britânica madura (1915–1922), com posições autorais identificadas e sem generalizar a fases posteriores.",
+  "decision": "diagnostic_only",
+  "sources": {
+    "program": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "definição da National Guilds League e parágrafos sobre democracia funcional",
+      "access": "verbete HTML reconsultado",
+      "fact": "Autogoverno dos trabalhadores em guildas democráticas e articulação com demais organizações funcionais; democracia substantiva, sem votação indiscriminada de todos os assuntos."
+    },
+    "diffusion": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "parágrafo final antes das referências; discussão sobre eleição de supervisores",
+      "access": "verbete HTML reconsultado",
+      "fact": "Distribuição ampla de poder com responsabilidade e eleição de supervisores pelos trabalhadores."
+    },
+    "local": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. VII, pp. 127–130",
+      "access": "transcrição OCR reconsultada; sem fac-símile",
+      "fact": "Comuna urbana coordena recursos, conflitos e assuntos gerais locais; pode delegar tarefas a bairros, inclusive controle policial."
+    },
+    "national": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. VII, pp. 135–137",
+      "access": "transcrição OCR reconsultada",
+      "fact": "Predomínio da administração local ou regional; comuna nacional retém decisões fundamentais, delimitação de competências, recursos e apelos finais."
+    },
+    "justice": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. VIII, pp. 149–151",
+      "access": "transcrição OCR reconsultada",
+      "fact": "Sistema judicial uno; juízes nomeados pelas comunas; interpretação constitucional nacional pode vinculá-los. Legislação funcional delimitada pela constituição."
+    },
+    "schools": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. VI, pp. 102–106",
+      "access": "transcrição OCR reconsultada",
+      "fact": "Guilda educacional federativa e descentralizada, abrangendo escolas e universidades; autonomia profissional e participação cidadã. Admite delegação de avaliações de qualificação."
+    },
+    "recall": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. VII, pp. 126–127, 133–135",
+      "access": "transcrição OCR reconsultada",
+      "fact": "Prestação de contas em reuniões locais; eleição indireta em instâncias superiores e recall por quem elegeu cada representante, não necessariamente pelo eleitor individual original."
+    },
+    "leaders": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. III, pp. 52–54",
+      "access": "transcrição OCR reconsultada; paginação confirmada em excerto Google Books p. 52",
+      "fact": "Escolha dos dirigentes por quem trabalha sob sua direção; requisitos técnicos podem condicionar elegibilidade; consultores estritamente técnicos seguem seleção especializada."
+    },
+    "finance": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. VIII, pp. 139–142",
+      "access": "transcrição OCR reconsultada",
+      "fact": "Alocação coletiva de recursos, negociação entre guildas e consumidores e arbitragem comunal de divergências."
+    },
+    "defence": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. VIII, pp. 151–153",
+      "access": "transcrição OCR reconsultada",
+      "fact": "Comuna exerce comando sobre forças armadas e relações políticas externas, com administração funcional de relações econômicas."
+    },
+    "federal": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, pp. 122–124",
+      "access": "texto extraído do PDF reconsultado; captura falhou por cache miss",
+      "fact": "Defende princípio federal e ampliação da esfera provincial para liberdade local; Parlamento representa cidadania soberana. Prefere representantes intérpretes, com decisão final dos eleitores sobre delegação."
+    },
+    "sovereignty": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, pp. 104–106, 123–125, 138–140",
+      "access": "texto extraído do PDF reconsultado; captura indisponível",
+      "fact": "Distingue Estado soberano cidadão de administração funcional; autogoverno departamental dentro de funções definidas. Rejeita travas destinadas a frustrar vontade eleitoral e discorda da cosoberania de Cole."
+    },
+    "budget": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, pp. 139–141",
+      "access": "texto extraído do PDF reconsultado; sem fac-símile",
+      "fact": "Departamentos e guildas prestam contas através de representantes no Parlamento; orçamento envolve consulta institucional ao Congresso das Guildas e Tesouro."
+    },
+    "speech": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "prefácio, p. xvii, parágrafo final sobre impressores e greve ferroviária",
+      "access": "texto extraído do PDF reconsultado; sem fac-símile",
+      "fact": "Defende liberdade de expressar e publicar convicções sinceras diante de censura sindical."
+    }
+  },
+  "decisions": {
+    "axis:estrutura_01": {
+      "statement": "Estados e municípios devem ter autonomia para decidir sobre seus próprios assuntos, sem depender do governo federal.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "convergence",
+      "theme": "autonomia territorial",
+      "refs": [
+        "local",
+        "national",
+        "federal"
+      ],
+      "rationale": "Ambos propõem autonomia real das instâncias subnacionais em competências próprias; não independência jurídica absoluta."
+    },
+    "axis:estrutura_02": {
+      "statement": "O país inteiro deve seguir as mesmas leis, mesmo contra as preferências de cada estado.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "autonomia territorial",
+      "refs": [
+        "local",
+        "national",
+        "justice",
+        "federal"
+      ],
+      "rationale": "Competências e regras locais não se reduzem a uniformidade nacional de todos os assuntos; preserva-se direito comum e coordenação."
+    },
+    "axis:estrutura_03": {
+      "statement": "As leis sobre assuntos locais devem ser definidas pelos governos municipais ou estaduais.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "convergence",
+      "theme": "competências locais",
+      "refs": [
+        "local",
+        "federal"
+      ],
+      "rationale": "Cole reserva assuntos municipais à comuna e Hobson amplia poderes locais; a analogia é sobre jurisdição local, não órgãos brasileiros específicos."
+    },
+    "axis:estrutura_04": {
+      "statement": "Prefiro um currículo escolar nacional único a currículos definidos por cada estado.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "educação",
+      "refs": [
+        "schools"
+      ],
+      "rationale": "Cole rejeita centralizar a educação e privilegia diversidade institucional; não prescreve currículo de governos estaduais. Candidato apenas por oposição à uniformização."
+    },
+    "axis:estrutura_05": {
+      "statement": "Cada estado deve ter autonomia para elaborar sua própria Constituição, sem interferência do governo federal.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "constituição",
+      "refs": [
+        "national",
+        "justice",
+        "federal"
+      ],
+      "rationale": "Federalismo e delimitação de competências não estabelecem autonomia constituinte estadual sem qualquer interferência federal."
+    },
+    "axis:estrutura_06": {
+      "statement": "Prefiro uma polícia nacional única a várias polícias estaduais autônomas.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "polícia",
+      "refs": [
+        "local",
+        "national"
+      ],
+      "rationale": "Cole prefere polícia controlada localmente; não proíbe todas as estruturas nacionais e não formula polícias estaduais modernas. Reduzir intensidade."
+    },
+    "axis:estrutura_07": {
+      "statement": "A maior parte dos impostos deveria ficar no estado ou município onde foi arrecadada.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tributação",
+      "refs": [
+        "local",
+        "finance",
+        "budget"
+      ],
+      "rationale": "Função financeira da comuna e orçamento das guildas não estabelecem retenção da maior parte da receita no local de arrecadação."
+    },
+    "axis:estrutura_08": {
+      "statement": "A saúde pública deve seguir diretrizes nacionais unificadas, sob coordenação de uma autoridade central.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "saúde",
+      "refs": [
+        "schools",
+        "national"
+      ],
+      "rationale": "Cole admite organização nacional e autonomia dos serviços; não especifica diretrizes sanitárias únicas nem uma autoridade central exclusiva."
+    },
+    "axis:estrutura_09": {
+      "statement": "Estados deveriam ter o direito de se separar do país se a maioria local votar por isso.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "secessão",
+      "refs": [
+        "national",
+        "federal"
+      ],
+      "rationale": "Autonomia de províncias não equivale a direito unilateral de secessão mediante votação local."
+    },
+    "axis:estrutura_10": {
+      "statement": "Os impostos estaduais devem seguir regras nacionais para evitar conflitos fiscais entre estados.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tributação",
+      "refs": [
+        "finance",
+        "budget"
+      ],
+      "rationale": "Coordenação de recursos comuns não estabelece legislação fiscal estadual uniforme."
+    },
+    "axis:estrutura_11": {
+      "statement": "Comunidades indígenas e quilombolas devem poder viver sob regras próprias dentro de seus territórios.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "autonomia cultural",
+      "refs": [
+        "local",
+        "federal"
+      ],
+      "rationale": "Organização local britânica não decide regimes jurídicos de povos indígenas e comunidades quilombolas."
+    },
+    "axis:estrutura_12": {
+      "statement": "As leis trabalhistas devem ser iguais em todos os estados, sem variações regionais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "trabalho",
+      "refs": [
+        "program",
+        "national"
+      ],
+      "rationale": "Autogoverno laboral e coordenação nacional não determinam uniformidade regional das leis trabalhistas."
+    },
+    "axis:estrutura_13": {
+      "statement": "Cidades deveriam poder criar leis próprias, mesmo diferentes das leis nacionais.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "hierarquia legal",
+      "refs": [
+        "justice",
+        "local"
+      ],
+      "rationale": "Leis locais são admitidas, mas a constituição delimita competências; não se estabelece validade de normas contrárias à lei nacional em geral."
+    },
+    "axis:estrutura_14": {
+      "statement": "Quando governador e presidente entram em conflito, a palavra final deve ser do presidente.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "hierarquia executiva",
+      "refs": [
+        "federal",
+        "national"
+      ],
+      "rationale": "Não há regra de prevalência pessoal do presidente sobre o governador; as instituições propostas não têm essa estrutura."
+    },
+    "axis:estrutura_15": {
+      "statement": "O Brasil deveria ser uma união de estados com ampla autonomia política.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "convergence",
+      "theme": "autonomia territorial",
+      "refs": [
+        "national",
+        "federal"
+      ],
+      "rationale": "Hobson admite expressamente federalização; Cole propõe autonomia regional. Analogia condicionada quanto à autonomia política, sem equivalência ao federalismo brasileiro."
+    },
+    "axis:estrutura_16": {
+      "statement": "O governo federal deve poder anular leis estaduais e municipais que contrariem o interesse nacional.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "hierarquia legal",
+      "refs": [
+        "justice",
+        "sovereignty"
+      ],
+      "rationale": "Poder comum de decisão e interpretação não implica anulação discricionária de lei subnacional por interesse nacional."
+    },
+    "axis:estrutura_17": {
+      "statement": "Regiões com cultura forte, como o Sul ou o Nordeste, deveriam ter mais autonomia política.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "autonomia cultural",
+      "refs": [
+        "local",
+        "federal"
+      ],
+      "rationale": "Não se documenta autonomia política assimétrica baseada em identidade cultural regional."
+    },
+    "axis:estrutura_18": {
+      "statement": "A separação de um estado não deve ser permitida, mesmo com apoio da população local.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "secessão",
+      "refs": [
+        "national",
+        "federal"
+      ],
+      "rationale": "A organização territorial nacional não demonstra proibição absoluta de secessão."
+    },
+    "axis:estrutura_19": {
+      "statement": "A educação pública deve ser administrada pelas prefeituras, não pelo governo federal.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "educação",
+      "refs": [
+        "schools",
+        "local"
+      ],
+      "rationale": "A gestão é da guilda educacional autônoma e de instituições funcionais, não da prefeitura territorial em oposição ao governo federal."
+    },
+    "axis:estrutura_20": {
+      "statement": "Governadores e prefeitos devem executar as decisões do governo central em assuntos locais.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "competências locais",
+      "refs": [
+        "local",
+        "national",
+        "federal",
+        "sovereignty"
+      ],
+      "rationale": "Os dois modelos reconhecem autonomia local e funcional incompatível com mera execução central em todos os assuntos locais; não excluem cumprimento de decisões comuns."
+    },
+    "axis:estrutura_21": {
+      "statement": "Cada estado deveria poder definir seu próprio código penal e o rigor das penas aplicadas em seu território.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "justiça",
+      "refs": [
+        "justice"
+      ],
+      "rationale": "Unidade da jurisdição não implica um código penal uniforme ou penas idênticas entre todas as regiões."
+    },
+    "axis:estrutura_22": {
+      "statement": "A União deve concentrar a arrecadação principal de tributos para redistribuir recursos das regiões mais ricas às mais pobres.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tributação",
+      "refs": [
+        "finance",
+        "budget"
+      ],
+      "rationale": "Alocação de recursos e financiamento coletivo não especificam qual nível arrecada tributos e como redistribui regionalmente."
+    },
+    "axis:estrutura_23": {
+      "statement": "O valor do salário mínimo deveria ser definido por cada estado conforme o custo de vida local, e não por uma regra federal única.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "remuneração",
+      "refs": [
+        "program",
+        "finance"
+      ],
+      "rationale": "Não se estabelece salário mínimo territorial, sobretudo em modelo voltado a superar o sistema salarial."
+    },
+    "axis:estrutura_24": {
+      "statement": "Documentos civis, registros públicos e cadastros de cidadãos deveriam ser emitidos por um único órgão nacional, e não pelos estados.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "cadastros",
+      "refs": [
+        "local",
+        "national"
+      ],
+      "rationale": "Não há regra sobre órgão nacional exclusivo de documentos e registros."
+    },
+    "axis:estrutura_25": {
+      "statement": "O licenciamento ambiental de obras locais deveria caber aos estados e municípios afetados, sem depender de órgãos federais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "licenciamento",
+      "refs": [
+        "local",
+        "national"
+      ],
+      "rationale": "Competência local não decide impacto ambiental supralocal nem autoridade para licenciamento."
+    },
+    "axis:estrutura_26": {
+      "statement": "O país funcionaria melhor como um Estado unitário, sem assembleias legislativas estaduais criando leis paralelas às nacionais.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "autonomia territorial",
+      "refs": [
+        "national",
+        "federal"
+      ],
+      "rationale": "Federalização proposta por Hobson e poder regional em Cole contrariam eliminar instâncias legislativas territoriais autônomas; o modelo de Cole não coincide com assembleias estaduais."
+    },
+    "axis:estrutura_27": {
+      "statement": "Tudo o que a Constituição não atribuir expressamente à União deveria ser competência exclusiva dos estados e municípios.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "competências residuais",
+      "refs": [
+        "justice",
+        "national",
+        "federal"
+      ],
+      "rationale": "Demarcação funcional e coordenação central não estabelecem regra constitucional de competência residual exclusiva dos estados."
+    },
+    "axis:estrutura_28": {
+      "statement": "Juízes e promotores deveriam integrar carreiras nacionais únicas, com mesma remuneração e regras em todo o território.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "justiça",
+      "refs": [
+        "justice"
+      ],
+      "rationale": "Sistema judicial uno e nomeação nacional ou regional não estabelecem carreira e remuneração nacional uniforme para juízes e promotores."
+    },
+    "axis:estrutura_29": {
+      "statement": "Os royalties da extração de petróleo e minérios deveriam pertencer prioritariamente aos estados e municípios produtores.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "recursos naturais",
+      "refs": [
+        "finance",
+        "national"
+      ],
+      "rationale": "Não há critério documentado de distribuição territorial de royalties minerais."
+    },
+    "axis:estrutura_30": {
+      "statement": "Regras sobre proteção de dados, inteligência artificial e comércio digital devem ser exclusivamente nacionais, vedando leis estaduais próprias.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "competências tecnológicas",
+      "refs": [
+        "justice",
+        "national"
+      ],
+      "rationale": "Tecnologias digitais e repartição federativa de sua regulação não são resolvidas pelas fontes."
+    },
+    "axis:estrutura_31": {
+      "statement": "Municípios deveriam ter liberdade para adaptar regras de trânsito, limites de velocidade e transporte urbano às suas necessidades.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "transportes",
+      "refs": [
+        "local",
+        "national"
+      ],
+      "rationale": "Autonomia na administração urbana não estabelece competência legislativa específica sobre trânsito ou limites de velocidade."
+    },
+    "axis:estrutura_32": {
+      "statement": "Grandes redes de energia, rodovias e ferrovias devem ser planejadas por um órgão central nacional, acima de vetos locais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "infraestrutura",
+      "refs": [
+        "national",
+        "finance"
+      ],
+      "rationale": "Coordenação de redes amplas não implica órgão central único nem rejeição de todo veto local."
+    },
+    "axis:estrutura_33": {
+      "statement": "Conflitos sobre leis estaduais deveriam terminar nos tribunais do próprio estado, sem recurso a cortes superiores na capital federal.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "justiça",
+      "refs": [
+        "national",
+        "justice"
+      ],
+      "rationale": "Cole admite apelo final e interpretação constitucional nacional; isso não define foro de último recurso para toda lei estadual contemporânea. Não generalizar."
+    },
+    "axis:estrutura_34": {
+      "statement": "O governo central deve poder assumir temporariamente a administração de estados ou municípios em grave crise fiscal ou de segurança.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "intervenção federal",
+      "refs": [
+        "national",
+        "sovereignty"
+      ],
+      "rationale": "Autoridade comum e coerção residual não estabelecem intervenção administrativa federal em crises fiscais ou de segurança."
+    },
+    "axis:estrutura_35": {
+      "statement": "Cada estado ou município deveria decidir livremente seus feriados, horários do comércio e adoção de horário de verão.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "competências locais",
+      "refs": [
+        "local",
+        "national"
+      ],
+      "rationale": "Não há regra sobre feriados, comércio ou horário de verão; não se infere competência exclusiva de uma lista de matérias."
+    },
+    "axis:estrutura_36": {
+      "statement": "Todas as prefeituras e governos estaduais devem seguir exatamente o mesmo sistema e as mesmas regras nacionais de compras públicas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "compras públicas",
+      "refs": [
+        "finance",
+        "budget"
+      ],
+      "rationale": "Coordenação financeira não equivale a sistema único e obrigatório de contratação pública."
+    },
+    "axis:estrutura_37": {
+      "statement": "Estados deveriam poder autorizar ou proibir atividades como cassinos e loterias próprias sem depender de permissão federal.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "competências locais",
+      "refs": [
+        "justice",
+        "local"
+      ],
+      "rationale": "Não há posição sobre competência territorial de jogos de azar ou loterias."
+    },
+    "axis:estrutura_38": {
+      "statement": "Uma lei nacional deveria fundir municípios muito pequenos que não conseguem sustentar sua própria estrutura administrativa.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "organização territorial",
+      "refs": [
+        "local",
+        "federal"
+      ],
+      "rationale": "Hobson sugere áreas provinciais amplas e Cole diferencia unidades, mas não propõem fusão municipal compulsória por incapacidade fiscal."
+    },
+    "axis:estrutura_39": {
+      "statement": "Municípios vizinhos deveriam poder criar autoridades metropolitanas próprias para gerir água e transporte sem tutela da União.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "coordenação regional",
+      "refs": [
+        "national",
+        "local"
+      ],
+      "rationale": "A existência de autoridades regionais cooperativas não implica ausência total de coordenação nacional sobre água e transportes."
+    },
+    "axis:estrutura_40": {
+      "statement": "Bacias hidrográficas e grandes biomas devem ser geridos diretamente pelo governo central, e não fragmentados entre governos estaduais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "recursos naturais",
+      "refs": [
+        "national",
+        "finance"
+      ],
+      "rationale": "Não se estabelece administração nacional direta de bacias e biomas, distinta de coordenação funcional."
+    },
+    "axis:estrutura_41": {
+      "statement": "Municípios com forte herança imigrante ou indígena deveriam poder adotar línguas cooficiais no atendimento público e nas escolas locais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "autonomia cultural",
+      "refs": [
+        "schools",
+        "local"
+      ],
+      "rationale": "Liberdade educacional e local não decide cooficialização linguística de comunidades específicas."
+    },
+    "axis:estrutura_42": {
+      "statement": "Todos os presídios do país deveriam ser administrados por uma única autoridade penitenciária nacional, retirando essa função dos estados.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "justiça",
+      "refs": [
+        "justice",
+        "national"
+      ],
+      "rationale": "Unidade do sistema judicial não prova administração penitenciária nacional única."
+    },
+    "axis:estrutura_43": {
+      "statement": "Estados deveriam poder contratar empréstimos por conta própria, assumindo sozinhos o risco financeiro sem socorro nem tutela da União.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "finanças locais",
+      "refs": [
+        "finance",
+        "budget"
+      ],
+      "rationale": "Autonomia financeira local não estabelece empréstimo independente, risco exclusivo e proibição de socorro nacional."
+    },
+    "axis:estrutura_44": {
+      "statement": "O acesso às universidades públicas e o registro profissional devem seguir critérios nacionais únicos, sem exigências estaduais extras.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "educação",
+      "refs": [
+        "schools",
+        "leaders"
+      ],
+      "rationale": "Cole admite delegar qualificações profissionais dentro de limites; a questão agrega acesso universitário e registro profissional em desenho federativo não especificado."
+    },
+    "axis:estrutura_45": {
+      "statement": "Cada estado deveria poder escolher o sistema eleitoral usado para eleger seus próprios deputados estaduais e vereadores.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "eleições locais",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Representação territorial e funcional não determinam liberdade estadual de escolha do sistema eleitoral para esses cargos."
+    },
+    "axis:estrutura_46": {
+      "statement": "Normas de segurança contra incêndio, saneamento básico e prevenção de desastres devem ser padronizadas por lei nacional única.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "serviços locais",
+      "refs": [
+        "local",
+        "schools",
+        "national"
+      ],
+      "rationale": "Competências sanitárias e locais não resolvem obrigatoriedade de padronização nacional conjunta de três setores."
+    },
+    "axis:estrutura_47": {
+      "statement": "Em emergências sanitárias ou climáticas, prefeitos e governadores devem poder adotar regras locais diferentes das diretrizes federais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "emergências",
+      "refs": [
+        "local",
+        "national",
+        "justice"
+      ],
+      "rationale": "Autonomia em condições ordinárias não estabelece a relação de competências em emergência sanitária ou climática."
+    },
+    "axis:estrutura_48": {
+      "statement": "Governos estaduais não deveriam firmar acordos internacionais próprios nem manter representações comerciais fora do comando da União.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "relações exteriores",
+      "refs": [
+        "defence",
+        "national"
+      ],
+      "rationale": "Cole distingue política externa comum de relações funcionais comerciais; não trata da proibição de acordos subnacionais próprios."
+    },
+    "axis:estrutura_49": {
+      "statement": "Mudanças na Constituição nacional só deveriam valer após aprovação pela maioria das assembleias legislativas estaduais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "constituição",
+      "refs": [
+        "justice",
+        "federal"
+      ],
+      "rationale": "Não se estabelece ratificação constitucional por maioria de legislativos estaduais."
+    },
+    "axis:estrutura_50": {
+      "statement": "Salários e aposentadorias de servidores municipais e estaduais devem obedecer a limites e regras previdenciárias definidos pela União.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "remuneração",
+      "refs": [
+        "finance",
+        "budget"
+      ],
+      "rationale": "O financiamento comunal não estabelece limites salariais e previdenciários federais de servidores locais."
+    },
+    "axis:representacao_01": {
+      "statement": "Eleições livres devem ser mantidas mesmo quando elegem governos ruins.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "convergence",
+      "theme": "legitimidade democrática",
+      "refs": [
+        "program",
+        "federal",
+        "sovereignty"
+      ],
+      "rationale": "Escolha e autoridade derivam da participação dos governados; desaprovação de um resultado não justifica abandonar eleições. Não implica regras eleitorais modernas específicas."
+    },
+    "axis:representacao_02": {
+      "statement": "Em crises graves, um líder forte deve poder governar sem depender do Congresso.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "limites do poder pessoal",
+      "refs": [
+        "diffusion",
+        "sovereignty"
+      ],
+      "rationale": "Difusão do poder e direção cidadã se opõem a comando pessoal sem representantes; regime jurídico de crise não é definido."
+    },
+    "axis:representacao_03": {
+      "statement": "A oposição política deve ter o direito de criticar publicamente qualquer governo.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "dissenso",
+      "refs": [
+        "speech"
+      ],
+      "rationale": "Hobson defende expressão de convicções mesmo diante de censura sindical; analogia com crítica de oposição, sem comprovar proteção irrestrita em toda circunstância."
+    },
+    "axis:representacao_04": {
+      "statement": "Prefiro decisões de um pequeno grupo de líderes a poder dividido entre instituições.",
+      "priorAnswer": -2,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "distribuição do poder",
+      "refs": [
+        "program",
+        "diffusion"
+      ],
+      "rationale": "Distribuição ampla de poder e responsabilidade é finalidade declarada do movimento, contrária ao governo por pequena cúpula."
+    },
+    "axis:representacao_05": {
+      "statement": "Cortes independentes, como o STF, devem poder anular decisões do governo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "justiça",
+      "refs": [
+        "justice",
+        "sovereignty"
+      ],
+      "rationale": "Cole subordina interpretação constitucional à comuna nacional; não há defesa comum de tribunal independente com poder de veto constitucional moderno."
+    },
+    "axis:representacao_06": {
+      "statement": "Não deveria haver limite de mandatos para um bom governante.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "mandatos",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Eleição e recall não determinam limite ao número de mandatos."
+    },
+    "axis:representacao_07": {
+      "statement": "O voto secreto e universal é inegociável, mesmo para eleitores mal informados.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "sufrágio",
+      "refs": [
+        "program",
+        "recall",
+        "federal"
+      ],
+      "rationale": "Participação de cidadãos adultos em órgãos funcionais é compatível com sufrágio, mas não estabelece sigilo universal inegociável; Cole critica suficiência da representação parlamentar universal."
+    },
+    "axis:representacao_08": {
+      "statement": "Um governante eficiente deveria poder permanecer no poder sem precisar disputar eleições periódicas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "legitimidade democrática",
+      "refs": [
+        "recall",
+        "federal",
+        "program"
+      ],
+      "rationale": "Reeleição ou escolha por representados é parte do autogoverno; eficiência não substitui renovação da legitimidade, embora escolha indireta seja admitida."
+    },
+    "axis:representacao_09": {
+      "statement": "O povo deveria poder derrubar leis por referendo, sem depender do Congresso.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "referendo",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Hobson discute referendo como possível trava, sem prescrever veto direto de leis; Cole descreve recall e assembleias, que são mecanismos distintos."
+    },
+    "axis:representacao_10": {
+      "statement": "Governantes deveriam ser escolhidos por competência, tradição ou sucessão, em vez de eleições populares.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "seleção democrática",
+      "refs": [
+        "program",
+        "diffusion",
+        "leaders"
+      ],
+      "rationale": "Competência pode ser requisito, não substituto da escolha democrática de dirigentes. Eleição funcional ou indireta não equivale a sucessão tradicional."
+    },
+    "axis:representacao_11": {
+      "statement": "Eleitores deveriam poder cassar o mandato de um político ruim antes do fim do prazo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "revogação",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Cole adota recall pelo corpo que elegeu o representante; não se generaliza revogação direta de todo mandato superior nem consenso com Hobson."
+    },
+    "axis:representacao_12": {
+      "statement": "Eu preferiria um regime autoritário à democracia se ele acelerasse o desenvolvimento do país.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "legitimidade democrática",
+      "refs": [
+        "program",
+        "diffusion"
+      ],
+      "rationale": "Democratização do poder econômico e social é constitutiva, não sacrificável a autocracia por promessa de desenvolvimento."
+    },
+    "axis:representacao_13": {
+      "statement": "Prefiro a alternância de poder entre partidos a um mesmo grupo governando por décadas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "partidos",
+      "refs": [
+        "program",
+        "federal"
+      ],
+      "rationale": "Pluralidade funcional e eleições não prescrevem alternância partidária após período determinado."
+    },
+    "axis:representacao_14": {
+      "statement": "Especialistas escolhidos por mérito deveriam governar sem depender do voto popular.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "seleção democrática",
+      "refs": [
+        "program",
+        "leaders",
+        "diffusion"
+      ],
+      "rationale": "Especialistas podem assessorar e desempenhar funções técnicas; governar sem legitimação dos representados contraria autogoverno."
+    },
+    "axis:representacao_15": {
+      "statement": "Quem governa deve ter o consentimento e a aprovação das pessoas afetadas por suas decisões.",
+      "priorAnswer": 2,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "participação dos afetados",
+      "refs": [
+        "program",
+        "diffusion",
+        "leaders"
+      ],
+      "rationale": "Governo das associações por seus membros e participação dos interessados são constitutivos; consentimento coletivo não significa veto individual unânime."
+    },
+    "axis:representacao_16": {
+      "statement": "O direito de voto deveria ser restrito, nem todo adulto deveria poder votar.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "sufrágio",
+      "refs": [
+        "program",
+        "federal",
+        "recall"
+      ],
+      "rationale": "Os textos defendem participação cidadã e funcional, mas não delimitam todas as condições de voto, residência ou capacidade civil."
+    },
+    "axis:representacao_17": {
+      "statement": "Prefiro uma sociedade governada por assembleias populares, sem depender de líderes políticos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "assembleias",
+      "refs": [
+        "recall",
+        "leaders",
+        "federal"
+      ],
+      "rationale": "Cole favorece assembleias em unidades pequenas, mas preserva dirigentes e delegados; Hobson mantém Parlamento. Não se estabelece governo geral sem lideranças."
+    },
+    "axis:representacao_18": {
+      "statement": "Governar com eficiência importa mais do que garantir espaço à oposição.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "dissenso",
+      "refs": [
+        "speech",
+        "program",
+        "diffusion"
+      ],
+      "rationale": "Não se justifica eliminar crítica e voz dos representados apenas em nome de eficiência. A arquitetura da oposição partidária não é estabelecida."
+    },
+    "axis:representacao_19": {
+      "statement": "Mesmo um governo eleito com enorme maioria deve respeitar todos os direitos da oposição.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "oposição",
+      "refs": [
+        "speech",
+        "sovereignty"
+      ],
+      "rationale": "A liberdade de dissenso não estabelece todos os direitos constitucionais da oposição parlamentar."
+    },
+    "axis:representacao_20": {
+      "statement": "Prefiro um regime autoritário estável a uma democracia instável.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "legitimidade democrática",
+      "refs": [
+        "program",
+        "diffusion"
+      ],
+      "rationale": "Autocracia em nome de estabilidade é incompatível com finalidade democrática declarada."
+    },
+    "axis:representacao_21": {
+      "statement": "Uma parcela relevante do orçamento público deveria ser decidida diretamente pelos moradores em votações de orçamento participativo.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "orçamento participativo",
+      "refs": [
+        "local",
+        "finance",
+        "budget"
+      ],
+      "rationale": "Cole distribui decisão financeira por comunas e guildas; não prescreve parcela do orçamento por votação direta de moradores."
+    },
+    "axis:representacao_22": {
+      "statement": "Decisões sobre juros, tarifas e investimentos estratégicos deveriam caber a conselhos técnicos blindados contra pressões eleitorais.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tecnocracia",
+      "refs": [
+        "finance",
+        "leaders",
+        "budget"
+      ],
+      "rationale": "Especialização e representação funcional distinguem-se de insulamento tecnocrático; a questão agrega juros, tarifas e investimentos, inclusive decisões técnicas não especificadas."
+    },
+    "axis:representacao_23": {
+      "statement": "Mudanças profundas na Constituição só deveriam valer depois de aprovadas diretamente pela população em plebiscito nacional.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "plebiscito",
+      "refs": [
+        "justice",
+        "federal"
+      ],
+      "rationale": "Não se estabelece plebiscito nacional obrigatório para toda reforma constitucional profunda."
+    },
+    "axis:representacao_24": {
+      "statement": "Quando o Parlamento bloqueia reiteradamente os projetos do governo, o chefe do Executivo deveria poder dissolvê-lo e governar por decreto.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "limites do poder pessoal",
+      "refs": [
+        "sovereignty",
+        "diffusion"
+      ],
+      "rationale": "A supressão de órgão representativo em favor de governo por decreto contraria a direção cidadã; não se infere posição sobre dissolução seguida de eleições."
+    },
+    "axis:representacao_25": {
+      "statement": "Documentos e agendas oficiais de autoridades do Executivo devem ser públicos por padrão, limitando sigilos estatais ao estritamente indispensável.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "transparência",
+      "refs": [
+        "recall",
+        "budget"
+      ],
+      "rationale": "Prestação de contas não estabelece publicidade padrão de todos os documentos e agendas executivas."
+    },
+    "axis:representacao_26": {
+      "statement": "Mandatos executivos longos, de oito ou dez anos sem eleições intermediárias, são melhores para executar planos nacionais de longo prazo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "mandatos",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Não se determina duração de mandatos executivos nem calendário de eleições intermediárias."
+    },
+    "axis:representacao_27": {
+      "statement": "Projetos de lei assinados por grande número de cidadãos deveriam ter votação obrigatória e prazo máximo para apreciação no Parlamento.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "iniciativa popular",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Instrução de representantes e soberania cidadã não especificam assinaturas, prazo e votação obrigatória de iniciativa legislativa popular."
+    },
+    "axis:representacao_28": {
+      "statement": "Apenas pessoas aprovadas em exames rigorosos de gestão pública, direito e economia deveriam poder ocupar cargos no Executivo e no Legislativo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "seleção democrática",
+      "refs": [
+        "leaders",
+        "federal",
+        "program"
+      ],
+      "rationale": "Cole admite requisitos técnicos proporcionais à função, mas a restrição de todos os cargos políticos a exames rígidos não corresponde à escolha democrática por representados."
+    },
+    "axis:representacao_29": {
+      "statement": "Conselhos de cidadãos escolhidos por sorteio cívico deveriam participar formalmente da avaliação e revisão de políticas públicas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "sorteio",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Não se documenta sorteio cívico como método de constituir conselhos avaliadores."
+    },
+    "axis:representacao_30": {
+      "statement": "Reuniões de gabinete e negociações estratégicas do Estado devem permanecer sob sigilo prolongado para evitar pressões da opinião pública.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "transparência",
+      "refs": [
+        "recall",
+        "budget"
+      ],
+      "rationale": "Prestação de contas e participação não determinam sigilo temporal de gabinete e negociações."
+    },
+    "axis:representacao_31": {
+      "statement": "O chefe do Executivo não deveria poder editar medidas com força imediata de lei sem aprovação prévia dos representantes eleitos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "poder legislativo",
+      "refs": [
+        "sovereignty",
+        "justice"
+      ],
+      "rationale": "A direção cidadã não estabelece exigência de aprovação legislativa prévia para toda medida com força de lei."
+    },
+    "axis:representacao_32": {
+      "statement": "A administração das cidades deveria ficar a cargo de gestores profissionais nomeados por conselhos técnicos, e não de prefeitos eleitos.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "gestão municipal",
+      "refs": [
+        "local",
+        "leaders"
+      ],
+      "rationale": "Cole propõe comunas e guildas, não prefeitos no sentido atual; a dicotomia entre prefeito eleito e gestor profissional não reproduz a estrutura proposta."
+    },
+    "axis:representacao_33": {
+      "statement": "O Estado deve facilitar ao máximo o acesso às urnas nos dias de eleição, oferecendo transporte gratuito e locais próximos de votação.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "acesso ao voto",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Participação democrática não estabelece transporte eleitoral gratuito e distribuição de seções."
+    },
+    "axis:representacao_34": {
+      "statement": "Questões fiscais, penais e diplomáticas complexas jamais deveriam ser submetidas a plebiscito ou decisão direta dos eleitores.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "plebiscito",
+      "refs": [
+        "federal",
+        "recall"
+      ],
+      "rationale": "Cole usa delegação para grandes escalas e Hobson critica plebiscitos usados como obstrução; não se estabelece proibição absoluta para temas complexos."
+    },
+    "axis:representacao_35": {
+      "statement": "Minorias parlamentares devem ter garantia constitucional de abrir investigações sobre atos e gastos do governo, mesmo contra a vontade da maioria.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "oposição",
+      "refs": [
+        "sovereignty",
+        "speech"
+      ],
+      "rationale": "Controle cidadão não especifica prerrogativa de minorias parlamentares em investigação."
+    },
+    "axis:representacao_36": {
+      "statement": "O orçamento anual deveria ser elaborado e executado exclusivamente pela equipe técnica do Executivo, sem emendas de parlamentares.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "controle orçamentário",
+      "refs": [
+        "finance",
+        "budget"
+      ],
+      "rationale": "Orçamento é matéria de decisão e negociação representativa, não competência exclusiva da equipe técnica executiva. Emendas parlamentares modernas não são prescritas."
+    },
+    "axis:representacao_37": {
+      "statement": "Candidatos a cargos públicos deveriam ser escolhidos em votações prévias abertas aos eleitores ou filiados, e não por dirigentes fechados.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "partidos",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Escolha democrática de representantes não estabelece primárias partidárias abertas."
+    },
+    "axis:representacao_38": {
+      "statement": "Tribunais não deveriam ter poder para barrar políticas prioritárias decididas pelo chefe de Estado em nome do interesse nacional.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "justiça",
+      "refs": [
+        "justice",
+        "sovereignty"
+      ],
+      "rationale": "Cole atribui interpretação constitucional final à comuna, não ao chefe pessoal de Estado; não se deduz veto judicial a toda política prioritária."
+    },
+    "axis:representacao_39": {
+      "statement": "As Forças Armadas e as agências de inteligência devem estar submetidas a rigorosa fiscalização civil e parlamentar permanente.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "controle civil",
+      "refs": [
+        "defence",
+        "sovereignty"
+      ],
+      "rationale": "Subordinação de forças armadas à autoridade cidadã é documentada, mas fiscalização parlamentar permanente e agências de inteligência são proposição composta."
+    },
+    "axis:representacao_40": {
+      "statement": "Uma câmara revisora formada por cientistas, juristas e ex-estadistas não eleitos melhoraria a qualidade das leis do país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "segunda câmara",
+      "refs": [
+        "sovereignty",
+        "leaders"
+      ],
+      "rationale": "Hobson critica uma câmara de notáveis usada para impedir decisão eleitoral; não resolve órgão consultivo de especialistas nem toda forma de revisão legislativa."
+    },
+    "axis:representacao_41": {
+      "statement": "Sistemas eletrônicos de votação e apuração devem permitir auditoria pública independente para fortalecer a confiança social nos resultados.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "eleições digitais",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Integridade de votação eletrônica e mecanismos de auditoria digital não são tratados pelas fontes."
+    },
+    "axis:representacao_42": {
+      "statement": "Consultas públicas e debates parlamentares extensos atrasam obras urgentes e deveriam ser dispensados em projetos prioritários do Executivo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "deliberação",
+      "refs": [
+        "program",
+        "local"
+      ],
+      "rationale": "Participação dos afetados é central, mas não se define dispensa de consultas e debates em projetos urgentes ou seus prazos."
+    },
+    "axis:representacao_43": {
+      "statement": "Grandes obras urbanas que transformem bairros inteiros só devem avançar após audiências públicas deliberativas com os moradores afetados.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "participação local",
+      "refs": [
+        "local",
+        "recall"
+      ],
+      "rationale": "A comunidade deve poder influir em questões urbanas; não há requisito de audiências deliberativas prévias para toda grande obra."
+    },
+    "axis:representacao_44": {
+      "statement": "Um sistema político guiado por uma única organização nacional coesa funciona melhor do que a disputa permanente entre múltiplos grupos rivais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "partidos",
+      "refs": [
+        "program",
+        "diffusion",
+        "federal"
+      ],
+      "rationale": "Pluralidade de funções é central, mas a comparação entre partido único e grupos políticos rivais não foi tratada nessa forma."
+    },
+    "axis:representacao_45": {
+      "statement": "O Parlamento deve conservar mecanismos efetivos para afastar chefes de governo que violem a Constituição ou obstruam outros Poderes.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "destituição executiva",
+      "refs": [
+        "recall",
+        "sovereignty"
+      ],
+      "rationale": "Recall e autoridade cidadã não equivalem à figura jurídica de impeachment parlamentar por violações constitucionais."
+    },
+    "axis:representacao_46": {
+      "statement": "Campanhas eleitorais competitivas desperdiçam recursos e dividem a nação, sendo preferível uma transição planejada pela própria cúpula dirigente.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "legitimidade democrática",
+      "refs": [
+        "recall",
+        "federal",
+        "program"
+      ],
+      "rationale": "Sucessão pela própria cúpula substituindo escolha dos governados contraria autogoverno; não se atribui apoio a todo modelo de campanha competitiva."
+    },
+    "axis:representacao_47": {
+      "statement": "Parlamentares eleitos deveriam ser obrigados por lei a prestar contas periodicamente em assembleias abertas aos eleitores de sua região.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "prestação de contas",
+      "refs": [
+        "recall",
+        "budget"
+      ],
+      "rationale": "Cole prevê relatórios regulares em reuniões dos bairros e controle pelos representados. A transposição é condicional, não uma lei parlamentar territorial universal."
+    },
+    "axis:representacao_48": {
+      "statement": "Reitores de universidades públicas e dirigentes de órgãos estatais devem ser nomeados livremente pelo governo, sem eleições internas.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "autonomia profissional",
+      "refs": [
+        "schools",
+        "sovereignty",
+        "leaders"
+      ],
+      "rationale": "Autogoverno educacional e departamental contraria livre nomeação unilateral pelo governo; preserva qualificação e atribuição funcional. Reduzir intensidade anterior."
+    },
+    "axis:representacao_49": {
+      "statement": "Chefes do Executivo devem cumprir mandato único, sem direito a reeleição consecutiva, para impedir a perpetuação pessoal no poder.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "mandatos",
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Não se estabelece mandato único ou vedação de reeleição consecutiva."
+    },
+    "axis:representacao_50": {
+      "statement": "Deveria existir um Conselho de Estado permanente e não eleito com poder de intervir caso governantes eleitos comprometam a estabilidade nacional.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "limites do poder pessoal",
+      "refs": [
+        "sovereignty",
+        "diffusion"
+      ],
+      "rationale": "Instância permanente não eleita com poder de intervir contra governantes eleitos por estabilidade é incompatível com direção cidadã e distribuição democrática; não exclui revisão constitucional definida democraticamente."
+    }
+  }
+}
