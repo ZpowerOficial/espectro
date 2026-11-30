@@ -9,6 +9,7 @@ import '../domain/models/study_relations.dart';
 import '../domain/models/political_models.dart';
 import 'models.dart';
 import 'strict_json.dart';
+import 'startup_trace.dart';
 
 /// Conteúdo embarcado do Espectro: dimensões bipolares, tríades, banco expandido
 /// de perguntas, catálogo calibrado de correntes ideológicas e Atlas Político
@@ -130,9 +131,11 @@ class AppData {
       'study_media.json',
       'study_relations_extended.json',
     ];
+    markStartup('asset-read-start');
     final loaded = await Future.wait(
       files.map((file) => _tryLoad(source, 'assets/data/$file')),
     );
+    markStartup('asset-read-end');
     final rawAssets = Map<String, String?>.fromIterables(files, loaded);
     String requiredAsset(String file) {
       final raw = rawAssets[file];
@@ -142,6 +145,7 @@ class AppData {
       return raw;
     }
 
+    markStartup('parse-questions-start');
     final Object? twelveRaw = jsonDecode(
       requiredAsset('twelve_axes.json'),
     );
@@ -224,6 +228,8 @@ class AppData {
       questions: allSixQuestions,
     );
 
+    markStartup('parse-questions-end');
+    markStartup('parse-catalog-start');
     final Object? currentsRaw = jsonDecode(
       requiredAsset('ideological_currents.json'),
     );
@@ -286,6 +292,8 @@ class AppData {
       atlas = _mergeExternalAtlas(atlas, external);
     }
 
+    markStartup('parse-catalog-end');
+    markStartup('parse-media-start');
     final portraits = <String, StudyPortrait>{};
     final mediaRaw = rawAssets['study_media.json'];
     if (mediaRaw != null) {
@@ -316,6 +324,7 @@ class AppData {
         registerExtendedStudyRelations(parsed);
       }
     }
+    markStartup('parse-media-end');
     return AppData(
       portraits: Map.unmodifiable(portraits),
       twelveAxes: mergedTwelve,
