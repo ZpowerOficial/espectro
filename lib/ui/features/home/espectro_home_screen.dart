@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 
 import '../../../data/models.dart' as data;
@@ -401,7 +402,9 @@ class EspectroHomeScreen extends StatelessWidget {
 
                 return ListView(
                   // ignore: deprecated_member_use
-                  cacheExtent: 1200,
+                  // Mobile Web should not build and paint a full extra screen
+                  // of heavy charts and cards during the first viewport.
+                  cacheExtent: kIsWeb && !wide ? 250 : 1200,
                   padding: EdgeInsets.fromLTRB(
                     EspectroLayout.pageHorizontalPadding,
                     wide ? EspectroLayout.pageTopPadding : 16,
@@ -844,9 +847,7 @@ class _ObservatoryCoverHero extends StatefulWidget {
 class _ObservatoryCoverHeroState extends State<_ObservatoryCoverHero> {
   StudySubject? _focusedCurrent;
 
-  late final List<StudySubject> _currents = widget.catalog.subjects
-      .where((StudySubject s) => s.kind == 'current')
-      .toList(growable: false);
+  List<StudySubject> get _currents => widget.catalog.currentSubjects;
 
   @override
   void initState() {

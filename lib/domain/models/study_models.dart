@@ -296,30 +296,74 @@ class StudyMatch {
 }
 
 class _BaseStudyCatalogCache {
-  _BaseStudyCatalogCache(AppData data) {
-    baseSubjects = List.unmodifiable([
-      for (final current in data.catalog.currents)
-        StudySubject.fromCurrent(current),
-      for (final kind in AtlasKind.values)
-        for (final entry in data.atlas.entriesFor(kind))
-          StudySubject.fromEntry(
-            entry,
-            photoOverride:
-                data.portraits['${kind.name}:${entry.id}']?.assetPath,
-          ),
-    ]);
-    byKey = {for (final subject in baseSubjects) subject.key: subject};
-    byRawId = {
-      for (final subject in baseSubjects) ...{
-        if (subject.current != null) subject.current!.id: subject,
-        if (subject.entry != null) subject.entry!.id: subject,
-      },
-    };
+  _BaseStudyCatalogCache(this.data);
+
+  final AppData data;
+  final _currents = Map<IdeologicalCurrent, StudySubject>.identity();
+  final _entries = Map<AtlasEntry, StudySubject>.identity();
+
+  StudySubject _currentSubject(IdeologicalCurrent current) =>
+      _currents.putIfAbsent(current, () => StudySubject.fromCurrent(current));
+
+  StudySubject _entrySubject(AtlasKind kind, AtlasEntry entry) =>
+      _entries.putIfAbsent(
+        entry,
+        () => StudySubject.fromEntry(
+          entry,
+          photoOverride: data.portraits['${kind.name}:${entry.id}']?.assetPath,
+        ),
+      );
+
+  // The home map uses currents and a handful of named profiles. Do not copy
+  // every atlas entry's axes, triads and highlights until a consumer needs it.
+  late final List<StudySubject> currentSubjects = List.unmodifiable([
+    for (final current in data.catalog.currents) _currentSubject(current),
+  ]);
+
+  late final List<StudySubject> baseSubjects = List.unmodifiable([
+    ...currentSubjects,
+    for (final kind in AtlasKind.values)
+      for (final entry in data.atlas.entriesFor(kind))
+        _entrySubject(kind, entry),
+  ]);
+
+  late final Map<String, IdeologicalCurrent> _currentsByKey = {
+    for (final current in data.catalog.currents)
+      'current:${current.id}': current,
+  };
+
+  late final Map<String, (AtlasKind, AtlasEntry)> _entriesByKey = {
+    for (final kind in AtlasKind.values)
+      for (final entry in data.atlas.entriesFor(kind))
+        '${entry.kind.name}:${entry.id}': (kind, entry),
+  };
+
+  // Preserve the old raw-ID collision rule: later catalog entries win, but a
+  // fully qualified key always takes precedence over a raw ID.
+  late final Map<String, String> _rawIdToKey = {
+    for (final current in data.catalog.currents)
+      current.id: 'current:${current.id}',
+    for (final kind in AtlasKind.values)
+      for (final entry in data.atlas.entriesFor(kind))
+        entry.id: '${entry.kind.name}:${entry.id}',
+  };
+
+  StudySubject? _findQualified(String key) {
+    if (key.startsWith('current:')) {
+      final current = _currentsByKey[key];
+      return current == null ? null : _currentSubject(current);
+    }
+    final pair = _entriesByKey[key];
+    return pair == null ? null : _entrySubject(pair.$1, pair.$2);
   }
 
-  late final List<StudySubject> baseSubjects;
-  late final Map<String, StudySubject> byKey;
-  late final Map<String, StudySubject> byRawId;
+  StudySubject? find(String key) {
+    final direct = _findQualified(key);
+    if (direct != null) return direct;
+    final qualified = _rawIdToKey[key];
+    return qualified == null ? null : _findQualified(qualified);
+  }
+
   final Map<String, String> searchText = {};
   final Map<String, List<StudyMatch>> relatedAllCache = {};
 }
@@ -327,23 +371,10 @@ class _BaseStudyCatalogCache {
 /// Search and comparison over the existing offline catalog, without changing
 /// the scoring/compatibility engines used by personal evaluation reports.
 class StudyCatalog {
-  StudyCatalog(this.data, {List<EvaluationRecord> records = const []}) {
-    final cache = _cacheFor(data);
-    _cache = cache;
-    if (records.isEmpty) {
-      subjects = cache.baseSubjects;
-      _byKey = cache.byKey;
-    } else {
-      final evalSubjects = [
+  StudyCatalog(this.data, {List<EvaluationRecord> records = const []})
+    : _evaluationSubjects = [
         for (final record in records) StudySubject.fromEvaluation(record),
       ];
-      subjects = List.unmodifiable([...cache.baseSubjects, ...evalSubjects]);
-      _byKey = {
-        ...cache.byKey,
-        for (final s in evalSubjects) s.key: s,
-      };
-    }
-  }
 
   static final Expando<_BaseStudyCatalogCache> _baseCaches =
       Expando<_BaseStudyCatalogCache>('StudyCatalogBaseCache');
@@ -358,9 +389,19 @@ class StudyCatalog {
   }
 
   final AppData data;
-  late final _BaseStudyCatalogCache _cache;
-  late final List<StudySubject> subjects;
-  late final Map<String, StudySubject> _byKey;
+  final List<StudySubject> _evaluationSubjects;
+  late final _BaseStudyCatalogCache _cache = _cacheFor(data);
+  late final Map<String, StudySubject> _evaluationsByKey = {
+    for (final subject in _evaluationSubjects) subject.key: subject,
+  };
+
+  /// Complete ordered catalog; only materialized for consumers such as search
+  /// or ranking. Current-only consumers can use [currentSubjects].
+  late final List<StudySubject> subjects = _evaluationSubjects.isEmpty
+      ? _cache.baseSubjects
+      : List.unmodifiable([..._cache.baseSubjects, ..._evaluationSubjects]);
+
+  List<StudySubject> get currentSubjects => _cache.currentSubjects;
 
   String _searchTextFor(StudySubject subject) {
     return _cache.searchText.putIfAbsent(
@@ -399,16 +440,8 @@ class StudyCatalog {
       'avaliação continuam disponíveis no relatório pessoal. O índice não '
       'estabelece influência histórica, identidade política nem probabilidade.';
 
-  StudySubject? find(String key) {
-    final direct = _byKey[key] ?? _cache.byRawId[key];
-    if (direct != null) return direct;
-    for (final s in subjects) {
-      if (s.entry?.id == key || s.current?.id == key || s.key == key) {
-        return s;
-      }
-    }
-    return null;
-  }
+  StudySubject? find(String key) =>
+      _evaluationsByKey[key] ?? _cache.find(key);
 
   List<String> get families =>
       (subjects.map((s) => s.family).where((f) => f.isNotEmpty).toSet().toList()
