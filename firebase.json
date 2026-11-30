@@ -42,6 +42,19 @@
         ]
       },
       {
+        "source": "/release.json",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json; charset=utf-8"
+          },
+          {
+            "key": "Cache-Control",
+            "value": "no-store"
+          }
+        ]
+      },
+      {
         "source": "/ads.txt",
         "headers": [
           {
