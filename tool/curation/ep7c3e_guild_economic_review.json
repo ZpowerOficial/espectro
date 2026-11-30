@@ -1,0 +1,1567 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c3e-economic-review",
+  "currentId": "socialismo_guildista",
+  "bankSha256": "64830c23127b1edc56fa5469f12e0464fd0af313849e112812665f0b6728eaef",
+  "scope": "Núcleo da tradição britânica madura (1915–1922), com posições autorais identificadas e sem generalizar a fases posteriores.",
+  "decision": "diagnostic_only",
+  "sources": {
+    "objects": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "definição dos objetivos da National Guilds League e parágrafos sobre democracia funcional",
+      "access": "verbete HTML integral reaberto",
+      "fact": "Extinguir sistema salarial e instituir autogoverno industrial democrático articulado a outras organizações funcionais."
+    },
+    "ownership": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "parágrafos sobre propriedade comunal, administração estatal e controle de política pelos consumidores",
+      "access": "verbete HTML integral reaberto",
+      "fact": "Meios de produção, distribuição e troca passam à propriedade comunal; administração por trabalhadores, com voz política de cidadãos-consumidores; rejeita administração burocrática estatal direta."
+    },
+    "transition": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "parágrafos sobre nacionalização, encroaching control e collective contract",
+      "access": "verbete HTML integral reaberto",
+      "fact": "Apoio à nacionalização de minas e ferrovias com gestão democrática, avanço gradual de controle e contrato coletivo sindical; divergências de métodos políticos."
+    },
+    "building": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "relato das Building Guilds, contratos de 1920–1921",
+      "access": "verbete HTML integral reaberto",
+      "fact": "Construção para autoridades públicas ao custo, sem distribuição de lucro ou dividendos aos trabalhadores; garantia laboral e manutenção salarial."
+    },
+    "maintenance": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "parágrafos sobre continuous pay, industrial maintenance e free communal service",
+      "access": "verbete HTML integral reaberto",
+      "fact": "Segurança material contínua de quem se dispõe a servir, inclusive reserva de trabalho; produção voltada à comunidade, não ganho privado."
+    },
+    "civic": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920; reimpressão 1921)",
+      "locator": "cap. VI, pp. 106–110 e 113–114",
+      "access": "texto extraído do fac-símile reaberto; capturas de páginas relevantes indisponíveis",
+      "fact": "Guildas profissionais de educação, medicina, saneamento e cultura, articuladas com conselhos eleitos de cidadãos, autonomia de gestão e finalidade cívica; diversidade e profissões independentes admitidas."
+    },
+    "pay": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920; reimpressão 1921)",
+      "locator": "cap. IV, pp. 72–76",
+      "access": "texto extraído do fac-símile reaberto; captura da p. 74 indisponível",
+      "fact": "Igualdade de renda é horizonte gradual, não condição inicial. Garantia de renda na doença, ociosidade e aposentadoria; guildas abertas, requisitos técnicos permitidos e fiscalização de restrições de ingresso."
+    },
+    "prices": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920; reimpressão 1921)",
+      "locator": "cap. VIII, pp. 141–143",
+      "access": "texto extraído do fac-símile reaberto; captura da p. 142 indisponível",
+      "fact": "Preço proposto a partir dos custos, negociado por guildas e organizações de consumidores; comuna arbitra impasses e pode decidir preços acima ou abaixo de custo por razões sociais."
+    },
+    "capital": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920; reimpressão 1921)",
+      "locator": "cap. VIII, pp. 143–148",
+      "access": "texto extraído do fac-símile reaberto; capturas das pp. 144 e 147 indisponíveis",
+      "fact": "Alocação de recursos e capital por orçamentos das guildas, revisão dos conselhos e ratificação comunal; crédito e moeda regulados pela comuna; sistema bancário geral comunal. Grande parte do trabalho financeiro permanece descentralizada."
+    },
+    "fiscal": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920; reimpressão 1921)",
+      "locator": "cap. VIII, pp. 145–147",
+      "access": "texto extraído do fac-símile reaberto; capturas indisponíveis",
+      "fact": "Custos comuns cobrados na fonte às guildas; comuna define renda de quem não recebe de entidade funcional, aloca excedentes. Tributação individual é excepcional no modelo final."
+    },
+    "farm": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920; reimpressão 1921)",
+      "locator": "cap. IX, pp. 163–166",
+      "access": "texto extraído do fac-símile reaberto; seção explicitamente pessoal e provisória",
+      "fact": "Cole admite agricultura em grande e pequena escala, inclusive pequenas explorações familiares sob salvaguardas e organização cooperativa; não fixa uma reforma agrária contemporânea."
+    },
+    "hobsonPrices": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "prefácio, pp. xiv–xv",
+      "access": "texto extraído reaberto; tentativa de captura do PDF falhou",
+      "fact": "Preços sociais de bens-chave podem divergir dos custos; manutenção do trabalho é encargo produtivo e preço exige autoridade consciente além do mercado."
+    },
+    "hobsonConsumer": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. II, pp. 23–25, 30–32; cap. IV, pp. 59–62",
+      "access": "texto extraído reaberto; captura do PDF indisponível",
+      "fact": "Distingue cidadania de consumo, confia mais no produtor e na guilda distributiva do que Cole, reserva autoridade estatal à política pública e prefere intervenção estatal em último recurso."
+    },
+    "hobsonCredit": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "parte sobre influência da guerra no trabalho, pp. 237–238, 246–251; discussão de crédito, pp. 279–280",
+      "access": "texto extraído reaberto; captura do PDF indisponível",
+      "fact": "Crédito baseado na capacidade produtiva, organizado pelo trabalho e grupos industriais; nacionalização bancária sem reformar o fundamento do crédito é insuficiente. Discute experiência monetária de guerra, não regra fiscal anticíclica moderna."
+    },
+    "hobsonTax": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "The Equities of Expropriation, pp. 285–287",
+      "access": "texto extraído reaberto; captura do PDF indisponível",
+      "fact": "Critica indenização fabiana seguida de recuperação via imposto de renda progressivo; no sistema final tributo de renda desaparece quando guildas financiam tesouro. Admite consideração pelo valor real e proteção da propriedade legitimamente recebida."
+    }
+  },
+  "decisions": {
+    "axis:controle_01": {
+      "statement": "O governo deve planejar setores estratégicos como energia, moradia e indústria.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "coordenação coletiva",
+      "refs": [
+        "capital",
+        "prices",
+        "ownership"
+      ],
+      "rationale": "Cole prevê alocação de recursos para setores e serviços via comuna e guildas. Interpretar planejamento governamental como decisão pública funcional, não gestão estatal direta; posição condicional."
+    },
+    "axis:controle_02": {
+      "statement": "Preços e salários deveriam ser definidos pelo mercado, sem intervenção do governo.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "preços e renda",
+      "refs": [
+        "prices",
+        "pay",
+        "hobsonPrices"
+      ],
+      "rationale": "Ambos rejeitam preços e remuneração deixados apenas ao mercado. A autoridade econômica não se reduz ao governo político; reduzir intensidade por essa distinção."
+    },
+    "axis:controle_03": {
+      "statement": "O Banco Central deve obedecer ao governo eleito, e não agir com independência total.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "moeda e crédito",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Controle comunal de moeda e crédito não estabelece hierarquia entre governo eleito e banco central independente no regime contemporâneo."
+    },
+    "axis:controle_04": {
+      "statement": "Empresas devem definir relações de trabalho com o mínimo de interferência do governo.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "trabalho",
+      "refs": [
+        "objects",
+        "ownership",
+        "transition",
+        "hobsonConsumer"
+      ],
+      "rationale": "Empresas patronais não têm autonomia irrestrita sobre trabalho, mas guildas são autônomas frente ao Estado. O item não distingue ingerência governamental de controle sindical; retirar inferência anterior."
+    },
+    "axis:controle_05": {
+      "statement": "Grandes fortunas devem pagar mais impostos para financiar políticas públicas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tributação",
+      "refs": [
+        "fiscal",
+        "hobsonTax"
+      ],
+      "rationale": "Oposição à riqueza capitalista não define imposto sobre grandes fortunas; o modelo projeta cobrança às guildas."
+    },
+    "axis:controle_06": {
+      "statement": "A carga tributária deveria ser reduzida para estimular o crescimento econômico.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tributação",
+      "refs": [
+        "fiscal",
+        "hobsonTax"
+      ],
+      "rationale": "Não há tese sobre efeito de reduzir carga tributária contemporânea no crescimento econômico."
+    },
+    "axis:controle_07": {
+      "statement": "O Estado deve subsidiar indústrias nacionais estratégicas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "política industrial",
+      "refs": [
+        "capital",
+        "ownership"
+      ],
+      "rationale": "Alocação coletiva de recursos não estabelece subsídios estatais a indústrias nacionais existentes."
+    },
+    "axis:controle_08": {
+      "statement": "A preservação de empregos deve ter prioridade sobre aumentos do salário mínimo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "trabalho",
+      "refs": [
+        "maintenance",
+        "pay"
+      ],
+      "rationale": "Continuidade de renda e acesso ao trabalho são centrais, mas a doutrina não resolve o trade-off empírico salário mínimo versus emprego."
+    },
+    "axis:controle_09": {
+      "statement": "Em crises graves, o governo deve poder congelar o valor dos aluguéis.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "preços",
+      "refs": [
+        "prices",
+        "building"
+      ],
+      "rationale": "Preço social pode ser estabelecido coletivamente, sem regra de congelamento emergencial de aluguéis."
+    },
+    "axis:controle_10": {
+      "statement": "O governo não deveria congelar preços, mesmo em períodos de inflação alta.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "preços e inflação",
+      "refs": [
+        "prices",
+        "hobsonPrices",
+        "hobsonCredit"
+      ],
+      "rationale": "Preços negociados e socialmente ajustados não determinam congelamento de preços durante inflação."
+    },
+    "axis:controle_11": {
+      "statement": "O governo deveria escolher e apoiar empresas campeãs nacionais em setores estratégicos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "política industrial",
+      "refs": [
+        "ownership",
+        "capital"
+      ],
+      "rationale": "O modelo de guildas não define escolha estatal de campeãs privadas nacionais."
+    },
+    "axis:controle_12": {
+      "statement": "Criptomoedas como o Bitcoin deveriam poder competir livremente com o dinheiro do governo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "moeda e crédito",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Crédito e moeda comunais não especificam competição de criptomoedas contemporâneas."
+    },
+    "axis:controle_13": {
+      "statement": "Prefiro uma economia planejada pelo Estado a uma economia de livre mercado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "coordenação coletiva",
+      "refs": [
+        "ownership",
+        "capital",
+        "hobsonConsumer"
+      ],
+      "rationale": "A dicotomia economia planejada pelo Estado versus livre mercado omite a alternativa explícita de coordenação comunal descentralizada e autogoverno. Não atribuir sinal."
+    },
+    "axis:controle_14": {
+      "statement": "O Estado deveria evitar novas regulações sobre a atividade econômica.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "regulação",
+      "refs": [
+        "ownership",
+        "hobsonConsumer"
+      ],
+      "rationale": "Limites à interferência estatal e autogoverno não estabelecem presunção geral contra toda nova regulação econômica."
+    },
+    "axis:controle_15": {
+      "statement": "Em recessão, o governo deve gastar mais para reaquecer a economia, mesmo aumentando a dívida.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "política macroeconômica",
+      "refs": [
+        "hobsonCredit",
+        "capital"
+      ],
+      "rationale": "Hobson discute crédito e inflação durante a guerra, não expansão fiscal deficitária em recessão moderna."
+    },
+    "axis:controle_16": {
+      "statement": "O Banco Central deve decidir a taxa de juros sem precisar de aprovação do governo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "moeda e crédito",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Controle comunal do crédito não estabelece independência institucional de autoridade monetária para fixar juros."
+    },
+    "axis:controle_17": {
+      "statement": "O governo deve poder controlar a taxa de câmbio para proteger a economia nacional.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "moeda e crédito",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "A rejeição de controle financeiro capitalista não define regime cambial ou intervenção cambial protetiva."
+    },
+    "axis:controle_18": {
+      "statement": "O Banco Central deveria ser abolido, deixando a moeda e os juros para o mercado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "moeda e crédito",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Cole prevê controle comunal da moeda e da emissão de crédito, incompatível com deixar moeda e juros exclusivamente ao mercado; não se atribui defesa de banco central com desenho atual. Hobson é contrapeso sobre crédito de grupos, não corroboração da instituição."
+    },
+    "axis:controle_19": {
+      "statement": "Prefiro um salário mínimo definido por lei à livre negociação dos salários.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "trabalho",
+      "refs": [
+        "pay",
+        "transition"
+      ],
+      "rationale": "Escalas remuneratórias coletivamente revistas e abolição salarial não equivalem a salário mínimo legal em vez de negociação coletiva."
+    },
+    "axis:controle_20": {
+      "statement": "Quem tem dinheiro deve poder mandá-lo para fora do país sem pedir licença ao governo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "moeda e crédito",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Controle da emissão e crédito não estabelece licença governamental para toda remessa individual ao exterior."
+    },
+    "axis:controle_21": {
+      "statement": "O governo deve manter estoques reguladores de grãos e alimentos para estabilizar os preços da cesta básica na entressafra.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "preços",
+      "refs": [
+        "prices",
+        "farm"
+      ],
+      "rationale": "Alocação agrícola e preços sociais não fixam política de estoques reguladores de grãos na entressafra."
+    },
+    "axis:controle_22": {
+      "statement": "Preços dinâmicos que sobem nos horários de alta procura são a forma mais eficiente de equilibrar oferta e consumo.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "preços",
+      "refs": [
+        "prices",
+        "hobsonPrices"
+      ],
+      "rationale": "O modelo rejeita o mercado como único formador de preços, mas não demonstra comparação de eficiência de precificação dinâmica em horários de pico."
+    },
+    "axis:controle_23": {
+      "statement": "Metas estatais de longo prazo devem orientar onde o crédito bancário e os grandes investimentos produtivos serão aplicados no país.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "coordenação coletiva",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Cole explicitamente compatibiliza orçamentos, investimentos e emissão de crédito com alocação coletiva de recursos. A analogia com metas estatais de longo prazo é condicional e não implica bancos submetidos a ministro; Hobson privilegia crédito produtivo."
+    },
+    "axis:controle_24": {
+      "statement": "Bancos e grandes corporações mal administrados devem ir à falência livremente, sem jamais receber socorro financeiro do governo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "política financeira",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "A reorganização do crédito não resolve política de socorro financeiro a bancos e corporações no capitalismo."
+    },
+    "axis:controle_25": {
+      "statement": "Uma agência pública deve fixar o preço máximo que laboratórios e farmácias podem cobrar por medicamentos no varejo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "preços e saúde",
+      "refs": [
+        "civic",
+        "prices"
+      ],
+      "rationale": "Preços sociais e guildas médicas não estabelecem agência varejista e teto específico de medicamentos."
+    },
+    "axis:controle_26": {
+      "statement": "A exigência de registro em conselhos profissionais para exercer a maioria das ocupações funciona como reserva de mercado e deveria acabar.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "profissões",
+      "refs": [
+        "pay",
+        "civic"
+      ],
+      "rationale": "Cole permite qualificação e fiscalização de restrição de entrada, não legitima toda licença de conselho profissional nem propõe sua extinção geral."
+    },
+    "axis:controle_27": {
+      "statement": "A lei deve obrigar os bancos privados a direcionar parte dos depósitos a empréstimos com juros menores para moradia e agricultura.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "moeda e crédito",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Crédito organizado coletivamente não determina percentual de depósitos privados destinado a empréstimos rurais e habitacionais."
+    },
+    "axis:controle_28": {
+      "statement": "Negócios de baixo risco deveriam abrir as portas imediatamente, sem depender de alvarás ou licenças prévias do poder público.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "regulação",
+      "refs": [
+        "pay",
+        "civic"
+      ],
+      "rationale": "Abertura das guildas e critérios de qualificação não definem alvarás prévios para negócios classificados como de baixo risco."
+    },
+    "axis:controle_29": {
+      "statement": "O Estado deve impor um teto legal rígido sobre os juros cobrados por instituições financeiras em cartões e empréstimos pessoais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "moeda e crédito",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Controle do crédito e crítica à finança não determinam teto legal rígido de juros de cartão e empréstimos pessoais."
+    },
+    "axis:controle_30": {
+      "statement": "Todo subsídio estatal ou incentivo fiscal concedido a setores específicos distorce a concorrência e deveria ser extinto.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "política industrial",
+      "refs": [
+        "capital",
+        "prices"
+      ],
+      "rationale": "O ajuste social de preços e alocação não determina se todo incentivo fiscal ou subsídio setorial deve ser abolido numa economia concorrencial."
+    },
+    "axis:controle_31": {
+      "statement": "Plataformas digitais de transporte e entrega devem cumprir tarifas mínimas e regras de remuneração definidas pelo poder público.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "trabalho",
+      "refs": [
+        "transition",
+        "pay",
+        "prices"
+      ],
+      "rationale": "Negociação coletiva e preço social não estabelecem regulação específica de plataformas digitais, tarifas mínimas e remuneração pública."
+    },
+    "axis:controle_32": {
+      "statement": "Lojas, supermercados e farmácias devem ter liberdade total para funcionar em qualquer dia e horário, sem restrições municipais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "regulação",
+      "refs": [
+        "prices",
+        "civic"
+      ],
+      "rationale": "Não há regra sobre horários de funcionamento do comércio ou restrições municipais em todos os setores citados."
+    },
+    "axis:controle_33": {
+      "statement": "O governo deve operar fundos de estabilização para amortecer oscilações bruscas no preço dos combustíveis e do gás de cozinha.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "preços",
+      "refs": [
+        "prices",
+        "capital"
+      ],
+      "rationale": "A comuna pode ajustar preços por finalidade social, mas não se estabelece fundo de estabilização de combustíveis."
+    },
+    "axis:controle_34": {
+      "statement": "Qualquer empresa de ônibus ou aviação que cumpra padrões de segurança deve poder criar linhas e fixar tarifas sem autorização estatal.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "utilidades e preços",
+      "refs": [
+        "prices",
+        "capital",
+        "transition"
+      ],
+      "rationale": "Cole prevê negociação de preços e decisão coletiva de política e recursos, incompatíveis com autonomia irrestrita de operadores para linhas e tarifas. Aviação e licenciamento estatal são analogia, não regra específica."
+    },
+    "axis:controle_35": {
+      "statement": "O Estado deve bloquear fusões empresariais e desmembrar grandes grupos sempre que concentrarem fatia excessiva de um mercado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "política industrial",
+      "refs": [
+        "ownership",
+        "objects"
+      ],
+      "rationale": "Guildas industriais podem organizar setores amplos; oposição ao capital privado não estabelece limiar concorrencial de fusões ou desmembramentos."
+    },
+    "axis:controle_36": {
+      "statement": "A concorrência aberta e a avaliação dos consumidores disciplinam melhor as empresas do que agências reguladoras estatais.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "consumidores",
+      "refs": [
+        "ownership",
+        "hobsonConsumer",
+        "prices"
+      ],
+      "rationale": "Voz institucional dos consumidores e divergência sobre autoridade pública não demonstram superioridade empírica de concorrência ou agências reguladoras."
+    },
+    "axis:controle_37": {
+      "statement": "Prefeituras devem restringir o aluguel de imóveis por temporada em aplicativos para preservar a oferta de moradias permanentes.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "moradia",
+      "refs": [
+        "building",
+        "civic"
+      ],
+      "rationale": "Construção não lucrativa e planejamento urbano não estabelecem restrições a aluguel de temporada por aplicativos."
+    },
+    "axis:controle_38": {
+      "statement": "Eliminar limites municipais sobre a altura e a densidade dos edifícios é a melhor solução de mercado para baratear a moradia.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "moradia",
+      "refs": [
+        "building",
+        "civic",
+        "capital"
+      ],
+      "rationale": "Não há comparação de eficácia entre desregulação de densidade urbana e outros instrumentos de barateamento."
+    },
+    "axis:controle_39": {
+      "statement": "A transição para energias limpas exige metas obrigatórias e crédito estatal dirigido, sem esperar pelos sinais espontâneos do mercado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "política industrial",
+      "refs": [
+        "capital",
+        "ownership"
+      ],
+      "rationale": "Alocação coletiva de recursos não determina metas obrigatórias e crédito estatal para transição energética contemporânea."
+    },
+    "axis:controle_40": {
+      "statement": "Startups de inteligência artificial e finanças digitais devem poder lançar novos produtos sem depender de aprovação regulatória prévia.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "regulação tecnológica",
+      "refs": [
+        "capital",
+        "pay"
+      ],
+      "rationale": "Não há critério sobre aprovação prévia de produtos de inteligência artificial e finanças digitais."
+    },
+    "axis:controle_41": {
+      "statement": "Grandes empresas lucrativas deveriam precisar de negociação coletiva e aval público antes de efetuar demissões em massa.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "trabalho",
+      "refs": [
+        "transition",
+        "maintenance"
+      ],
+      "rationale": "Controle sindical e manutenção laboral são explícitos, mas aprovação pública prévia para demissões em massa não foi estabelecida; a proposição conjunta não é codificada."
+    },
+    "axis:controle_42": {
+      "statement": "Cidadãos e empresas deveriam ter liberdade para firmar contratos, aluguéis e salários em qualquer moeda estrangeira ou índice privado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "moeda e crédito",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Moeda comunal e crédito de produtores não resolvem liberdade contratual geral de indexação ou uso de moeda estrangeira."
+    },
+    "axis:controle_43": {
+      "statement": "O governo federal deve planejar incentivos e logística para instalar polos industriais nas regiões menos desenvolvidas do país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "política industrial",
+      "refs": [
+        "capital",
+        "ownership"
+      ],
+      "rationale": "Alocação regional de recursos não estabelece incentivos federais ou localização de polos industriais em regiões específicas."
+    },
+    "axis:controle_44": {
+      "statement": "Qualquer residência deveria poder escolher livremente de qual geradora comprar eletricidade, negociando tarifas em mercado aberto.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "utilidades e preços",
+      "refs": [
+        "ownership",
+        "prices"
+      ],
+      "rationale": "Propriedade comunal de utilidades não especifica competição varejista de eletricidade ou possibilidade de escolha entre fornecedores. Retirar analogia anterior."
+    },
+    "axis:controle_45": {
+      "statement": "Os reajustes anuais de planos de saúde e mensalidades escolares devem ficar sujeitos a tetos autorizados pelo poder público.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "preços e serviços cívicos",
+      "refs": [
+        "civic",
+        "prices"
+      ],
+      "rationale": "A coordenação de saúde e educação e preço social não determinam tetos anuais de mensalidades e planos privados."
+    },
+    "axis:controle_46": {
+      "statement": "Permitir que preços de itens escassos subam temporariamente após uma crise atrai novos fornecedores mais rápido do que o tabelamento.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "preços",
+      "refs": [
+        "prices",
+        "hobsonPrices"
+      ],
+      "rationale": "A rejeição da livre formação como princípio exclusivo não demonstra efeito comparativo de alta pós-crise versus tabelamento sobre entrada de fornecedores."
+    },
+    "axis:controle_47": {
+      "statement": "Operações financeiras especulativas de curtíssimo prazo na bolsa devem ser sobretaxadas para orientar o capital à produção real.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tributação",
+      "refs": [
+        "hobsonCredit",
+        "fiscal",
+        "hobsonTax"
+      ],
+      "rationale": "Crítica à finança capitalista não determina imposto sobre operações bursáteis de curtíssimo prazo."
+    },
+    "axis:controle_48": {
+      "statement": "Planos econômicos estatais falham porque nenhum órgão central consegue reunir as informações dispersas que os preços livres transmitem.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "coordenação coletiva",
+      "refs": [
+        "capital",
+        "hobsonConsumer",
+        "hobsonCredit"
+      ],
+      "rationale": "O modelo descentralizado é resposta institucional própria, não tese empírica sobre impossibilidade informacional de planos estatais nos termos contemporâneos."
+    },
+    "axis:controle_49": {
+      "statement": "O Estado deve garantir preços mínimos de compra na safra agrícola para proteger pequenos produtores contra quedas bruscas de mercado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "preços e agricultura",
+      "refs": [
+        "prices",
+        "farm"
+      ],
+      "rationale": "Preços sociais e organização de agricultores não estabelecem garantia estatal de preço mínimo de compra da safra."
+    },
+    "axis:controle_50": {
+      "statement": "Supermercados e varejistas deveriam poder vender medicamentos isentos de prescrição e combustíveis sem travas regulatórias setoriais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "regulação",
+      "refs": [
+        "civic",
+        "pay",
+        "ownership"
+      ],
+      "rationale": "Coordenação funcional de profissões e serviços não decide venda de medicamentos e combustíveis por supermercados sob normas setoriais."
+    },
+    "axis:economia_01": {
+      "statement": "Sou a favor de uma revolução para redistribuir o poder econômico concentrado nas mãos de poucos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "transformação econômica",
+      "refs": [
+        "objects",
+        "transition",
+        "ownership"
+      ],
+      "rationale": "Transformação profunda da distribuição de poder produtivo é constitutiva; a palavra revolução é interpretada economicamente, sem atribuir consenso sobre método político ou violência."
+    },
+    "axis:economia_02": {
+      "statement": "Serviços públicos deveriam ser prestados por empresas privadas quando houver concorrência.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "titularidade e gestão",
+      "refs": [
+        "objects",
+        "ownership"
+      ],
+      "rationale": "Transferir serviços à propriedade comunal com autogoverno rejeita prestação prioritariamente por empresas privadas capitalistas mesmo sob concorrência; não implica gestão ministerial."
+    },
+    "axis:economia_03": {
+      "statement": "Empresas consideradas estratégicas devem permanecer sob controle público.",
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "titularidade e gestão",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Controle público entendido como titularidade comunal e voz cidadã, não administração governamental direta; minas e ferrovias são exemplos explícitos."
+    },
+    "axis:economia_04": {
+      "statement": "A saúde deveria funcionar principalmente por meio da iniciativa privada.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "ownership"
+      ],
+      "rationale": "Cole articula guilda de medicina e conselhos de saúde; rejeita predomínio da empresa privada capitalista, sem excluir profissionais independentes."
+    },
+    "axis:economia_05": {
+      "statement": "Grandes empresas deveriam pertencer a seus trabalhadores, não a donos privados.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "titularidade e gestão",
+      "refs": [
+        "ownership",
+        "building"
+      ],
+      "rationale": "A alternativa trabalhadores versus donos privados é ambígua: os trabalhadores administram, mas o título é da comunidade e não exclusivamente do pessoal de cada empresa. Retirar a discordância anterior, que poderia ser lida como defesa do patronato."
+    },
+    "axis:economia_06": {
+      "statement": "Estradas e presídios deveriam poder ser administrados por empresas privadas.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "infraestrutura e justiça",
+      "refs": [
+        "ownership",
+        "transition",
+        "civic"
+      ],
+      "rationale": "Socialização de infraestrutura não resolve simultaneamente administração de estradas e presídios nem a possibilidade excepcional de contrato privado."
+    },
+    "axis:economia_07": {
+      "statement": "Quando o mercado exclui os pobres, o Estado deve assumir o serviço diretamente.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "serviços cívicos",
+      "refs": [
+        "ownership",
+        "civic",
+        "hobsonConsumer"
+      ],
+      "rationale": "O mercado excludente é criticado, mas assumir serviço diretamente pelo Estado não é a solução guildista típica. Não inferir regra para todo caso de exclusão no regime de transição."
+    },
+    "axis:economia_08": {
+      "statement": "A herança familiar deve ser protegida contra políticas de redistribuição de patrimônio.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "patrimônio pessoal",
+      "refs": [
+        "ownership",
+        "hobsonTax"
+      ],
+      "rationale": "Socializar meios produtivos não define proteção ou tributação de toda herança familiar; Hobson distingue valor real e propriedade legitimamente recebida."
+    },
+    "axis:economia_09": {
+      "statement": "Saúde, educação e água não deveriam funcionar sob a lógica do lucro.",
+      "priorAnswer": 2,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "serviço não lucrativo",
+      "refs": [
+        "ownership",
+        "objects",
+        "building",
+        "maintenance",
+        "civic"
+      ],
+      "rationale": "O princípio de serviço à comunidade, socialização e crítica ao lucro sustenta oposição à lógica lucrativa em serviços essenciais; não exige a mesma administração para os três."
+    },
+    "axis:economia_10": {
+      "statement": "Os impostos deveriam ser voluntários.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "financiamento coletivo",
+      "refs": [
+        "fiscal",
+        "hobsonTax"
+      ],
+      "rationale": "Ambos preveem encargos coletivos pagos por guildas para as funções comuns, incompatíveis com uma regra geral de contribuição meramente facultativa. Não implica imposto individual específico."
+    },
+    "axis:economia_11": {
+      "statement": "O Estado deveria garantir uma renda básica a todos os cidadãos necessitados.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "segurança material",
+      "refs": [
+        "fiscal",
+        "pay",
+        "maintenance"
+      ],
+      "rationale": "Cole prevê renda para pessoas não remuneradas por entidade funcional e garantia de subsistência; a transposição à renda de cidadãos necessitados é condicional, não renda universal incondicional do Estado."
+    },
+    "axis:economia_12": {
+      "statement": "A estabilidade vitalícia dos servidores públicos deveria ser reduzida ou eliminada.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "emprego público",
+      "refs": [
+        "pay",
+        "objects"
+      ],
+      "rationale": "Segurança econômica contínua e autogestão não fixam regime de estabilidade jurídica vitalícia de servidores."
+    },
+    "axis:economia_13": {
+      "statement": "O poder das grandes empresas privadas deveria ser limitado pelo Estado.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "poder empresarial",
+      "refs": [
+        "transition",
+        "ownership",
+        "hobsonConsumer"
+      ],
+      "rationale": "O fim do poder capitalista é central, mas o item atribui sua limitação ao Estado; encroaching control prioriza organização dos trabalhadores. Não determina instrumento regulatório estatal na transição."
+    },
+    "axis:economia_14": {
+      "statement": "Auxílios como o Bolsa Família deveriam ter prazo máximo de duração.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "transferências",
+      "refs": [
+        "maintenance",
+        "pay",
+        "fiscal"
+      ],
+      "rationale": "Manutenção não estabelece duração ou condições de um programa de transferência de renda contemporâneo."
+    },
+    "axis:economia_15": {
+      "statement": "O Brasil deveria redistribuir grandes propriedades rurais por meio de uma reforma agrária.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "terra",
+      "refs": [
+        "farm",
+        "ownership"
+      ],
+      "rationale": "A proposta rural de Cole é pessoal e provisória e admite diferentes escalas. Não há regra sobre redistribuição de grandes propriedades brasileiras."
+    },
+    "axis:economia_16": {
+      "statement": "Trabalhadores deveriam negociar salários diretamente com os empregadores, sem sindicatos.",
+      "priorAnswer": -2,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "trabalho",
+      "refs": [
+        "objects",
+        "transition",
+        "maintenance"
+      ],
+      "rationale": "Contrato coletivo e superação da relação salarial patronal são princípios explícitos; negociação sem sindicatos contraria a estratégia comum."
+    },
+    "axis:economia_17": {
+      "statement": "Bancos públicos devem continuar financiando o desenvolvimento do país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "crédito",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Cole propõe crédito comunal; Hobson, crédito produtivo organizado pelo trabalho. Nenhum define política de manter bancos públicos de desenvolvimento existentes."
+    },
+    "axis:economia_18": {
+      "statement": "A propriedade privada deve ser respeitada mesmo quando gera muita desigualdade.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "titularidade e gestão",
+      "refs": [
+        "ownership",
+        "objects",
+        "hobsonTax"
+      ],
+      "rationale": "A preservação absoluta da propriedade produtiva capitalista que concentra poder contraria a doutrina. Reduzir intensidade por amplitude da expressão propriedade privada, que pode incluir bens pessoais."
+    },
+    "axis:economia_19": {
+      "statement": "Prefiro manter estatais sob controle público, mesmo que possam ser vendidas pelo valor de mercado.",
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "titularidade e gestão",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Manter propriedade comunal de meios produtivos é compatível com apoio à nacionalização, mas gestão estatal direta e preço de venda específico não são o núcleo."
+    },
+    "axis:economia_20": {
+      "statement": "A gestão de serviços públicos deveria priorizar o setor privado.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "serviço não lucrativo",
+      "refs": [
+        "objects",
+        "ownership",
+        "building"
+      ],
+      "rationale": "Primazia da gestão privada capitalista de serviços contradiz autogoverno guildista e voz dos cidadãos; organizações funcionais não se confundem com empresas privadas patronais."
+    },
+    "axis:economia_21": {
+      "statement": "O transporte coletivo urbano deveria ser gratuito para todos os passageiros e custeado por impostos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "infraestrutura",
+      "refs": [
+        "prices",
+        "capital"
+      ],
+      "rationale": "Preço diferenciado por finalidade social é possível, sem regra de gratuidade universal do transporte ou financiamento tributário específico."
+    },
+    "axis:economia_22": {
+      "statement": "Em vez de expandir a rede escolar estatal, o governo deveria financiar bolsas para famílias escolherem escolas privadas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "capital"
+      ],
+      "rationale": "Autonomia educacional não decide financiamento de vouchers para escolas privadas em substituição à rede estatal."
+    },
+    "axis:economia_23": {
+      "statement": "Jazidas minerais e reservas de petróleo devem ser exploradas apenas por empresas estatais, sem concessão a grupos privados.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "infraestrutura",
+      "refs": [
+        "transition",
+        "ownership"
+      ],
+      "rationale": "Nacionalização de minas é defendida com gestão democrática; exclusividade de operação por empresas estatais diretas, inclusive petróleo, não é a fórmula documentada."
+    },
+    "axis:economia_24": {
+      "statement": "Todas as empresas estatais, inclusive bancos, correios e petroleiras, deveriam ser integralmente vendidas à iniciativa privada.",
+      "priorAnswer": -2,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "titularidade e gestão",
+      "refs": [
+        "ownership",
+        "transition",
+        "objects"
+      ],
+      "rationale": "Venda integral ao capital privado contraria frontalmente titularidade comunal e nacionalização com autogoverno, inclusive nos setores explicitamente exemplificados."
+    },
+    "axis:economia_25": {
+      "statement": "Universidades públicas devem permanecer totalmente gratuitas, mesmo para estudantes vindos de famílias de alta renda.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "capital"
+      ],
+      "rationale": "Educação é serviço cívico financiável coletivamente, mas a fonte não fixa gratuidade integral de toda universidade para qualquer renda."
+    },
+    "axis:economia_26": {
+      "statement": "A visitação e a conservação de parques nacionais funcionam melhor quando concedidas a operadoras privadas de ecoturismo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "ownership"
+      ],
+      "rationale": "Cole inclui parques no âmbito de conselhos cívicos; não há comparação empírica entre concessões de ecoturismo e outras formas de conservação."
+    },
+    "axis:economia_27": {
+      "statement": "Lucros e dividendos distribuídos a acionistas devem pagar alíquotas de imposto maiores do que a renda do trabalho.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tributação",
+      "refs": [
+        "fiscal",
+        "hobsonTax"
+      ],
+      "rationale": "O fim do lucro privado e cobrança às guildas não estabelecem alíquota comparativa entre dividendos e renda do trabalho."
+    },
+    "axis:economia_28": {
+      "statement": "Quem paga escola e plano de saúde privados do próprio bolso deveria abater integralmente esses gastos dos impostos devidos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tributação",
+      "refs": [
+        "civic",
+        "fiscal"
+      ],
+      "rationale": "Não há regra documentada sobre dedução integral de educação e saúde privadas de impostos individuais."
+    },
+    "axis:economia_29": {
+      "statement": "Prédios urbanos mantidos vazios por especulação devem ser desapropriados pelo poder público para virar moradia popular.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "terra e moradia",
+      "refs": [
+        "building",
+        "ownership",
+        "farm"
+      ],
+      "rationale": "Construção a custo para autoridades e crítica à renda privada não determinam a modalidade de desapropriação de imóveis urbanos vazios."
+    },
+    "axis:economia_30": {
+      "statement": "Uma alíquota única e baixa de imposto de renda para todos é mais justa do que cobrar percentuais maiores de quem ganha mais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tributação",
+      "refs": [
+        "fiscal",
+        "hobsonTax"
+      ],
+      "rationale": "A crítica específica de Hobson ao financiamento fabiano não é defesa de imposto único; Cole prevê encargos às guildas, não alíquota pessoal plana ou progressiva."
+    },
+    "axis:economia_31": {
+      "statement": "A aposentadoria deve ser garantida por um sistema público solidário, sem depender de contas individuais em fundos privados.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "segurança material",
+      "refs": [
+        "pay",
+        "fiscal"
+      ],
+      "rationale": "Cole assegura manutenção na aposentadoria e distribui recursos coletivamente, sem depender da conta individual privada; a forma exata do regime previdenciário estatal não é determinada."
+    },
+    "axis:economia_32": {
+      "statement": "Entregar títulos plenos de propriedade privada individual a moradores de áreas informais reduz mais a pobreza do que programas estatais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "patrimônio pessoal",
+      "refs": [
+        "farm",
+        "hobsonTax",
+        "building"
+      ],
+      "rationale": "Pequenas posses e moradia não se confundem com capital produtivo. Nenhuma comparação de eficácia de titulação informal versus programas públicos foi estabelecida."
+    },
+    "axis:economia_33": {
+      "statement": "O Estado deve manter laboratórios públicos capazes de quebrar patentes privadas e fabricar remédios essenciais a preço de custo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "ownership"
+      ],
+      "rationale": "Serviço médico não mercantil não implica regra sobre quebra de patentes por laboratórios estatais."
+    },
+    "axis:economia_34": {
+      "statement": "Portos, aeroportos e ferrovias de carga devem ser construídos e operados por investidores privados, sem participação estatal.",
+      "priorAnswer": -1,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "infraestrutura",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Nacionalização das ferrovias com gestão dos trabalhadores é explícita; a generalização para portos e aeroportos é condicional, mas rejeitar participação pública em todos esses setores contraria o programa."
+    },
+    "axis:economia_35": {
+      "statement": "Parte das ações de grandes corporações deveria pertencer a um fundo público cujos dividendos financiem benefícios sociais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "financiamento coletivo",
+      "refs": [
+        "building",
+        "capital",
+        "ownership"
+      ],
+      "rationale": "Fundo público acionista que recebe dividendos é instrumento de economia mista; guildas não distribuem lucro, e não há regra para esse arranjo de transição."
+    },
+    "axis:economia_36": {
+      "statement": "A despesa total do setor público deveria ser limitada por lei a uma fração pequena da economia, deixando o restante à iniciativa privada.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "financiamento coletivo",
+      "refs": [
+        "ownership",
+        "objects",
+        "capital"
+      ],
+      "rationale": "Predominância da iniciativa privada capitalista e setor público mínimo não correspondem à propriedade comunal. Não inferir fração de despesa pública nem confundir guildas com órgãos estatais."
+    },
+    "axis:economia_37": {
+      "statement": "O poder público deve construir e manter uma rede gratuita de creches em tempo integral para todas as famílias.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "capital"
+      ],
+      "rationale": "Saúde, educação e financiamento cívico não estabelecem rede gratuita universal de creches em tempo integral."
+    },
+    "axis:economia_38": {
+      "statement": "Instituições filantrópicas privadas e doações voluntárias atendem populações vulneráveis com mais eficiência do que órgãos estatais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "segurança material",
+      "refs": [
+        "maintenance",
+        "fiscal"
+      ],
+      "rationale": "Direito à manutenção econômica não é caridade voluntária, mas a questão exige uma comparação empírica de eficiência de filantropia e órgãos estatais não demonstrada."
+    },
+    "axis:economia_39": {
+      "statement": "Dados governamentais e sistemas digitais críticos devem operar em nuvem estatal própria, sem depender de empresas privadas de tecnologia.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "infraestrutura",
+      "refs": [
+        "ownership",
+        "capital"
+      ],
+      "rationale": "A propriedade comunal dos meios produtivos não especifica arquitetura de nuvem para dados governamentais."
+    },
+    "axis:economia_40": {
+      "statement": "Órgãos públicos deveriam contratar empresas privadas terceirizadas para quase todas as funções, mantendo apenas um núcleo mínimo de servidores.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "titularidade e gestão",
+      "refs": [
+        "objects",
+        "ownership",
+        "civic"
+      ],
+      "rationale": "Terceirizar quase todas as funções a empresas privadas capitalistas contraria a organização dos serviços em guildas autônomas de trabalhadores; não pressupõe manutenção de burocracia estatal ampla."
+    },
+    "axis:economia_41": {
+      "statement": "Distribuidoras de energia elétrica que foram privatizadas deveriam voltar ao controle direto do Estado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "infraestrutura",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Socialização de utilidades não determina retorno ao controle direto estatal: gestão política direta é precisamente contestada. A expressão também pode significar somente titularidade; não atribuir sinal."
+    },
+    "axis:economia_42": {
+      "statement": "Seguros privados contratados livremente deveriam substituir fundos públicos obrigatórios como o FGTS e o seguro-desemprego estatal.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "segurança material",
+      "refs": [
+        "maintenance",
+        "pay"
+      ],
+      "rationale": "Substituir a proteção coletiva por seguros privados contratados individualmente contraria garantia de manutenção. FGTS e seguro-desemprego são analogia, não instrumentos prescritos."
+    },
+    "axis:economia_43": {
+      "statement": "O Estado deve distribuir gratuitamente medicamentos de uso contínuo em farmácias públicas para toda a população.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "prices"
+      ],
+      "rationale": "Organização comunal da medicina e preços sociais não fixam gratuidade de todos os medicamentos de uso contínuo."
+    },
+    "axis:economia_44": {
+      "statement": "Câmaras privadas de arbitragem deveriam substituir grande parte dos tribunais estatais na resolução de disputas patrimoniais e contratuais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "justiça",
+      "refs": [
+        "ownership",
+        "hobsonConsumer"
+      ],
+      "rationale": "O contraste entre justiça estatal e arbitragem patrimonial privada requer evidência jurídica específica não fornecida pelas passagens econômicas."
+    },
+    "axis:economia_45": {
+      "statement": "Terrenos públicos ociosos nas cidades devem ser cedidos a cooperativas habitacionais sem fins lucrativos, e não vendidos em leilão.",
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "terra e moradia",
+      "refs": [
+        "building",
+        "capital",
+        "farm"
+      ],
+      "rationale": "Guildas de construção sem lucro não equivalem a cooperativas habitacionais proprietárias; não há regra de cessão de terrenos públicos em vez de leilão."
+    },
+    "axis:economia_46": {
+      "statement": "Produções de cinema, espetáculos culturais e esportes profissionais devem se sustentar com bilheteria e patrocínio privado, sem verba pública.",
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "capital"
+      ],
+      "rationale": "Cole inclui drama e música em serviços cívicos que participam da alocação coletiva de recursos. A rejeição de exclusão total de recursos públicos é condicional; esportes e cinema não são tratados como pacote."
+    },
+    "axis:economia_47": {
+      "statement": "Rendas anuais extremamente elevadas deveriam sofrer tributação fortemente progressiva para comprimir a distância entre ricos e pobres.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "tributação",
+      "refs": [
+        "pay",
+        "fiscal",
+        "hobsonTax"
+      ],
+      "rationale": "Igualdade de renda como horizonte não implica tributação fortemente progressiva; Hobson critica uma aplicação específica desse mecanismo e ambos projetam financiamento via guildas."
+    },
+    "axis:economia_48": {
+      "statement": "O patrimônio já acumulado pelas famílias, como imóveis e poupança, não deveria sofrer cobrança anual de impostos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "patrimônio pessoal",
+      "refs": [
+        "fiscal",
+        "hobsonTax",
+        "farm"
+      ],
+      "rationale": "Não se define cobrança anual sobre poupança e imóveis familiares em regime fiscal contemporâneo."
+    },
+    "axis:economia_49": {
+      "statement": "Governos devem manter redes amplas de restaurantes públicos subsidiados para oferecer refeições nutritivas a baixo custo ou gratuitas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": "serviços cívicos",
+      "refs": [
+        "prices",
+        "civic",
+        "capital"
+      ],
+      "rationale": "Preço social e serviços cívicos não estabelecem uma rede de restaurantes públicos subsidiados."
+    },
+    "axis:economia_50": {
+      "statement": "O mercado privado de capitais deve substituir o orçamento público como fonte principal de financiamento para habitação e grandes obras.",
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "financiamento coletivo",
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Ambos rejeitam dependência de financiamento capitalista e propõem crédito ou recursos coletivos. Cole prevê orçamento comunal, Hobson crédito organizado pelos produtores; não equiparar os mecanismos."
+    }
+  }
+}

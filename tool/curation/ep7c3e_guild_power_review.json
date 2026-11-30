@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c3e-power-review",
+  "currentId": "socialismo_guildista",
+  "bankSha256": "64830c23127b1edc56fa5469f12e0464fd0af313849e112812665f0b6728eaef",
+  "scope": "Núcleo da tradição britânica madura (1915–1922), com posições autorais identificadas e sem generalizar a fases posteriores.",
+  "decision": "diagnostic_only_recommend_withhold_power_coordinate",
+  "sources": {
+    "judicial": {
+      "source": "Cole, Guild Socialism Re-Stated (1920)",
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "locator": "cap. VIII, pp. 149–151 e 155–156",
+      "access": "transcrição OCR reconsultada; não fac-símile",
+      "fact": "Tribunais comunais, poderes definidos constitucionalmente e coerção em último recurso."
+    },
+    "private": {
+      "source": "Cole, Guild Socialism Re-Stated (1920)",
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "locator": "cap. VIII, pp. 154–156",
+      "access": "transcrição OCR reconsultada",
+      "fact": "Cole prefere limitar a regulação privada, mas mantém regulação e coerção legal em alguma medida."
+    },
+    "arms": {
+      "source": "Cole, Guild Socialism Re-Stated (1920)",
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "locator": "cap. VIII, pp. 151–153",
+      "access": "transcrição OCR reconsultada",
+      "fact": "Cole admite forças armadas enquanto houver guerra e prefere um exército cidadão voluntário."
+    },
+    "speech": {
+      "source": "Hobson, National Guilds and the State (1919)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "locator": "prefácio, p. xvii; registro EP7c3d hobsonSpeech",
+      "access": "evidência herdada; prefácio não revalidado nesta etapa",
+      "fact": "Defesa documentada anteriormente da possibilidade de expressar convicções divergentes; não demonstra proteção irrestrita."
+    },
+    "compulsion": {
+      "source": "Hobson, National Guilds and the State (1919)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "locator": "cap. VI, pp. 93–95, especialmente p. 94",
+      "access": "texto extraído do PDF reaberto; tentativa de captura de páginas falhou (cache miss)",
+      "fact": "Discute objetores de consciência e admite compulsão econômica para funções de interesse público; protege liberdade pessoal sob limites jurídicos e alerta para tirania funcional."
+    },
+    "movement": {
+      "source": "Cole, Guild Socialism (1922)",
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "locator": "verbete, definição dos objetivos da National Guilds League e discussão da democracia funcional",
+      "access": "texto integral reconsultado",
+      "fact": "Programa comum de autogoverno industrial e organizações democráticas funcionais; não contém um código penal detalhado."
+    }
+  },
+  "decisions": {
+    "axis:poder_01": {
+      "statement": "Operações policiais rigorosas devem ser usadas contra o crime em áreas dominadas por facções.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há doutrina sobre facções contemporâneas nem critério de rigor operacional policial.",
+      "newAnswer": null
+    },
+    "axis:poder_02": {
+      "statement": "O consumo de maconha por adultos não deveria ser crime.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "A moderação geral da coerção não resolve a legalidade específica da cannabis.",
+      "newAnswer": null
+    },
+    "axis:poder_03": {
+      "statement": "O Estado deveria poder monitorar conversas digitais para combater e prevenir crimes.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "O desenho constitucional dos poderes coercivos não determina interceptação de comunicações digitais.",
+      "newAnswer": null
+    },
+    "axis:poder_04": {
+      "statement": "A liberdade de expressão deve proteger até opiniões consideradas ofensivas.",
+      "priorAnswer": 1,
+      "disposition": "conditional_retain_for_review",
+      "refs": [
+        "speech",
+        "movement"
+      ],
+      "rationale": "A liberdade de dissenso oferece suporte indireto; a proteção de ofensas não foi explicitamente estabelecida.",
+      "newAnswer": null
+    },
+    "axis:poder_05": {
+      "statement": "Câmeras com reconhecimento facial nas ruas deveriam ser ampliadas para reduzir o crime.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Reconhecimento facial e sua eficácia policial não têm equivalente documental suficiente.",
+      "newAnswer": null
+    },
+    "axis:poder_06": {
+      "statement": "Condutas consensuais entre adultos, como uso de drogas, apostas e prostituição, não deveriam ser criminalizadas.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "A proposição agrega drogas, jogo e prostituição; a regra geral de mínima regulação não decide cada prática.",
+      "newAnswer": null
+    },
+    "axis:poder_07": {
+      "statement": "Partidos que ameacem a ordem pública deveriam poder ser dissolvidos pelo Estado.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "speech",
+        "movement"
+      ],
+      "rationale": "A defesa da divergência não fixa critérios jurídicos de dissolução de partidos.",
+      "newAnswer": null
+    },
+    "axis:poder_08": {
+      "statement": "Todas as drogas, incluindo cocaína, deveriam ser legalizadas para adultos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "A posição geral sobre relações privadas não implica legalização universal de substâncias.",
+      "newAnswer": null
+    },
+    "axis:poder_09": {
+      "statement": "O acesso de civis a armas de fogo deve ser severamente restringido.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "arms",
+        "movement"
+      ],
+      "rationale": "A organização voluntária do exército não decide licenciamento ou posse civil de armas.",
+      "newAnswer": null
+    },
+    "axis:poder_10": {
+      "statement": "Adultos deveriam poder manter armas de fogo em casa para defesa pessoal.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "arms",
+        "movement"
+      ],
+      "rationale": "Forças defensivas organizadas não equivalem a direito individual à arma para autodefesa.",
+      "newAnswer": null
+    },
+    "axis:poder_11": {
+      "statement": "Em situações graves, o governo deveria poder impor toque de recolher à população.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "A admissão de coerção de último recurso não estabelece condição ou duração de toque de recolher.",
+      "newAnswer": null
+    },
+    "axis:poder_12": {
+      "statement": "A eutanásia voluntária deveria ser legalizada para quem sofre de doenças terminais.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "A fonte não resolve autonomia e proteção jurídica de pessoas com doença terminal.",
+      "newAnswer": null
+    },
+    "axis:poder_13": {
+      "statement": "A vacinação deve ser obrigatória, mesmo contra a vontade de quem se recusa.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "A mínima regulação privada não resolve risco sanitário coletivo nem vacinação compulsória.",
+      "newAnswer": null
+    },
+    "axis:poder_14": {
+      "statement": "Na dúvida sobre a culpa, o Estado deve evitar a condenação mesmo que culpados fiquem livres.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Cole descreve tribunais, mas não o padrão probatório da presunção de inocência.",
+      "newAnswer": null
+    },
+    "axis:poder_15": {
+      "statement": "A pena de morte deveria ser adotada para crimes como estupro e assassinato.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há posição documentada sobre pena capital e os tipos penais propostos.",
+      "newAnswer": null
+    },
+    "axis:poder_16": {
+      "statement": "Condutas privadas entre adultos que consintam não deveriam ser criminalizadas.",
+      "priorAnswer": 1,
+      "disposition": "conditional_retain_for_review",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "Há inclinação autoral a reduzir regulação de condutas privadas; subsiste regulação e não se prova a regra absoluta.",
+      "newAnswer": null
+    },
+    "axis:poder_17": {
+      "statement": "O governo deve poder tirar do ar perfis que espalham informações falsas.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "speech",
+        "movement"
+      ],
+      "rationale": "Liberdade de divergência não determina moderação de desinformação em plataformas.",
+      "newAnswer": null
+    },
+    "axis:poder_18": {
+      "statement": "O governo não deveria poder rastrear as compras feitas por meios de pagamento digitais.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "Nenhuma regra sobre rastreabilidade financeira digital foi estabelecida.",
+      "newAnswer": null
+    },
+    "axis:poder_19": {
+      "statement": "Suspeitos de terrorismo deveriam poder ser presos sem julgamento até a ameaça passar.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Admissão de coerção não especifica prisão antiterrorista sem julgamento.",
+      "newAnswer": null
+    },
+    "axis:poder_20": {
+      "statement": "Ninguém deveria ser obrigado a desbloquear o celular para a polícia.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "O sistema de tribunais não define dever de desbloquear um aparelho.",
+      "newAnswer": null
+    },
+    "axis:poder_21": {
+      "statement": "Condenados por crimes violentos deveriam cumprir a totalidade da pena em regime fechado, sem progressão antecipada nem saídas temporárias.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há doutrina específica de progressão ou saídas temporárias.",
+      "newAnswer": null
+    },
+    "axis:poder_22": {
+      "statement": "O uso de criptografia forte e inviolável deve ser protegido como direito individual, sendo proibido ao Estado exigir chaves mestras de acesso.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "Criptografia e custódia de chaves não podem ser deduzidas de mínima regulação privada.",
+      "newAnswer": null
+    },
+    "axis:poder_23": {
+      "statement": "Adolescentes que cometem crimes graves com violência deveriam responder criminalmente pelas mesmas leis e penas aplicadas aos adultos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não se documentou idade de responsabilidade ou equiparação penal de adolescentes.",
+      "newAnswer": null
+    },
+    "axis:poder_24": {
+      "statement": "Todo policial em patrulhamento deve usar câmera corporal ligada continuamente para proteger os cidadãos contra abusos de autoridade.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Controle comunal da polícia não decide a obrigação técnica de câmera corporal.",
+      "newAnswer": null
+    },
+    "axis:poder_25": {
+      "statement": "O Estado deveria manter um banco obrigatório de DNA e biometria de toda a população para agilizar a identificação de criminosos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há critério sobre cadastro biométrico universal.",
+      "newAnswer": null
+    },
+    "axis:poder_26": {
+      "statement": "A polícia jamais deve entrar em uma residência sem mandado judicial específico, mesmo alegando denúncia anônima de crime permanente.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Competência judicial não determina exceções ao mandado domiciliar.",
+      "newAnswer": null
+    },
+    "axis:poder_27": {
+      "statement": "Plataformas digitais deveriam exigir documento oficial de identidade na criação de contas para impedir crimes cometidos sob anonimato.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "speech",
+        "movement"
+      ],
+      "rationale": "As fontes não resolvem identificação obrigatória em contas digitais.",
+      "newAnswer": null
+    },
+    "axis:poder_28": {
+      "statement": "Os cidadãos devem ter garantido o direito ao uso irrestrito de dinheiro físico e carteiras digitais privadas, evitando uma economia totalmente vigiada.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "As fontes não tratam de direito irrestrito a dinheiro físico e carteiras digitais privadas.",
+      "newAnswer": null
+    },
+    "axis:poder_29": {
+      "statement": "A polícia deve ter ampla autorização para realizar revistas preventivas em pedestres e veículos em áreas com altos índices de criminalidade.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Nenhum critério de suspeita individual ou revista preventiva foi estabelecido.",
+      "newAnswer": null
+    },
+    "axis:poder_30": {
+      "statement": "Jornalistas e cidadãos que divulgam informações de interesse público devem ter proteção legal absoluta para manter o sigilo de suas fontes.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "speech",
+        "movement"
+      ],
+      "rationale": "Proteção do dissenso não implica sigilo absoluto de fontes jornalísticas.",
+      "newAnswer": null
+    },
+    "axis:poder_31": {
+      "statement": "Réus condenados por crimes graves já na primeira instância judicial deveriam iniciar imediatamente o cumprimento da pena na prisão.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há regra documentada sobre execução penal após sentença de primeira instância.",
+      "newAnswer": null
+    },
+    "axis:poder_32": {
+      "statement": "Qualquer cidadão deveria poder recusar o serviço militar obrigatório e encargos compulsórios do Estado por objeção de consciência, sem sofrer punição.",
+      "priorAnswer": 1,
+      "disposition": "recommend_withhold",
+      "refs": [
+        "arms",
+        "compulsion",
+        "movement"
+      ],
+      "rationale": "A proposição conjunta inclui todos os encargos compulsórios. Cole prefere exército voluntário; Hobson admite coerção para atribuição econômica de funções e discute objeção de consciência. A direção da proposição inteira não é sustentada.",
+      "newAnswer": null
+    },
+    "axis:poder_33": {
+      "statement": "Manifestações de rua deveriam depender de autorização prévia das autoridades e ser proibidas de bloquear vias essenciais de circulação.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "speech",
+        "movement"
+      ],
+      "rationale": "Liberdade de expressão não determina autorização prévia nem bloqueio de vias.",
+      "newAnswer": null
+    },
+    "axis:poder_34": {
+      "statement": "A prisão preventiva antes do julgamento deve ter prazo máximo curto em lei, libertando-se o acusado caso o Estado demore a julgá-lo.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há prazo documentado para prisão cautelar.",
+      "newAnswer": null
+    },
+    "axis:poder_35": {
+      "statement": "O poder público deveria poder determinar a internação compulsória de dependentes químicos em situação grave de risco nas ruas.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "O princípio de mínima coerção não resolve internação compulsória por dependência.",
+      "newAnswer": null
+    },
+    "axis:poder_36": {
+      "statement": "Nenhum cidadão pacífico deveria ser detido ou levado à delegacia apenas por recusar-se a apresentar documentos na rua sem suspeita concreta.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há regra específica de identificação em via pública ou detenção por recusa.",
+      "newAnswer": null
+    },
+    "axis:poder_37": {
+      "statement": "Aplicativos de mensagens deveriam ser obrigados por lei a manter mecanismos técnicos que permitam à Justiça acessar conversas criptografadas.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Ratificação de leis coercivas não estabelece acesso técnico a comunicação criptografada.",
+      "newAnswer": null
+    },
+    "axis:poder_38": {
+      "statement": "O Estado não deveria poder confiscar bens ou bloquear contas bancárias de investigados antes de uma condenação judicial com amplo direito de defesa.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "A transformação da propriedade produtiva e a organização dos tribunais não decidem cautelares patrimoniais penais.",
+      "newAnswer": null
+    },
+    "axis:poder_39": {
+      "statement": "A legislação deveria prever prisão perpétua sem liberdade condicional para reincidentes em homicídios e crimes hediondos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há posição documentada sobre prisão perpétua e reincidência.",
+      "newAnswer": null
+    },
+    "axis:poder_40": {
+      "statement": "O Estado não deveria reter passaportes nem impedir cidadãos de viajar ao exterior por dívidas civis, fiscais ou processos sem condenação penal.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "Não há regra sobre restrição de viagens por dívidas ou processos.",
+      "newAnswer": null
+    },
+    "axis:poder_41": {
+      "statement": "Provas verdadeiras que comprovem um crime grave deveriam ser aceitas pela Justiça mesmo quando obtidas com falhas formais pela polícia.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "A redução de formalidades em certos tribunais não decide admissibilidade de prova irregular.",
+      "newAnswer": null
+    },
+    "axis:poder_42": {
+      "statement": "Criticar duramente agentes públicos em serviço não deveria constituir crime de desacato, punindo-se apenas agressões físicas ou ameaças reais.",
+      "priorAnswer": 1,
+      "disposition": "recommend_withhold",
+      "refs": [
+        "speech",
+        "movement"
+      ],
+      "rationale": "O dissenso protegido não demonstra que apenas agressões e ameaças possam ser punidas, nem resolve o delito de desacato.",
+      "newAnswer": null
+    },
+    "axis:poder_43": {
+      "statement": "Órgãos de inteligência financeira devem poder compartilhar relatórios bancários suspeitos diretamente com a polícia, sem ordem judicial prévia.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não se estabelece regime de autorização para compartilhamento de relatórios financeiros.",
+      "newAnswer": null
+    },
+    "axis:poder_44": {
+      "statement": "O Estado não deveria multar nem punir adultos por assumirem riscos que afetam apenas a própria integridade física, sem expor terceiros a perigo.",
+      "priorAnswer": 1,
+      "disposition": "recommend_withhold",
+      "refs": [
+        "private",
+        "movement"
+      ],
+      "rationale": "Cole admite alguma regulação pessoal; não formula critério exclusivo de dano a terceiros nem imunidade contra toda sanção por risco próprio.",
+      "newAnswer": null
+    },
+    "axis:poder_45": {
+      "statement": "Líderes do crime organizado presos devem ficar em isolamento estrito, com monitoramento judicial até de visitas presenciais para impedir ordens externas.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Nenhuma regra sobre isolamento de presos ou monitoramento de visitas.",
+      "newAnswer": null
+    },
+    "axis:poder_46": {
+      "statement": "Leis rigorosas de abuso de autoridade devem punir policiais, promotores e juízes que decretem prisões ou buscas sem provas robustas.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Limites constitucionais à coerção não estabelecem punições específicas ou o limiar de prova exigido.",
+      "newAnswer": null
+    },
+    "axis:poder_47": {
+      "statement": "O Estado deve manter a convocação obrigatória de jovens para o serviço militar ou para brigadas nacionais de emergência e defesa civil.",
+      "priorAnswer": -2,
+      "disposition": "recommend_withhold",
+      "refs": [
+        "arms",
+        "movement"
+      ],
+      "rationale": "Cole expressa preferência por exército cidadão voluntário, não uma proibição geral. O item agrega serviço militar e brigadas de emergência civil, cuja compulsoriedade não foi decidida.",
+      "newAnswer": null
+    },
+    "axis:poder_48": {
+      "statement": "Qualquer pessoa deve ter o direito irrestrito de filmar abordagens policiais em vias públicas, sem risco de ter o aparelho apreendido pelos agentes.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há regra sobre filmagem irrestrita de abordagens e apreensão de aparelhos.",
+      "newAnswer": null
+    },
+    "axis:poder_49": {
+      "statement": "Em epidemias ou calamidades públicas, o Estado deve poder interditar viagens entre cidades e requisitar propriedades privadas sem demora judicial.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há regra específica sobre interdição sanitária de viagens e requisição imediata de propriedade.",
+      "newAnswer": null
+    },
+    "axis:poder_50": {
+      "statement": "Deve ser proibido à polícia requisitar dados de localização de todos os celulares presentes em um bairro para investigar crimes sem suspeito definido.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "refs": [
+        "judicial",
+        "movement"
+      ],
+      "rationale": "Não há posição documentada sobre coleta em massa de localização digital.",
+      "newAnswer": null
+    }
+  }
+}

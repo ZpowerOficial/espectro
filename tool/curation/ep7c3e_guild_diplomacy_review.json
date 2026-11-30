@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c3e-diplomacy-review",
+  "currentId": "socialismo_guildista",
+  "bankSha256": "64830c23127b1edc56fa5469f12e0464fd0af313849e112812665f0b6728eaef",
+  "scope": "Núcleo da tradição britânica madura (1915–1922), com posições autorais identificadas e sem generalizar a fases posteriores.",
+  "decision": "diagnostic_only",
+  "sources": {
+    "peace": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. XII, pp. 209–211, 216",
+      "access": "OCR textual reconsultado; não fac-símile",
+      "fact": "Defende diversidade de sistemas nacionais, cooperação e federação de comunidades livres, critica a pressão militar aliada contra a Rússia. Cooperação plena pressupõe liberdade interna; intercâmbio com sistemas diferentes é possível."
+    },
+    "military": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. VIII, pp. 151–153",
+      "access": "OCR textual reconsultado",
+      "fact": "Atribui decisão sobre guerra e paz e comando das forças à comuna enquanto houver guerra; expressa esperança de exército cidadão voluntário e parcial, não imposição universal."
+    },
+    "hobsonPeace": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, seção V, pp. 115–116",
+      "access": "texto extraído reconsultado; captura de páginas falhou",
+      "fact": "Prioriza compreensão das outras sociedades, inclusive autocracias, considera força recurso final e admite guerra em circunstâncias extremas; dever doméstico é prioritário."
+    },
+    "hobsonDefence": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, seção V, pp. 118–121",
+      "access": "texto extraído reconsultado; captura de páginas falhou",
+      "fact": "Defende apoio aos elementos democráticos estrangeiros, defesa armada caso atacado, diplomacia de compreensão e cooperação, e política cidadã não subordinada a interesses setoriais."
+    },
+    "hobsonCompulsion": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VI, seção V, pp. 93–95",
+      "access": "texto extraído reconsultado; sem fac-símile",
+      "fact": "Discute objeção de consciência em contexto de atribuição econômica de funções; aceita compulsão econômica. Não é uma declaração sobre o serviço militar alternativo."
+    },
+    "movement": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "verbete, definição do movimento e programa da National Guilds League",
+      "access": "verbete integral reconsultado",
+      "fact": "Autogoverno industrial e democracia funcional são centrais. O programa reproduzido não contém uma política militar detalhada."
+    }
+  },
+  "decisions": {
+    "axis:diplomacia_01": {
+      "statement": "Um país deve manter Forças Armadas fortes para ser respeitado no mundo.",
+      "priorAnswer": -1,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "A crítica à militarização não determina se força defensiva robusta produz respeito internacional; o item mistura capacidade e finalidade."
+    },
+    "axis:diplomacia_02": {
+      "statement": "Negociação e diplomacia devem ser esgotadas antes de qualquer ação militar.",
+      "priorAnswer": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "refs": [
+        "peace",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "Convergência em privilegiar entendimento e tratar a força como último recurso; a intensidade é inferência condicionada, não pacifismo absoluto."
+    },
+    "axis:diplomacia_03": {
+      "statement": "O país deve poder realizar ataques preventivos contra inimigos que se preparam para atacar.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "A defesa contra ataque não decide legalidade de ação preventiva contra ameaça ainda não concretizada."
+    },
+    "axis:diplomacia_04": {
+      "statement": "Prefiro evitar uma guerra mesmo quando ela possa trazer vantagens ao país.",
+      "priorAnswer": 2,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "refs": [
+        "peace",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "Preferência pela paz frente a vantagens nacionais é inferível, sem excluir justificativas excepcionais de guerra. Reduzir intensidade anterior."
+    },
+    "axis:diplomacia_05": {
+      "statement": "O país deve priorizar gastos militares mesmo quando outras áreas precisam de recursos.",
+      "priorAnswer": -1,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "As fontes não definem regra de prioridade orçamentária em disputa entre defesa e demais serviços."
+    },
+    "axis:diplomacia_06": {
+      "statement": "O país deve buscar acordos diplomáticos mesmo que precise fazer concessões a adversários.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "A abertura à negociação não determina quais concessões seriam aceitáveis nem uma regra geral de concessão."
+    },
+    "axis:diplomacia_07": {
+      "statement": "O Brasil deveria desenvolver armas nucleares.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Capacidade nuclear brasileira é questão tecnológica e estratégica posterior ao recorte."
+    },
+    "axis:diplomacia_08": {
+      "statement": "O país deve reduzir seus gastos militares.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Preferir organização militar voluntária não implica redução de qualquer orçamento já existente."
+    },
+    "axis:diplomacia_09": {
+      "statement": "O serviço militar deve ser obrigatório para preparar o país para uma guerra.",
+      "priorAnswer": -2,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "refs": [
+        "military",
+        "hobsonCompulsion",
+        "movement"
+      ],
+      "rationale": "Preferência explícita de Cole por exército voluntário sustenta oposição condicional; não prova proibição da conscrição em todos os contextos ou consenso entre autores."
+    },
+    "axis:diplomacia_10": {
+      "statement": "Acordos de desarmamento deveriam ter prioridade sobre a expansão de arsenais militares.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "military",
+        "movement"
+      ],
+      "rationale": "Desejo de paz não estabelece posição sobre prioridade entre tratados específicos de desarmamento e expansão defensiva."
+    },
+    "axis:diplomacia_11": {
+      "statement": "O país deve priorizar a fabricação nacional de armamentos para sua defesa.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "A administração guildista da produção não define autossuficiência industrial militar nacional."
+    },
+    "axis:diplomacia_12": {
+      "statement": "Nenhuma causa política ou ideológica justifica começar uma guerra.",
+      "priorAnswer": 1,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "A proposição exclui toda causa política ou ideológica; Hobson admite justificativa excepcional de guerra e defesa da ordem democrática. O absoluto não foi demonstrado."
+    },
+    "axis:diplomacia_13": {
+      "statement": "O Estado deve poder realizar espionagem contra outros países.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "hobsonPeace",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Diplomacia e defesa não estabelecem limites jurídicos de espionagem."
+    },
+    "axis:diplomacia_14": {
+      "statement": "O país deve apoiar tribunais internacionais que julguem crimes de guerra, mesmo de aliados.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "Federação internacional não determina jurisdição penal supranacional ou tratamento de aliados."
+    },
+    "axis:diplomacia_15": {
+      "statement": "O Brasil deveria desenvolver armas autônomas letais.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Tecnologia de armas autônomas posterior ao recorte; não há premissa específica suficiente."
+    },
+    "axis:diplomacia_16": {
+      "statement": "O Brasil deveria dialogar até com regimes hostis antes de ameaçá-los militarmente.",
+      "priorAnswer": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "refs": [
+        "peace",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "Hobson propõe entendimento inclusive com autocracias; Cole admite intercâmbio sem cooperação plena. Sustenta precedência do diálogo, não sua suficiência."
+    },
+    "axis:diplomacia_17": {
+      "statement": "O Brasil deveria estar pronto para iniciar uma guerra se isso garantir seus interesses vitais.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "Interesses vitais podem designar autodefesa ou vantagem expansionista; não há posição sobre a fórmula inteira."
+    },
+    "axis:diplomacia_18": {
+      "statement": "O Brasil deveria extinguir suas Forças Armadas.",
+      "priorAnswer": -2,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "refs": [
+        "military",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Ambos admitem forças defensivas enquanto houver ameaça. Oposição condicional à extinção imediata, sem afirmar permanência ou política brasileira específica."
+    },
+    "axis:diplomacia_19": {
+      "statement": "O país deve ameaçar uma resposta militar devastadora para dissuadir ataques.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "A defesa armada admitida não implica ameaça de retaliação devastadora como doutrina de dissuasão."
+    },
+    "axis:diplomacia_20": {
+      "statement": "A ONU deveria poder mediar conflitos antes de qualquer ação militar.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "Federação de comunidades livres não determina competências jurídicas da ONU, instituição posterior."
+    },
+    "axis:diplomacia_21": {
+      "statement": "A lei orçamentária deveria garantir um piso mínimo do PIB para modernização contínua das Forças Armadas, mesmo em tempos de paz.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Não há piso orçamentário, percentual de PIB ou obrigação de modernização contínua nas passagens."
+    },
+    "axis:diplomacia_22": {
+      "statement": "O país deve proibir a venda de armas e munições para qualquer Estado envolvido em conflito armado ou violação de direitos humanos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "A crítica à guerra não determina embargo universal de armamentos, inclusive para defesa de povos atacados."
+    },
+    "axis:diplomacia_23": {
+      "statement": "O Estado deve desenvolver capacidades ofensivas de guerra cibernética para paralisar redes inimigas em caso de conflito.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Operações cibernéticas ofensivas não têm equivalente operacional estabelecido no recorte."
+    },
+    "axis:diplomacia_24": {
+      "statement": "Tratados internacionais deveriam proibir ataques cibernéticos contra redes elétricas, hospitais e sistemas civis de outros países.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "hobsonPeace",
+        "military",
+        "movement"
+      ],
+      "rationale": "Preocupação com destruição não determina a obrigação jurídica de tratado sobre sistemas civis digitais."
+    },
+    "axis:diplomacia_25": {
+      "statement": "O Brasil precisa construir submarinos de propulsão nuclear para vigiar e defender suas águas territoriais e plataformas marítimas.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Submarinos nucleares e plataformas marítimas brasileiras são questões específicas posteriores."
+    },
+    "axis:diplomacia_26": {
+      "statement": "Zonas de fronteira deveriam ser progressivamente desmilitarizadas mediante acordos de inspeção mútua com os países vizinhos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Cooperação não estabelece desmilitarização de fronteiras e regime de inspeções."
+    },
+    "axis:diplomacia_27": {
+      "statement": "Exportar aviões militares, blindados e munições é legítimo para sustentar a escala financeira da indústria nacional de defesa.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Produção e troca guildistas não decidem exportação de armamento como forma de sustentar escala financeira."
+    },
+    "axis:diplomacia_28": {
+      "statement": "Disputas territoriais e marítimas devem ser submetidas obrigatoriamente à arbitragem internacional, renunciando-se ao uso da força.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "Preferência pacífica não implica arbitragem obrigatória e renúncia irrestrita à força em disputas territoriais."
+    },
+    "axis:diplomacia_29": {
+      "statement": "O país deve manter satélites exclusivamente militares e comando aeroespacial próprio para vigilância estratégica.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "A organização das forças não determina satélites ou comando aeroespacial."
+    },
+    "axis:diplomacia_30": {
+      "statement": "Qualquer cidadão convocado pelo Estado deve ter amplo direito à objeção de consciência, trocando o quartel por serviço civil.",
+      "priorAnswer": 1,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonCompulsion",
+        "movement"
+      ],
+      "rationale": "Voluntariedade militar em Cole não estabelece sistema de substituição por serviço civil. A discussão de Hobson trata de compulsão econômica, não dessa alternativa."
+    },
+    "axis:diplomacia_31": {
+      "statement": "Exercícios militares regulares de grande porte nas fronteiras são necessários para demonstrar prontidão e desencorajar agressões.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Não se documenta estratégia de exercícios de fronteira como dissuasão."
+    },
+    "axis:diplomacia_32": {
+      "statement": "Verbas públicas hoje destinadas à pesquisa bélica deveriam ser redirecionadas para saúde, ciência civil e adaptação climática.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "A prioridade a serviços civis não determina transferência de dotações específicas de pesquisa e adaptação climática."
+    },
+    "axis:diplomacia_33": {
+      "statement": "O país deveria investir em mísseis de longo alcance e defesa antiaérea avançada, ainda que isso gere tensão diplomática regional.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Não há conclusão sobre aquisição específica de mísseis e aceitação de tensões regionais."
+    },
+    "axis:diplomacia_34": {
+      "statement": "Inspetores internacionais devem ter acesso irrestrito a instalações nucleares e químicas de todos os países para impedir novas armas.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "military",
+        "movement"
+      ],
+      "rationale": "Cooperação internacional não estabelece inspeções irrestritas de instalações nucleares e químicas."
+    },
+    "axis:diplomacia_35": {
+      "statement": "Universidades públicas e institutos de pesquisa devem cooperar com os militares no desenvolvimento de tecnologias de defesa.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Autonomia educacional e militar não estabelece cooperação obrigatória em pesquisa bélica."
+    },
+    "axis:diplomacia_36": {
+      "statement": "Qualquer envio de tropas para combate fora de caso de invasão direta deveria exigir aprovação prévia em referendo popular.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Cole atribui decisão à comuna; isso não implica referendo obrigatório para cada missão militar."
+    },
+    "axis:diplomacia_37": {
+      "statement": "Compras estratégicas de armamentos e planos de defesa devem ter sigilo de Estado, sem depender de aprovação parlamentar aberta.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Democracia funcional não define transparência ou segredo em compras estratégicas."
+    },
+    "axis:diplomacia_38": {
+      "statement": "A colocação de armas em órbita terrestre deve ser banida por tratado global, reservando o espaço apenas para fins pacíficos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "military",
+        "movement"
+      ],
+      "rationale": "O princípio de paz não fixa regime jurídico de armamentos orbitais."
+    },
+    "axis:diplomacia_39": {
+      "statement": "O governo deve estocar munições, combustíveis e insumos bélicos suficientes para sustentar meses de guerra convencional.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Não se documentam exigências quantitativas de reservas militares."
+    },
+    "axis:diplomacia_40": {
+      "statement": "Gestos unilaterais de distensão, como recuar tropas de áreas sensíveis, são úteis para destravar negociações de paz difíceis.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "hobsonPeace",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Entendimento diplomático não estabelece recuo militar unilateral como medida eficaz."
+    },
+    "axis:diplomacia_41": {
+      "statement": "Incursões armadas estrangeiras contra navios ou postos de fronteira do país devem receber retaliação militar imediata.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "hobsonPeace",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Defesa contra ataque é admitida, mas não se estabelece retaliação imediata automática para cada incursão."
+    },
+    "axis:diplomacia_42": {
+      "statement": "Universidades públicas e fundos de pensão estatais deveriam ser proibidos de financiar ou pesquisar tecnologias de armamento.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Não há política sobre proibição de financiamento ou pesquisa bélica por universidades e fundos."
+    },
+    "axis:diplomacia_43": {
+      "statement": "A infraestrutura civil de portos, ferrovias e telecomunicações deve ser projetada para rápida mobilização militar em emergências.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "movement"
+      ],
+      "rationale": "Organização econômica guildista não define obrigação de projetar infraestrutura civil para mobilização."
+    },
+    "axis:diplomacia_44": {
+      "statement": "O país deve destruir estoques de minas terrestres e munições de fragmentação, mesmo quando potências rivais ainda as mantêm.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "military",
+        "movement"
+      ],
+      "rationale": "Não há política documentada de destruição unilateral desses estoques específicos."
+    },
+    "axis:diplomacia_45": {
+      "statement": "O país deve recusar tratados internacionais que limitem o alcance, o calibre ou a tecnologia de seus armamentos convencionais.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "military",
+        "movement"
+      ],
+      "rationale": "A disposição para cooperação e defesa não resolve recusa geral de limites convencionais pactuados."
+    },
+    "axis:diplomacia_46": {
+      "statement": "A formação de diplomatas e servidores de segurança deve priorizar mediação não violenta e prevenção civil de conflitos.",
+      "priorAnswer": 1,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "refs": [
+        "hobsonPeace",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Hobson descreve o propósito da diplomacia, não currículo de diplomatas e servidores de segurança em conjunto."
+    },
+    "axis:diplomacia_47": {
+      "statement": "Pactos de defesa mútua e compartilhamento de inteligência militar protegem melhor um país do que declarações de neutralidade.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "hobsonDefence",
+        "movement"
+      ],
+      "rationale": "Internacionalismo e autodefesa não definem vantagem comparativa de pactos de defesa e inteligência sobre neutralidade."
+    },
+    "axis:diplomacia_48": {
+      "statement": "O Atlântico Sul e a América Latina devem permanecer zonas livres de armas nucleares e de frotas estrangeiras de guerra.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "peace",
+        "military",
+        "movement"
+      ],
+      "rationale": "Não há posição específica sobre zona regional desnuclearizada e presença de frotas estrangeiras."
+    },
+    "axis:diplomacia_49": {
+      "statement": "Em operações de guerra, comandantes em campo não deveriam ser paralisados por regras jurídicas criadas para tempos de paz.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "refs": [
+        "military",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "Controle político das forças não decide exceções jurídicas operacionais no campo de batalha."
+    },
+    "axis:diplomacia_50": {
+      "statement": "Acordos de paz negociados que poupem vidas civis são preferíveis a prolongar uma guerra em busca de rendição total do inimigo.",
+      "priorAnswer": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "refs": [
+        "peace",
+        "hobsonPeace",
+        "movement"
+      ],
+      "rationale": "O custo destrutivo da guerra e a prioridade do entendimento sustentam preferência condicional por acordo que preserve vidas; não há regra sobre rendição total em toda guerra."
+    }
+  },
+  "bibliographicLeads": [
+    {
+      "url": "https://play.google.com/store/books/details/S_G_Hobson_Guild_Principles_in_War_and_Peace?id=N7QcBwBTCLIC",
+      "title": "S. G. Hobson, Guild Principles in War and Peace (1918)",
+      "access": "registro bibliográfico encontrado; conteúdo não examinado"
+    },
+    {
+      "url": "https://www.sussex.ac.uk/library/speccoll/collection_catalogues/reckitt.html",
+      "title": "Maurice Reckitt Archive, University of Sussex, 16/8–9 e 16/13",
+      "access": "inventário consultado; panfletos e documentos originais ainda não examinados"
+    }
+  ]
+}

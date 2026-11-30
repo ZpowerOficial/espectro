@@ -1,0 +1,701 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c3e-intervention-review",
+  "currentId": "socialismo_guildista",
+  "bankSha256": "64830c23127b1edc56fa5469f12e0464fd0af313849e112812665f0b6728eaef",
+  "scope": "Núcleo da tradição britânica madura (1915–1922), com posições autorais identificadas e sem generalizar a fases posteriores.",
+  "decision": "diagnostic_only",
+  "sources": {
+    "diversity": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. XII, pp. 209–210",
+      "access": "transcrição OCR reconsultada; não fac-símile",
+      "fact": "Diferentes países devem desenvolver sistemas ajustados às próprias condições; cooperação cordial depende de alguma afinidade entre instituições livres. Intercâmbio com regimes diferentes é possível."
+    },
+    "russia": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. XII, pp. 211–213",
+      "access": "transcrição OCR reconsultada; não fac-símile",
+      "fact": "Critica as ações militares e o isolamento impostos pelas potências aliadas à Rússia; considera que a pressão externa contribuiu para a disciplina e burocratização revolucionárias."
+    },
+    "federation": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. XII, p. 216",
+      "access": "transcrição OCR reconsultada; não fac-símile",
+      "fact": "Defende solidariedade internacional entre movimentos análogos, federação de comunidades livres e autônomas e intercâmbio comercial mesmo entre sociedades guildistas e capitalistas."
+    },
+    "firstDuty": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, seção V, p. 115",
+      "access": "texto extraído do PDF reconsultado; captura da página indisponível",
+      "fact": "Dever primário do Estado para com seu povo não é apresentado como egoísmo nacional; compreensão de outros regimes precede força, que pode ser necessária em casos extremos."
+    },
+    "democracyAid": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, seção V, pp. 118–119",
+      "access": "texto extraído do PDF reconsultado; captura da página indisponível",
+      "fact": "A vantagem comercial sobre sociedades capitalistas é contrária ao princípio guildista de prosperidade comum. Defende ajuda substancial a elementos democráticos estrangeiros, exemplo e persuasão, além de defesa armada contra ataques."
+    },
+    "ideas": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, seção V, pp. 117–120",
+      "access": "texto extraído do PDF reconsultado; captura da página indisponível",
+      "fact": "Descreve difusão internacional de ideias como função da diplomacia; defende diplomacia de aproximação entre povos, admite propaganda e ajuda exterior e distingue essa função do comércio consular."
+    },
+    "publicPolicy": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, seção V, pp. 119–120",
+      "access": "texto extraído do PDF reconsultado; captura da página indisponível",
+      "fact": "Guildas necessitam de matérias-primas e bens externos e controlariam consulares comerciais. Decisões de política pública pertencem à cidadania e não devem ser subordinadas a interesses econômicos ou setoriais."
+    },
+    "colonies": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, seção V, pp. 120–121",
+      "access": "texto extraído do PDF reconsultado; captura da página indisponível",
+      "fact": "Rejeita exploração econômica dos povos colonizados, mas mantém uma concepção paternalista de tutela colonial. Não demonstra uma posição universal de não interferência ou autodeterminação colonial."
+    },
+    "movement": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "verbete, objetivos da National Guilds League e parágrafos sobre Rússia",
+      "access": "verbete integral reconsultado",
+      "fact": "Cole relata solidariedade oficial da League com a república soviética russa, sem adesão organizacional aos princípios comunistas ou aos métodos bolcheviques na Grã-Bretanha. Existiam divisões de política e estratégia."
+    },
+    "historicalSplit": {
+      "url": "https://refubium.fu-berlin.de/bitstream/handle/fub188/39425/PhD_thesis_Norris-Broughton_Final_Version.pdf?isAllowed=y&sequence=4",
+      "author": "Norris-Broughton",
+      "title": "Tese de doutorado, versão final (2023)",
+      "locator": "cap. IV, pp. 194–196, notas 707–718",
+      "access": "trecho textual consultado; captura do PDF indisponível; documentos arquivísticos citados não reabertos",
+      "fact": "Registra a controvérsia interna da League sobre os bolcheviques, incluindo crítica de Bechhofer e defesa de Mellor e Postgate. É reconstrução secundária, não programa oficial."
+    }
+  },
+  "decisions": {
+    "axis:intervencao_01": {
+      "statement": "Nenhum país tem o direito de tentar mudar o governo de outro.",
+      "priorAnswer": 1,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "diversity",
+        "russia",
+        "democracyAid"
+      ],
+      "rationale": "A oposição à imposição externa não estabelece ausência de qualquer direito de tentar modificar governos, inclusive por ajuda e persuasão."
+    },
+    "axis:intervencao_02": {
+      "statement": "O Brasil deve pressionar outros países quando o interesse nacional está em jogo.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "Prioridade doméstica não resolve os meios ou limites de pressão por interesse nacional."
+    },
+    "axis:intervencao_03": {
+      "statement": "O Brasil deveria evitar alianças militares que possam envolvê-lo em conflitos externos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "federation"
+      ],
+      "rationale": "A cooperação internacional não decide se uma aliança militar específica deve ser evitada."
+    },
+    "axis:intervencao_04": {
+      "statement": "A política externa deve priorizar a influência do país sobre seus vizinhos.",
+      "priorAnswer": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "democracyAid"
+      ],
+      "rationale": "A busca de prosperidade comum e solidariedade se opõe à elevação da influência sobre vizinhos a finalidade prioritária; inferência condicionada."
+    },
+    "axis:intervencao_05": {
+      "statement": "O Brasil não deveria enviar soldados para o exterior, nem em missões de paz.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "A força como último recurso não implica proibição de missões internacionais de paz."
+    },
+    "axis:intervencao_06": {
+      "statement": "O Brasil deve exercer pressão diplomática para defender interesses brasileiros no exterior.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "publicPolicy"
+      ],
+      "rationale": "Defender interesses domésticos é compatível com diplomacia, mas as fontes não estabelecem uma regra sobre pressão diplomática."
+    },
+    "axis:intervencao_07": {
+      "statement": "Mesmo diante de um genocídio em um país vizinho, o Brasil não deveria se envolver militarmente.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "Hobson admite força excepcional; não há critério de intervenção militar diante de genocídio em país vizinho."
+    },
+    "axis:intervencao_08": {
+      "statement": "O Brasil deveria poder aplicar sanções quando seus interesses forem ameaçados.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "russia"
+      ],
+      "rationale": "Crítica à pressão contra a Rússia não decide admissibilidade geral de sanções defensivas."
+    },
+    "axis:intervencao_09": {
+      "statement": "Conflitos entre países devem ser resolvidos por organismos internacionais, não por potências.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "firstDuty"
+      ],
+      "rationale": "Uma federação futura de comunidades livres não estabelece competências de organismos internacionais contemporâneos nem exclusão das potências."
+    },
+    "axis:intervencao_10": {
+      "statement": "O Brasil deveria exercer liderança política sobre a América do Sul.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "publicPolicy"
+      ],
+      "rationale": "Cooperação sem hegemonia não estabelece se a liderança brasileira deve ser exercida em contexto regional específico."
+    },
+    "axis:intervencao_11": {
+      "statement": "O Brasil deve evitar blocos que exijam alinhamento automático com outras potências.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "firstDuty"
+      ],
+      "rationale": "Diversidade institucional não define cláusulas de alinhamento automático ou critérios de adesão a blocos."
+    },
+    "axis:intervencao_12": {
+      "statement": "O Brasil deve influenciar governos vizinhos quando isso aumenta sua segurança.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "democracyAid",
+        "firstDuty"
+      ],
+      "rationale": "A difusão de ideias e defesa coletiva não estabelece direito de influenciar governos para elevar a segurança nacional."
+    },
+    "axis:intervencao_13": {
+      "statement": "Cada povo deve resolver seus próprios problemas, sem interferência de fora.",
+      "priorAnswer": 1,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "diversity",
+        "democracyAid"
+      ],
+      "rationale": "Autonomia na definição do sistema nacional coexiste com ajuda concreta de outros países; a exclusão geral de interferência é mais forte que as fontes."
+    },
+    "axis:intervencao_14": {
+      "statement": "O Brasil deveria usar até força militar para garantir seus interesses na América do Sul.",
+      "priorAnswer": -1,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "Interesses nacionais podem incluir defesa de população atacada ou expansão; as fontes não decidem a proposição inteira sobre emprego de força."
+    },
+    "axis:intervencao_15": {
+      "statement": "O Brasil não deveria aplicar sanções a países cujos governos desaprova.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "russia",
+        "firstDuty"
+      ],
+      "rationale": "A oposição a um isolamento específico não estabelece regra universal de sanções por reprovação a outro governo."
+    },
+    "axis:intervencao_16": {
+      "statement": "Nenhum tratado internacional deve valer mais do que o interesse nacional.",
+      "priorAnswer": -1,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "firstDuty"
+      ],
+      "rationale": "Cole rejeita nacionalismo fechado e Hobson prioriza dever doméstico sem egoísmo; não formulam hierarquia jurídica universal entre tratados e interesse nacional."
+    },
+    "axis:intervencao_17": {
+      "statement": "O Brasil deve permanecer neutro em guerras, mesmo sob pressão de aliados.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "Força defensiva e apoio a democracias são admitidos; neutralidade incondicional em guerras não foi estabelecida."
+    },
+    "axis:intervencao_18": {
+      "statement": "Defender interesses nacionais deve orientar a atuação do país no exterior.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "federation"
+      ],
+      "rationale": "Hobson atribui primazia aos deveres domésticos, enquanto Cole propõe solidariedade além do país. A formulação genérica não separa ambos os sentidos."
+    },
+    "axis:intervencao_19": {
+      "statement": "O Brasil não deveria manter bases militares em outros países.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "Não há regra documentada sobre instalações militares no território de outros Estados."
+    },
+    "axis:intervencao_20": {
+      "statement": "O Brasil deve pressionar governos vizinhos que ameacem cidadãos brasileiros.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "publicPolicy"
+      ],
+      "rationale": "A proteção de cidadãos é compatível com a concepção de Estado de Hobson, mas não resolve o uso de pressão sobre governos vizinhos."
+    },
+    "axis:intervencao_21": {
+      "statement": "O país deve manter relações diplomáticas com qualquer governo que controle efetivamente outro Estado, sem julgar seu regime interno.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "diversity",
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "Compreender autocracias e manter intercâmbio não implica reconhecimento diplomático automático sem considerar o regime interno."
+    },
+    "axis:intervencao_22": {
+      "statement": "Se um governo estrangeiro expropriar empresas ou obras financiadas pelo nosso país, o Estado deve retaliar com medidas diplomáticas e econômicas.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "publicPolicy",
+        "russia"
+      ],
+      "rationale": "Crítica à propriedade capitalista e à coerção internacional não estabelece resposta específica à expropriação de ativos estrangeiros."
+    },
+    "axis:intervencao_23": {
+      "statement": "Órgãos de Estado nunca devem financiar partidos, organizações civis ou veículos de imprensa que atuem na política interna de outro país.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "democracyAid",
+        "ideas"
+      ],
+      "rationale": "Ajuda e propaganda são defendidas em Hobson, mas as fontes não resolvem o financiamento estatal específico de partidos, mídia ou organizações."
+    },
+    "axis:intervencao_24": {
+      "statement": "Cooperação técnica, crédito público e ajuda externa só devem ser concedidos quando trouxerem ganhos econômicos ou geopolíticos ao país.",
+      "priorAnswer": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "democracyAid",
+        "federation"
+      ],
+      "rationale": "A ajuda substancial a democratas e a preocupação com movimentos externos não dependem exclusivamente de vantagem própria; instrumentos específicos de crédito não são prescritos."
+    },
+    "axis:intervencao_25": {
+      "statement": "O comércio exterior do país deve continuar normalmente com todas as nações, mesmo quando grandes potências decretam embargos contra elas.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "russia"
+      ],
+      "rationale": "Cole admite comércio entre sistemas diferentes e critica isolamento da Rússia, não toda adesão a embargo em qualquer circunstância."
+    },
+    "axis:intervencao_26": {
+      "statement": "O Estado deve estar disposto a enviar operações especiais ao exterior para resgatar cidadãos nacionais mantidos reféns em zonas de crise.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "Não há posição documentada sobre missões especiais de resgate de cidadãos no exterior."
+    },
+    "axis:intervencao_27": {
+      "statement": "Crises constitucionais ou eleitorais em países vizinhos devem ser resolvidas exclusivamente pelos cidadãos e instituições locais.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "diversity",
+        "democracyAid",
+        "movement"
+      ],
+      "rationale": "Autonomia institucional coexiste com solidariedade e ajuda; não há regra para crises constitucionais vizinhas nem exclusividade de agentes locais."
+    },
+    "axis:intervencao_28": {
+      "statement": "Sempre que outro país impuser vistos ou restrições a cidadãos brasileiros, o governo deve aplicar reciprocidade imediata e equivalente.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "diversity"
+      ],
+      "rationale": "Não se estabelece reciprocidade automática de vistos ou restrições migratórias."
+    },
+    "axis:intervencao_29": {
+      "statement": "O país não deve fornecer armas, munições nem dados de inteligência a nenhum dos lados envolvidos em uma guerra estrangeira.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "democracyAid",
+        "firstDuty"
+      ],
+      "rationale": "A ajuda internacional e a defesa armada são admitidas, sem definir transferências de armas ou inteligência para lados em guerra."
+    },
+    "axis:intervencao_30": {
+      "statement": "A diplomacia deve agir ativamente para garantir a empresas nacionais acesso privilegiado a energia, portos e minerais em países vizinhos.",
+      "priorAnswer": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "refs": [
+        "publicPolicy",
+        "democracyAid",
+        "colonies"
+      ],
+      "rationale": "Hobson separa comércio consular de política pública e rejeita sua subordinação a interesse econômico particular; isso sustenta oposição condicionada ao privilégio empresarial externo, não rejeição do comércio."
+    },
+    "axis:intervencao_31": {
+      "statement": "Leis nacionais não devem pretender punir atos praticados inteiramente dentro do território soberano de outro país.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "diversity",
+        "publicPolicy"
+      ],
+      "rationale": "Respeito à diversidade não fixa alcance extraterritorial de leis penais ou civis."
+    },
+    "axis:intervencao_32": {
+      "statement": "O controle exclusivo sobre recursos da Amazônia e do Atlântico Sul deve prevalecer sobre qualquer proposta de gestão internacional compartilhada.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "publicPolicy"
+      ],
+      "rationale": "O modelo de federação internacional não define soberania sobre Amazônia e Atlântico Sul ou gestão internacional de recursos."
+    },
+    "axis:intervencao_33": {
+      "statement": "Embaixadores devem limitar-se ao diálogo institucional e à assistência consular, sem opinar sobre leis ou disputas internas do país anfitrião.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "ideas",
+        "publicPolicy"
+      ],
+      "rationale": "Hobson distingue diplomatas e cônsules e lhes atribui função de ideias; não estabelece regra jurídica sobre manifestação pública em disputas do país anfitrião."
+    },
+    "axis:intervencao_34": {
+      "statement": "O país deve condicionar sua cooperação em órgãos multilaterais à obtenção de poder decisório compatível com seu peso demográfico e econômico.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "diversity"
+      ],
+      "rationale": "Não se documentam critérios de distribuição de votos, veto ou peso econômico em organismos multilaterais."
+    },
+    "axis:intervencao_35": {
+      "statement": "O território, os portos e o espaço aéreo nacionais devem ser vedados à passagem de tropas estrangeiras rumo a conflitos em terceiros países.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "Não há política específica de trânsito de tropas estrangeiras pelo território nacional."
+    },
+    "axis:intervencao_36": {
+      "statement": "O governo deve agir diplomaticamente para impedir que potências extrarregionais instalem bases ou radares militares em países vizinhos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "Defesa armada é admitida, sem definir postura sobre bases ou radares extrarregionais nos países vizinhos."
+    },
+    "axis:intervencao_37": {
+      "statement": "Acordos comerciais e linhas de crédito não devem incluir cláusulas que exijam reformas políticas internas nos países parceiros.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "diversity",
+        "democracyAid",
+        "publicPolicy"
+      ],
+      "rationale": "Hobson admite ajuda a elementos democráticos e Cole valoriza autonomia; não há regra sobre condicionalidade de crédito ou cláusulas comerciais."
+    },
+    "axis:intervencao_38": {
+      "statement": "Embaixadas e serviços de inteligência devem atuar de forma coordenada para ajudar empresas nacionais a vencer licitações estratégicas no exterior.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "publicPolicy",
+        "ideas"
+      ],
+      "rationale": "A primazia da cidadania contraria subordinação econômica da política externa, mas não decide a colaboração entre serviços de inteligência e empresas em licitações."
+    },
+    "axis:intervencao_39": {
+      "statement": "Em fóruns internacionais, o país deve abster-se de resoluções que condenem costumes ou instituições internas de Estados soberanos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "diversity",
+        "democracyAid",
+        "colonies"
+      ],
+      "rationale": "Respeito à diversidade não implica abstenção universal de condenar instituições internas, dada a defesa de democracia e crítica a exploração."
+    },
+    "axis:intervencao_40": {
+      "statement": "O país deve projetar presença naval e diplomática no exterior para proteger rotas comerciais e cabos submarinos vitais à sua economia.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "publicPolicy",
+        "firstDuty"
+      ],
+      "rationale": "Intercâmbio comercial e autodefesa não estabelecem presença naval para proteção específica de rotas e cabos submarinos."
+    },
+    "axis:intervencao_41": {
+      "statement": "Forças policiais e militares jamais devem cruzar a fronteira para perseguir criminosos sem autorização expressa do governo vizinho.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "diversity"
+      ],
+      "rationale": "Não há posição documentada sobre perseguição transfronteiriça e autorização policial."
+    },
+    "axis:intervencao_42": {
+      "statement": "Se um país vizinho não contiver grupos armados que ataquem nossas fronteiras, o Estado deve neutralizá-los mesmo além da linha divisória.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "democracyAid"
+      ],
+      "rationale": "Defesa de fronteiras não determina direito de ação militar extraterritorial contra grupos armados."
+    },
+    "axis:intervencao_43": {
+      "statement": "Mudanças de regime apoiadas por governos estrangeiros violam a autodeterminação dos povos, mesmo quando prometem restaurar a democracia.",
+      "priorAnswer": 1,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "russia",
+        "movement",
+        "democracyAid",
+        "historicalSplit"
+      ],
+      "rationale": "Condenar coerção externa não permite equiparar toda ajuda a movimentos democráticos à violação de autodeterminação; solidariedade oficial com a Rússia tampouco é adesão a métodos de mudança de regime."
+    },
+    "axis:intervencao_44": {
+      "statement": "O país deve retirar-se de pactos ambientais ou regulatórios internacionais sempre que eles limitarem seu desenvolvimento industrial e energético.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "publicPolicy"
+      ],
+      "rationale": "A cooperação internacional não resolve retirada de pactos ambientais diante de restrições ao desenvolvimento energético."
+    },
+    "axis:intervencao_45": {
+      "statement": "O país deve recusar pedidos estrangeiros para congelar bens de outras nações quando não houver decisão formal de órgão multilateral.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "russia",
+        "firstDuty"
+      ],
+      "rationale": "Não se estabelece regra de congelamento de bens condicionada à decisão multilateral."
+    },
+    "axis:intervencao_46": {
+      "statement": "Blocos de integração regional só devem ser mantidos enquanto ampliarem a liderança política e o mercado externo do próprio país.",
+      "priorAnswer": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "democracyAid",
+        "publicPolicy"
+      ],
+      "rationale": "Federação e cooperação visam interesses comuns que não se reduzem a liderança e expansão comercial próprias; inferência condicionada."
+    },
+    "axis:intervencao_47": {
+      "statement": "Tribunais nacionais não devem abrir processos contra autoridades estrangeiras por decisões tomadas fora da jurisdição do nosso país.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "diversity",
+        "publicPolicy"
+      ],
+      "rationale": "Não se estabelece jurisdição de tribunais sobre atos de autoridades estrangeiras."
+    },
+    "axis:intervencao_48": {
+      "statement": "O governo deve defender ativamente cidadãos e empresas nacionais no exterior contra multas ou processos estrangeiros considerados abusivos.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "firstDuty",
+        "publicPolicy"
+      ],
+      "rationale": "A primazia dos deveres domésticos não resolve atuação consular contra processos estrangeiros nem o tratamento conjunto de cidadãos e empresas."
+    },
+    "axis:intervencao_49": {
+      "statement": "O Estado não deve manter campanhas de comunicação no exterior voltadas a influenciar a opinião pública de outras sociedades.",
+      "priorAnswer": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "refs": [
+        "ideas",
+        "democracyAid"
+      ],
+      "rationale": "Hobson atribui à diplomacia a difusão de ideias e admite propaganda externa. Isso é contrapeso direto à proibição geral, mas não prova aprovação de toda campanha ou posição comum da League."
+    },
+    "axis:intervencao_50": {
+      "statement": "Tratados sobre rios, energia e recursos fronteiriços compartilhados devem ser renegociados com firmeza sempre que o abastecimento nacional exigir.",
+      "priorAnswer": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "author_convergence_or_unresolved",
+      "refs": [
+        "federation",
+        "firstDuty"
+      ],
+      "rationale": "Intercâmbio e cooperação não estabelecem regra de renegociação de tratados fronteiriços por necessidade de abastecimento."
+    }
+  }
+}
