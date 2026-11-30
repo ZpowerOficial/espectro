@@ -122,7 +122,8 @@ function isCacheable(request, url) {
   if (url.pathname.endsWith('/flutter_service_worker.js')) return false;
   // Arquivos de descoberta e mapas não devem receber HTML do fallback/cache.
   if (url.pathname.startsWith('/.well-known/') ||
-      url.pathname === '/ard.json' || url.pathname.endsWith('.map')) return false;
+      url.pathname === '/ard.json' || url.pathname === '/release.json' ||
+      url.pathname.endsWith('.map')) return false;
   return true;
 }
 
