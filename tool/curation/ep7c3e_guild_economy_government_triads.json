@@ -1,0 +1,2917 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c3e-economy-government-triads",
+  "currentId": "socialismo_guildista",
+  "bankSha256": "64830c23127b1edc56fa5469f12e0464fd0af313849e112812665f0b6728eaef",
+  "scope": "Núcleo da tradição britânica madura (1915–1922), com posições autorais identificadas e sem generalizar a fases posteriores.",
+  "decision": "diagnostic_only",
+  "sources": {
+    "ownership": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "parágrafos sobre titularidade comunal e rejeição da administração estatal",
+      "access": "HTML reconsultado",
+      "fact": "Propriedade comunal, administração pelos produtores e participação dos consumidores nas decisões de política."
+    },
+    "transition": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "parágrafos sobre nacionalização, encroaching control, eleição de supervisores e contrato coletivo",
+      "access": "HTML reconsultado",
+      "fact": "Nacionalização com controle democrático e transferência progressiva de poderes produtivos aos trabalhadores."
+    },
+    "maintenance": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "parágrafos sobre Building Guilds, continuous pay e free communal service",
+      "access": "HTML reconsultado",
+      "fact": "Manutenção material dos trabalhadores e substituição da motivação pelo lucro por serviço à comunidade."
+    },
+    "building": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "relato das Building Guilds, contratos de 1920–1921",
+      "access": "Referência do EP7c3e anterior; não revalidação visual nesta etapa.",
+      "fact": "Construção para autoridades públicas ao custo, sem distribuição de lucro ou dividendos aos trabalhadores; garantia laboral e manutenção salarial."
+    },
+    "civic": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VI, pp. 108–110 (PDF pp. 111–113)",
+      "access": "Texto extraído reconsultado; não conferido visualmente nesta passagem",
+      "fact": "Conselhos de cidadãos articulam serviços médicos, sanitários, educacionais e culturais com guildas autônomas."
+    },
+    "prices": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VIII, pp. 141–143 (PDF pp. 144–146)",
+      "access": "Texto extraído; captura PDF p. 145 falhou",
+      "fact": "Negociação entre consumidores e produtores, arbitragem comunal e ajuste de preços por finalidade social."
+    },
+    "capital": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VIII, pp. 144–146 (PDF pp. 147–149)",
+      "access": "Texto extraído reconsultado; não conferido visualmente nesta passagem",
+      "fact": "Orçamentos das guildas, crítica dos conselhos, ratificação comunal e alocação de capital e renda por utilidade social."
+    },
+    "hobsonPrices": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "prefácio, pp. xiv–xv",
+      "access": "Referência do EP7c3e anterior; não revalidação visual nesta etapa.",
+      "fact": "Preços sociais de bens-chave podem divergir dos custos; manutenção do trabalho é encargo produtivo e preço exige autoridade consciente além do mercado."
+    },
+    "hobsonConsumer": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. II, pp. 23–25, 30–32; cap. IV, pp. 59–62",
+      "access": "Referência do EP7c3e anterior; não revalidação visual nesta etapa.",
+      "fact": "Distingue cidadania de consumo, confia mais no produtor e na guilda distributiva do que Cole, reserva autoridade estatal à política pública e prefere intervenção estatal em último recurso."
+    },
+    "hobsonCredit": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "parte sobre influência da guerra no trabalho, pp. 237–238, 246–251; discussão de crédito, pp. 279–280",
+      "access": "Referência do EP7c3e anterior; não revalidação visual nesta etapa.",
+      "fact": "Crédito baseado na capacidade produtiva, organizado pelo trabalho e grupos industriais; nacionalização bancária sem reformar o fundamento do crédito é insuficiente. Discute experiência monetária de guerra, não regra fiscal anticíclica moderna."
+    },
+    "program": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "definição da National Guilds League e parágrafos sobre democracia funcional",
+      "access": "Referência do EP7c3e anterior; não revalidação visual nesta etapa.",
+      "fact": "Autogoverno dos trabalhadores em guildas democráticas e articulação com demais organizações funcionais; democracia substantiva, sem votação indiscriminada de todos os assuntos."
+    },
+    "diffusion": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "parágrafo final antes das referências; discussão sobre eleição de supervisores",
+      "access": "Referência do EP7c3e anterior; não revalidação visual nesta etapa.",
+      "fact": "Distribuição ampla de poder com responsabilidade e eleição de supervisores pelos trabalhadores."
+    },
+    "recall": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VII, pp. 133–135 (PDF pp. 136–138)",
+      "access": "Texto extraído reconsultado; não conferido visualmente nesta passagem",
+      "fact": "Delegação indireta e revogação pelo próprio corpo que elegeu cada representante."
+    },
+    "leaders": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. III, pp. 52–54",
+      "access": "Referência do EP7c3e anterior; não revalidação visual nesta etapa.",
+      "fact": "Escolha dos dirigentes por quem trabalha sob sua direção; requisitos técnicos podem condicionar elegibilidade; consultores estritamente técnicos seguem seleção especializada."
+    },
+    "local": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920)",
+      "locator": "cap. VII, pp. 127–130",
+      "access": "Referência do EP7c3e anterior; não revalidação visual nesta etapa.",
+      "fact": "Comuna urbana coordena recursos, conflitos e assuntos gerais locais; pode delegar tarefas a bairros, inclusive controle policial."
+    },
+    "national": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VII, pp. 135–138 (PDF pp. 138–141)",
+      "access": "Texto extraído; captura PDF p. 139 falhou",
+      "fact": "Administração predominantemente local e regional; coordenação nacional, demarcação de competências, apelos e defesa."
+    },
+    "justice": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VIII, pp. 149–151 (PDF pp. 152–154)",
+      "access": "Texto extraído; captura PDF p. 153 falhou",
+      "fact": "Comuna define limites constitucionais, mantém sistema judicial uno, juízes qualificados e juízes leigos em casos sumários."
+    },
+    "federal": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, pp. 122–124 (PDF pp. 145–147)",
+      "access": "Texto extraído; captura PDF p. 146 falhou",
+      "fact": "Federalismo, representação cidadã e rejeição de obstáculos destinados a frustrar decisão eleitoral."
+    },
+    "sovereignty": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, pp. 137–138 (PDF pp. 160–161)",
+      "access": "P. 138 conferida visualmente nesta rodada",
+      "fact": "Soberania cidadã por meio do Estado e função econômica nas guildas; crítica ao equilíbrio de poderes de Cole."
+    },
+    "speech": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "prefácio, p. xvii, parágrafo final sobre impressores e greve ferroviária",
+      "access": "Referência do EP7c3e anterior; não revalidação visual nesta etapa.",
+      "fact": "Defende liberdade de expressar e publicar convicções sinceras diante de censura sindical."
+    },
+    "plural": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "parágrafos sobre a maioria e minoria da League na questão do Estado",
+      "access": "HTML reconsultado",
+      "fact": "Maioria propõe superar Estado capitalista; minoria admite adaptação. Não há desenho institucional único."
+    },
+    "coleDemocracy": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. II, pp. 31–38 (PDF pp. 34–41)",
+      "access": "Texto extraído reconsultado; não conferido visualmente nesta passagem",
+      "fact": "Representação funcional, escolha e controle dos representantes, distinção entre esfera de produtores e consumidores."
+    },
+    "coercion": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VIII, pp. 156–158 (PDF pp. 159–161)",
+      "access": "P. 156 conferida visualmente; pp. 157–158 texto extraído",
+      "fact": "Coerção residual como último recurso, proteção individual por pluralidade associativa e preferência por governo central pequeno."
+    },
+    "hobsonPreface": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "prefácio, pp. v–vi (PDF pp. 8–9)",
+      "access": "P. v conferida visualmente; p. vi texto extraído",
+      "fact": "Declara divergências com Cole acerca de consumidores e Estado; ação econômica dos trabalhadores é central."
+    },
+    "colePreface": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "prefácio, PDF p. 8",
+      "access": "Conferido visualmente nesta rodada",
+      "fact": "Cole explicita que o livro exprime em grande parte posições pessoais, sem ortodoxia única."
+    }
+  },
+  "decisions": {
+    "tri:0": {
+      "statement": "A maior parte ou toda a economia deveria ser estatizada.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "plural"
+      ],
+      "rationale": "Estatização pode designar propriedade pública ou administração política; avaliações distintas."
+    },
+    "tri:1": {
+      "statement": "O capitalismo deveria ser fundamentalmente substituído.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": 2,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "superação capitalista",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "Superação do capital privado e do assalariamento é constitutiva."
+    },
+    "tri:2": {
+      "statement": "Deveria existir um sistema nacional de saúde público.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "national"
+      ],
+      "rationale": "Guildas médicas e conselhos em escalas territoriais; público não significa ministerial."
+    },
+    "tri:3": {
+      "statement": "A indústria estatal costuma ser uma má ideia.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "gestão industrial",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Rejeição comum à administração estatal direta, não à titularidade pública."
+    },
+    "tri:4": {
+      "statement": "O governo deveria administrar o setor de planos de saúde.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "civic"
+      ],
+      "rationale": "Sistema cívico não estabelece administração de planos de saúde privados."
+    },
+    "tri:5": {
+      "statement": "Serviços públicos como estradas e eletricidade deveriam ser todos estatais.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "civic"
+      ],
+      "rationale": "Propriedade comunal não implica gestão estatal de todos os serviços."
+    },
+    "tri:6": {
+      "statement": "O capitalismo tem problemas.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": 2,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "superação capitalista",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "Insegurança e subordinação do trabalhador são problemas estruturais."
+    },
+    "tri:7": {
+      "statement": "Alguns setores, como o serviço postal, deveriam ser administrados pelo governo.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "national"
+      ],
+      "rationale": "Não há regra sobre gestão governamental direta dos correios."
+    },
+    "tri:8": {
+      "statement": "A regulação não consegue resolver todos os problemas da economia.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "limites regulatórios",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Regulação não substitui mudança de titularidade e comando produtivo."
+    },
+    "tri:9": {
+      "statement": "O capitalismo estritamente regulado é a economia ideal.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": -2,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "modelo econômico",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "Capitalismo regulado não é o sistema final proposto."
+    },
+    "tri:10": {
+      "statement": "Para todo problema econômico existe uma regulação capaz de resolvê-lo.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "limites regulatórios",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Mera regulação não resolve subordinação estrutural; não é tese sobre cada problema."
+    },
+    "tri:11": {
+      "statement": "Empresas que burlam regras às escondidas e são pegas deveriam ser dissolvidas.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Não se prevê dissolução automática de empresas infratoras."
+    },
+    "tri:12": {
+      "statement": "O governo deve regular a economia para proteger o meio ambiente.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "civic",
+        "ownership"
+      ],
+      "rationale": "Coordenação coletiva não especifica política regulatória ambiental."
+    },
+    "tri:13": {
+      "statement": "O governo é necessário para desmontar monopólios e garantir concorrência justa.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Rejeição da concorrência como ideal não decide necessidade de medidas antimonopólio transitórias."
+    },
+    "tri:14": {
+      "statement": "Regulações governamentais raramente resolvem por completo o problema que pretendiam corrigir.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Insuficiência estrutural da regulação não prova frequência de falhas de normas."
+    },
+    "tri:15": {
+      "statement": "A economia deveria ser feita de empresas privadas com algumas regras para garantir concorrência justa.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": -2,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "modelo econômico",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "Propriedade capitalista concorrencial com regras contraria a socialização."
+    },
+    "tri:16": {
+      "statement": "Leis de proteção ao consumidor que garantam produtos seguros são importantes.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "consumidores",
+      "refs": [
+        "coleDemocracy",
+        "prices"
+      ],
+      "rationale": "Voz dos consumidores inclui qualidade dos produtos; norma de segurança específica não prescrita."
+    },
+    "tri:17": {
+      "statement": "O governo não deveria regular a economia de forma alguma.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "coordenação coletiva",
+      "refs": [
+        "prices",
+        "capital"
+      ],
+      "rationale": "Cole prevê decisões públicas vinculantes, não administração ministerial."
+    },
+    "tri:18": {
+      "statement": "Tudo o que puder ser deixado para o mercado livre deveria ser.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "coordenação coletiva",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "Propriedade comunal e serviço coletivo não tomam mercado livre como regra residual universal."
+    },
+    "tri:19": {
+      "statement": "O governo nunca deveria dissolver uma empresa.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Não há regra geral sobre dissolução governamental de empresas."
+    },
+    "tri:20": {
+      "statement": "A intervenção do governo na economia quase sempre piora a economia.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "prices"
+      ],
+      "rationale": "Crítica burocrática e coordenação pública não estabelecem frequência de prejuízo da intervenção."
+    },
+    "tri:21": {
+      "statement": "O mercado sempre produz o melhor produto, a menos que o governo interfira.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "limites do mercado",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "Crítica ao lucro contraria superioridade absoluta do mercado."
+    },
+    "tri:22": {
+      "statement": "A intervenção excessiva do governo prejudica a economia.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "prices"
+      ],
+      "rationale": "Excesso é circular; fontes não fixam limiar prejudicial de intervenção."
+    },
+    "tri:23": {
+      "statement": "A opressão das corporações é uma ameaça muito mais real do que a opressão do governo.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "plural"
+      ],
+      "rationale": "Crítica patronal e estatal não hierarquiza gravidade das duas ameaças."
+    },
+    "tri:24": {
+      "statement": "A concorrência geralmente melhora a economia.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "prices"
+      ],
+      "rationale": "Não há comparação empírica geral de concorrência e organização coletiva."
+    },
+    "tri:25": {
+      "statement": "O capitalismo é melhor do que qualquer alternativa existente.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": -2,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "superação capitalista",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "O capitalismo é o sistema cuja superação se propõe."
+    },
+    "tri:130": {
+      "statement": "O governo seria melhor se o povo votasse diretamente na maioria das questões.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "representação funcional",
+      "refs": [
+        "coleDemocracy",
+        "recall"
+      ],
+      "rationale": "Cole propõe representação funcional e delegação, não voto direto sobre maioria de questões."
+    },
+    "tri:131": {
+      "statement": "Julgamentos seriam melhores se fossem submetidos a voto popular direto.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "justiça",
+      "refs": [
+        "justice"
+      ],
+      "rationale": "Cole propõe juízes e jurisdição, não julgamento por voto popular."
+    },
+    "tri:132": {
+      "statement": "O governo deveria quase sempre seguir a opinião da maioria.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "federal"
+      ],
+      "rationale": "Delimitação funcional de Cole e decisão eleitoral de Hobson não provam obediência geral à maioria."
+    },
+    "tri:133": {
+      "statement": "A população como um todo costuma tomar boas decisões.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "federal"
+      ],
+      "rationale": "Legitimidade democrática não demonstra frequência de decisões corretas."
+    },
+    "tri:134": {
+      "statement": "Um país sem eleições justas não pode ser um bom país.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "convergence",
+      "theme": "legitimidade democrática",
+      "refs": [
+        "coleDemocracy",
+        "federal"
+      ],
+      "rationale": "Ambos exigem legitimidade dos representados; eleições justas são analogia condicionada."
+    },
+    "tri:135": {
+      "statement": "Cada pessoa deveria ter um voto de peso idêntico.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "federal"
+      ],
+      "rationale": "Representação funcional não define peso idêntico de voto em todas as instâncias."
+    },
+    "tri:136": {
+      "statement": "O povo deveria ter o poder de escolher seus líderes.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "escolha de dirigentes",
+      "refs": [
+        "transition",
+        "ownership"
+      ],
+      "rationale": "Eleição de supervisores e autogoverno são explícitos."
+    },
+    "tri:137": {
+      "statement": "O governo deve ser do povo e para o povo.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": 2,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "legitimidade democrática",
+      "refs": [
+        "ownership",
+        "transition",
+        "plural"
+      ],
+      "rationale": "Organização expressa vontade dos representados, não domínio de classe."
+    },
+    "tri:138": {
+      "statement": "A opinião popular nem sempre está certa.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "representação funcional",
+      "refs": [
+        "coleDemocracy",
+        "recall"
+      ],
+      "rationale": "Cole não toma maioria numérica genérica como critério suficiente de cada decisão."
+    },
+    "tri:139": {
+      "statement": "A democracia muitas vezes permite que a maioria viole os direitos dos dissidentes.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "coercion"
+      ],
+      "rationale": "Proteção associativa não prova frequência de violações pela maioria."
+    },
+    "tri:140": {
+      "statement": "A opinião popular deveria ter pouca influência nas políticas de governo.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "legitimidade democrática",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Reduzir voz dos governados nega autogoverno."
+    },
+    "tri:141": {
+      "statement": "Meu país não deveria ter eleições nem votações.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "escolha de dirigentes",
+      "refs": [
+        "coleDemocracy",
+        "federal"
+      ],
+      "rationale": "Ambos mantêm mecanismos de eleição e deliberação, com arquiteturas diferentes."
+    },
+    "tri:142": {
+      "statement": "Uma nação precisa de liderança forte para ter sucesso.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "transition",
+        "national"
+      ],
+      "rationale": "Liderança funcional não demonstra necessidade de líder nacional forte."
+    },
+    "tri:143": {
+      "statement": "O governo às vezes precisa fazer coisas impopulares pelo bem do povo.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "justice",
+        "coercion",
+        "federal"
+      ],
+      "rationale": "Decisões vinculantes podem contrariar indivíduos, sem regra geral de agir contra opinião popular."
+    },
+    "tri:144": {
+      "statement": "A sociedade não funcionaria sem líderes e seguidores.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "liderança funcional",
+      "refs": [
+        "transition",
+        "ownership"
+      ],
+      "rationale": "Eleição de supervisores preserva funções dirigentes; não hierarquia permanente."
+    },
+    "tri:145": {
+      "statement": "A sociedade exige que algumas pessoas tenham poder sobre outras para funcionar.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "autoridade residual",
+      "refs": [
+        "justice",
+        "coercion"
+      ],
+      "rationale": "Cole reconhece autoridade delimitada, não domínio pessoal amplo."
+    },
+    "tri:146": {
+      "statement": "Se tivesse a chance, implementaria minha ideologia no meu país mesmo que a maioria fosse contra.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "autogoverno",
+      "refs": [
+        "ownership",
+        "transition",
+        "plural"
+      ],
+      "rationale": "Impor doutrina aos governados contraria autogoverno; estratégia de transição é controversa."
+    },
+    "tri:147": {
+      "statement": "Quem chega ao poder deveria mantê-lo até ser forçado a largá-lo.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "responsabilidade",
+      "refs": [
+        "transition",
+        "ownership"
+      ],
+      "rationale": "Escolha e controle rejeitam apropriação permanente do cargo."
+    },
+    "tri:148": {
+      "statement": "Uma nação deveria obedecer sua liderança sem questionar.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": -2,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "autogoverno",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Obediência inquestionável contraria autogoverno."
+    },
+    "tri:149": {
+      "statement": "O governo não deveria tolerar opiniões divergentes.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "dissenso",
+      "refs": [
+        "coleDemocracy",
+        "speech",
+        "federal"
+      ],
+      "rationale": "Controle e deliberação exigem espaço de divergência, sem regra absoluta de expressão."
+    },
+    "tri:150": {
+      "statement": "As pessoas deveriam questionar as ações de quem está no poder.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "responsabilidade",
+      "refs": [
+        "transition",
+        "ownership"
+      ],
+      "rationale": "Controle ativo e responsabilidade são constitutivos."
+    },
+    "tri:151": {
+      "statement": "O governo é maior do que precisa ser.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "national",
+        "sovereignty",
+        "plural"
+      ],
+      "rationale": "Cole reduz centro; Hobson conserva Estado soberano. Tamanho atual não é definido."
+    },
+    "tri:152": {
+      "statement": "O governo tem poder demais.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "concentração de poder",
+      "refs": [
+        "ownership",
+        "plural"
+      ],
+      "rationale": "Crítica ao poder produtivo do Estado capitalista, não a toda autoridade comum."
+    },
+    "tri:153": {
+      "statement": "Não confio que o governo cuide dos meus interesses.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "plural",
+        "coercion"
+      ],
+      "rationale": "Crítica institucional não define confiança individual em todo governo."
+    },
+    "tri:154": {
+      "statement": "Governo pequeno costuma ser melhor que governo grande.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "national",
+        "sovereignty"
+      ],
+      "rationale": "Centro reduzido e funções coletivas amplas não estabelecem preferência genérica por tamanho."
+    },
+    "tri:155": {
+      "statement": "Nunca pode existir um governo sem corrupção.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coercion",
+        "national"
+      ],
+      "rationale": "Não há tese de impossibilidade universal de eliminar corrupção."
+    },
+    "tri:156": {
+      "statement": "A população consegue se proteger melhor do que o governo consegue protegê-la.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "justice",
+        "coercion"
+      ],
+      "rationale": "Proteção associativa e pública coexistem; comparação geral de autodefesa não estabelecida."
+    },
+    "tri:157": {
+      "statement": "O governo não deveria ter voz em como as pessoas vivem suas vidas.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "autoridade residual",
+      "refs": [
+        "coercion",
+        "justice"
+      ],
+      "rationale": "Cole minimiza coerção privada, mas admite normas comuns."
+    },
+    "tri:158": {
+      "statement": "As pessoas viveriam melhor sem governo.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "plural",
+        "national",
+        "sovereignty"
+      ],
+      "rationale": "Substituir Estado capitalista não implica abolir todo governo; o termo é ambíguo."
+    },
+    "tri:159": {
+      "statement": "Um governo oferece alguns serviços importantes para a população.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "funções públicas",
+      "refs": [
+        "civic",
+        "national"
+      ],
+      "rationale": "Instituições públicas prestam serviços importantes, distintas da burocracia estatal."
+    },
+    "tri:193": {
+      "statement": "Recursos minerais estratégicos do subsolo devem permanecer sob propriedade pública.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "titularidade",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Nacionalização de minas com controle democrático sustenta propriedade pública."
+    },
+    "tri:194": {
+      "statement": "Redes de água potável e saneamento básico funcionam melhor sob gestão direta do poder público.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "civic",
+        "ownership"
+      ],
+      "rationale": "Guildas sanitárias não demonstram superioridade de gestão governamental direta."
+    },
+    "tri:195": {
+      "statement": "Laboratórios farmacêuticos estatais devem fabricar medicamentos essenciais para garantir o abastecimento nacional.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "civic",
+        "ownership"
+      ],
+      "rationale": "Serviço médico não determina laboratório estatal produtor de medicamentos."
+    },
+    "tri:196": {
+      "statement": "Bancos públicos devem conduzir diretamente o financiamento de obras de infraestrutura e habitação popular.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Crédito coletivo não implica banco estatal operando diretamente crédito habitacional."
+    },
+    "tri:197": {
+      "statement": "Setores de base, como siderurgia, refino de petróleo e ferrovias, devem ser operados exclusivamente por empresas estatais.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": -2,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "gestão industrial",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Operação estatal exclusiva contraria autogoverno; ferrovias são exemplo explícito."
+    },
+    "tri:198": {
+      "statement": "O governo deve elaborar planos plurianuais vinculantes para definir metas de produção industrial e agrícola no país.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "capital",
+        "national"
+      ],
+      "rationale": "Orçamentos funcionais não equivalem a plano estatal plurianual de produção."
+    },
+    "tri:199": {
+      "statement": "Grandes fábricas, bancos e conglomerados agrícolas deveriam ser desapropriados e integrados a um sistema produtivo estatal.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Transferência comunal é comum; integração ao aparato estatal é contestada."
+    },
+    "tri:200": {
+      "statement": "A propriedade estatal de uma empresa não garante, por si só, atendimento eficiente ao cidadão.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": 2,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "gestão industrial",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Titularidade estatal isolada não basta; requer controle democrático e voz dos usuários."
+    },
+    "tri:201": {
+      "statement": "Ministérios governamentais não conseguem prever em detalhes todas as preferências de consumo da população.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "prices"
+      ],
+      "rationale": "Representação de consumidores não prova incapacidade técnica de previsão ministerial."
+    },
+    "tri:202": {
+      "statement": "Centralizar decisões produtivas no Estado frequentemente gera lentidão administrativa evitável.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": 1,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "burocracia",
+      "refs": [
+        "ownership",
+        "national"
+      ],
+      "rationale": "Crítica à burocracia e administração estatal sustenta objeção condicionada à lentidão."
+    },
+    "tri:203": {
+      "statement": "Empresas públicas também podem priorizar interesses corporativos internos em vez do bem coletivo.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "consumidores",
+      "refs": [
+        "coleDemocracy",
+        "prices"
+      ],
+      "rationale": "Interesse dos produtores não é idêntico ao geral, mesmo sob propriedade coletiva."
+    },
+    "tri:204": {
+      "statement": "Companhias estatais costumam sofrer loteamento político que prejudica sua gestão técnica e financeira.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "national"
+      ],
+      "rationale": "Crítica política não prova frequência de loteamento partidário e seus efeitos financeiros."
+    },
+    "tri:205": {
+      "statement": "O planejamento estatal da produção tem dificuldade para inovar na mesma velocidade que empreendimentos autônomos.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "national"
+      ],
+      "rationale": "Não se demonstra comparação de velocidade de inovação."
+    },
+    "tri:206": {
+      "statement": "Cobrir prejuízos recorrentes de estatais deficitárias desvia recursos públicos que fariam mais diferença em outras áreas.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "capital",
+        "ownership"
+      ],
+      "rationale": "Alocação social não estabelece regra de custo de oportunidade de prejuízos de estatais."
+    },
+    "tri:207": {
+      "statement": "A estatização de setores produtivos tende a gerar escassez crônica, desperdício de recursos e estagnação tecnológica.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Crítica à burocracia não prova escassez crônica e estagnação como resultado geral."
+    },
+    "tri:208": {
+      "statement": "O Estado não deveria ser dono nem administrador direto de empresas comerciais ou industriais.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "plural"
+      ],
+      "rationale": "A proibição inclui propriedade pública, defendida, e gestão direta, rejeitada."
+    },
+    "tri:209": {
+      "statement": "Concentrar a produção econômica nas mãos do governo concede aos governantes um poder perigoso sobre a subsistência civil.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "concentração de poder",
+      "refs": [
+        "ownership",
+        "plural"
+      ],
+      "rationale": "Concentração produtiva na autoridade política contraria autogoverno."
+    },
+    "tri:210": {
+      "statement": "Entregar a direção de toda a produção econômica ao Estado conduz inevitavelmente ao empobrecimento geral.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "national"
+      ],
+      "rationale": "Crítica à concentração não demonstra empobrecimento inevitável."
+    },
+    "tri:211": {
+      "statement": "Nenhuma atividade industrial, agrícola ou financeira deveria jamais ser operada diretamente pelo governo.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Modelo final não proíbe qualquer operação estatal durante toda transição."
+    },
+    "tri:212": {
+      "statement": "A economia planificada pelo Estado é um modelo historicamente fracassado que não deve ser retomado sob nenhuma forma.",
+      "category": 0,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "capital"
+      ],
+      "rationale": "Rejeitar administração estatal não equivale a rejeitar todo planejamento nem comprovar fracasso universal."
+    },
+    "tri:213": {
+      "statement": "Fabricantes de alimentos e medicamentos devem passar por fiscalização sanitária obrigatória antes de vender ao público.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "civic",
+        "coleDemocracy"
+      ],
+      "rationale": "Qualidade do produto não determina inspeção prévia obrigatória de cada fabricante."
+    },
+    "tri:214": {
+      "statement": "Regras claras de transparência contábil para instituições financeiras são indispensáveis para evitar fraudes e crises.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "capital",
+        "ownership"
+      ],
+      "rationale": "Organização do crédito não fixa regras contábeis financeiras."
+    },
+    "tri:215": {
+      "statement": "Agências públicas devem impor limites rigorosos a juros abusivos, cláusulas ocultas e algoritmos de precificação predatória.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "prices",
+        "capital"
+      ],
+      "rationale": "Preço social não determina limites jurídicos sobre juros e algoritmos."
+    },
+    "tri:216": {
+      "statement": "Toda grande empresa privada deveria submeter fusões, demissões em massa e novos produtos financeiros à aprovação estatal prévia.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "transition",
+        "ownership"
+      ],
+      "rationale": "Controle sindical de demissão não implica aprovação estatal de fusões e produtos financeiros."
+    },
+    "tri:217": {
+      "statement": "O poder público deve fixar tetos de lucro e padrões técnicos obrigatórios em todos os setores privados de utilidade coletiva.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "prices",
+        "ownership"
+      ],
+      "rationale": "Abolição de lucro e preços sociais não fixam tetos de lucro para todos os setores privados."
+    },
+    "tri:218": {
+      "statement": "Nenhum setor privado consegue atuar de modo ético sem supervisão estatal permanente sobre preços, contratos e investimentos.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Crítica ao capital não prova impossibilidade de conduta ética sem supervisão estatal permanente."
+    },
+    "tri:219": {
+      "statement": "Empresas privadas só deveriam operar sob licenças estatais renováveis condicionadas ao cumprimento estrito de metas sociais.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Controle gradual não prescreve licenças estatais renováveis de todas as empresas."
+    },
+    "tri:220": {
+      "statement": "Códigos regulatórios excessivamente extensos costumam produzir efeitos colaterais que seus criadores não previram.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "national"
+      ],
+      "rationale": "Não se demonstra frequência de efeitos imprevistos de códigos extensos."
+    },
+    "tri:221": {
+      "statement": "Agências reguladoras muitas vezes demoram a atualizar normas diante de mudanças tecnológicas rápidas.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "national"
+      ],
+      "rationale": "Não há evidência sobre atraso de atualização regulatória tecnológica."
+    },
+    "tri:222": {
+      "statement": "Multiplicar exigências burocráticas de conformidade não garante, por si só, conduta empresarial mais responsável.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "limites regulatórios",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Multiplicar regras não substitui transformar autoridade produtiva."
+    },
+    "tri:223": {
+      "statement": "Regras complexas de licenciamento costumam sufocar pequenos negócios enquanto grandes grupos pagam advogados para contorná-las.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Não há comparação de ônus de licenças por porte da empresa."
+    },
+    "tri:224": {
+      "statement": "Órgãos reguladores são frequentemente capturados pelo lobby das próprias grandes empresas que deveriam fiscalizar.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Crítica à classe capitalista não prova frequência de captura de agências."
+    },
+    "tri:225": {
+      "statement": "O excesso de alvarás, pareceres e carimbos estatais encarece produtos básicos sem entregar proteção real à sociedade.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "prices"
+      ],
+      "rationale": "Não se demonstra efeito de alvarás no preço de bens básicos."
+    },
+    "tri:226": {
+      "statement": "Tentar domesticar grandes corporações apenas com normas burocráticas gera brechas jurídicas e privilégios em vez de justiça econômica.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "limites regulatórios",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "A justiça econômica não se reduz a tutela burocrática; brechas são analogia, não resultado medido."
+    },
+    "tri:227": {
+      "statement": "O aparato de agências reguladoras cria cartéis protegidos por lei e distorce a economia mais do que corrige abusos.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "prices"
+      ],
+      "rationale": "Não há comparação de dano de cartéis legais e benefício regulatório."
+    },
+    "tri:228": {
+      "statement": "Confiar na burocracia regulatória para equilibrar o apetite de lucro privado e o interesse público é uma estratégia ineficaz.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": 2,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "modelo econômico",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "O programa rejeita conciliar lucro e serviço apenas pela burocracia, não todo uso transitório de normas."
+    },
+    "tri:229": {
+      "statement": "A malha atual de agências e códigos de regulação econômica causa muito mais prejuízo que benefício e deveria ser extinta.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Rejeitar capitalismo tutelado não significa extinguir todos os códigos e agências."
+    },
+    "tri:230": {
+      "statement": "Gerir a economia por meio de intermináveis regulamentos estatais sobre empresas privadas é o pior caminho possível.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Não classifica regulação burocrática como pior de todas as alternativas."
+    },
+    "tri:231": {
+      "statement": "O modelo de capitalismo tutelado por burocratas reguladores é um fracasso completo que deveria ser abandonado de vez.",
+      "category": 0,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Rejeitar o modelo final não comprova fracasso completo de todo capitalismo regulado."
+    },
+    "tri:232": {
+      "statement": "Facilitar a abertura rápida de novos negócios amplia a oferta de serviços e reduz preços para os consumidores.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "prices"
+      ],
+      "rationale": "Não se demonstra efeito de abertura acelerada sobre oferta e preços."
+    },
+    "tri:233": {
+      "statement": "Sinais livres de oferta e procura coordenam a distribuição cotidiana de mercadorias melhor que tabelas oficiais.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "prices",
+        "capital"
+      ],
+      "rationale": "Cole rejeita preços mercantis exclusivos, mas tampouco propõe tabelas oficiais isoladas."
+    },
+    "tri:234": {
+      "statement": "Eliminar subsídios governamentais e socorros a empresas falidas torna a economia mais produtiva e menos sujeita a privilégios.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "capital",
+        "ownership"
+      ],
+      "rationale": "Não se demonstra efeito de abolir subsídios e socorros."
+    },
+    "tri:235": {
+      "statement": "Contratos voluntários e livre empreendedorismo geram mais prosperidade duradoura do que programas estatais de estímulo.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "capital",
+        "ownership"
+      ],
+      "rationale": "Contrato coletivo e coordenação não coincidem com livre empreendimento privado nem estímulo estatal."
+    },
+    "tri:236": {
+      "statement": "Aposentadorias, ensino superior e hospitais teriam qualidade superior se funcionassem exclusivamente em mercados competitivos.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "capital"
+      ],
+      "rationale": "Saúde, educação e manutenção são organizadas coletivamente; comparação de qualidade é condicional."
+    },
+    "tri:237": {
+      "statement": "Toda infraestrutura, emissão monetária e prestação de serviços deveria operar apenas por contratos privados de livre mercado.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": -2,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "modelo econômico",
+      "refs": [
+        "ownership",
+        "maintenance",
+        "capital"
+      ],
+      "rationale": "Exclusividade de contratos de mercado nega propriedade comunal e coordenação."
+    },
+    "tri:238": {
+      "statement": "O livre mercado, sozinho, não resolve automaticamente todos os problemas sociais e ambientais de um país.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": 1,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "limites do mercado",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "Livre mercado não resolve todos os problemas sociais; política ambiental específica não inferida."
+    },
+    "tri:239": {
+      "statement": "A busca imediata por lucro privado às vezes negligencia pesquisas básicas que só dão retorno após décadas.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "capital",
+        "maintenance"
+      ],
+      "rationale": "Não há tese específica sobre subinvestimento privado em pesquisa de longo prazo."
+    },
+    "tri:240": {
+      "statement": "A livre concorrência nem sempre impede que consumidores sejam lesados por assimetria de informação técnica.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "ownership"
+      ],
+      "rationale": "Voz do consumidor não estabelece teoria específica de assimetria de informação."
+    },
+    "tri:241": {
+      "statement": "Deixar serviços essenciais apenas ao critério da rentabilidade pode desassistir regiões remotas ou de baixa renda.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "serviço não lucrativo",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "Produção por necessidade sustenta risco de exclusão quando rentabilidade é critério único."
+    },
+    "tri:242": {
+      "statement": "Mercados sem contrapesos institucionais tendem a concentrar capital em oligopólios que eliminam concorrentes menores.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Crítica ao capital concentrado não prova dinâmica universal de oligopolização."
+    },
+    "tri:243": {
+      "statement": "Decisões guiadas exclusivamente por preços de mercado costumam ignorar danos ecológicos lançados sobre toda a coletividade.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "civic"
+      ],
+      "rationale": "Finalidade social não estabelece teoria específica de externalidades ambientais."
+    },
+    "tri:244": {
+      "statement": "Mercados financeiros entregues apenas à autorregulação privada produzem bolhas especulativas e crises recorrentes.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "capital",
+        "hobsonCredit"
+      ],
+      "rationale": "Não se demonstra frequência de bolhas sob autorregulação privada."
+    },
+    "tri:245": {
+      "statement": "Tratar atendimento médico de urgência e acesso à água apenas como mercadorias de mercado produz injustiças humanas graves.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "serviços cívicos",
+      "refs": [
+        "civic",
+        "prices"
+      ],
+      "rationale": "Organização cívica de saúde e utilidades contraria tratá-las exclusivamente como mercadoria."
+    },
+    "tri:246": {
+      "statement": "A crença de que o mercado desimpedido premia sempre o mérito e promove o bem comum não resiste à realidade econômica.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "limites do mercado",
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "Insegurança e lucro privado contradizem mérito e bem comum assegurados pelo mercado."
+    },
+    "tri:247": {
+      "statement": "Forças de mercado sem freios públicos subordinam a dignidade do trabalho e a estabilidade social ao ganho trimestral.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": 2,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "segurança econômica",
+      "refs": [
+        "maintenance",
+        "ownership"
+      ],
+      "rationale": "Subordinação ao lucro e insegurança é crítica central; horizonte trimestral é analogia."
+    },
+    "tri:248": {
+      "statement": "O livre mercado irrestrito é um sistema predatório que inevitavelmente explora os mais vulneráveis e degrada a sociedade.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "segurança econômica",
+      "refs": [
+        "maintenance",
+        "ownership"
+      ],
+      "rationale": "Crítica à exploração sustenta oposição condicionada; não prova inevitabilidade empírica."
+    },
+    "tri:249": {
+      "statement": "Entregar o destino econômico de uma nação ao laissez-faire absoluto é socialmente desastroso e moralmente indefensável.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "maintenance"
+      ],
+      "rationale": "Não se estabelece resultado desastroso de todo caso de laissez-faire."
+    },
+    "tri:250": {
+      "statement": "A fé na mão invisível do mercado livre deveria ser completamente descartada como princípio de organização econômica.",
+      "category": 0,
+      "subcategory": 2,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "modelo econômico",
+      "refs": [
+        "ownership",
+        "maintenance",
+        "capital"
+      ],
+      "rationale": "Organização deliberada substitui laissez-faire como princípio exclusivo."
+    },
+    "tri:399": {
+      "statement": "Governantes precisam prestar contas periodicamente aos eleitores em processos transparentes e competitivos.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "responsabilidade",
+      "refs": [
+        "recall",
+        "coleDemocracy"
+      ],
+      "rationale": "Cole exige contato e controle regulares; competição eleitoral territorial é analogia."
+    },
+    "tri:400": {
+      "statement": "Orçamentos participativos permitem que moradores decidam melhor as prioridades de investimento de seus bairros.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "capital",
+        "recall"
+      ],
+      "rationale": "Orçamentos funcionais não provam superioridade de orçamento participativo de bairros."
+    },
+    "tri:401": {
+      "statement": "Mudanças constitucionais profundas só deveriam entrar em vigor após aprovação expressa em referendo popular.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "justice",
+        "federal"
+      ],
+      "rationale": "Legislação constitucional comunal não implica referendo obrigatório."
+    },
+    "tri:402": {
+      "statement": "Cidadãos deveriam poder revogar o mandato de representantes eleitos a qualquer momento por meio de petição e voto popular.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "recall"
+      ],
+      "rationale": "Revogação pelo corpo eleitor não implica petição e voto direto de todos para todo delegado."
+    },
+    "tri:403": {
+      "statement": "Conselhos sorteados entre cidadãos comuns deveriam ter poder deliberativo real sobre grandes políticas nacionais.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "recall"
+      ],
+      "rationale": "Não se documenta sorteio cívico deliberativo nacional."
+    },
+    "tri:404": {
+      "statement": "Mesmo decisões técnicas de política monetária e juros básicos deveriam ser submetidas à aprovação direta dos eleitores.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "representação funcional",
+      "refs": [
+        "capital",
+        "coleDemocracy"
+      ],
+      "rationale": "Cole atribui decisão econômica a órgãos funcionais e especialistas; não a votação direta de toda questão."
+    },
+    "tri:405": {
+      "statement": "Submeter sentenças criminais ao voto popular substituiria provas jurídicas pela emoção momentânea da multidão.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "justice"
+      ],
+      "rationale": "Sistema judicial não demonstra que voto popular substitua provas por emoções."
+    },
+    "tri:406": {
+      "statement": "Questões altamente técnicas, como protocolos de segurança nuclear ou aérea, não deveriam ser decididas em plebiscito.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "capital"
+      ],
+      "rationale": "Especialização funcional não decide plebiscito sobre protocolos nucleares ou aéreos."
+    },
+    "tri:407": {
+      "statement": "Nem toda decisão aprovada por maioria simples de votos é justa ou benéfica no longo prazo.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "representação funcional",
+      "refs": [
+        "coleDemocracy",
+        "recall"
+      ],
+      "rationale": "Maioria numérica não é condição suficiente de decisão justa em toda função."
+    },
+    "tri:408": {
+      "statement": "Ciclos eleitorais curtos levam governantes a priorizar medidas imediatistas de apelo popular em vez de reformas duradouras.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "recall",
+        "federal"
+      ],
+      "rationale": "Não se demonstra efeito de ciclos eleitorais curtos."
+    },
+    "tri:409": {
+      "statement": "Campanhas eleitorais de massa costumam premiar carisma e retórica emocional em vez de competência administrativa.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "federal"
+      ],
+      "rationale": "Não se demonstra preferência eleitoral geral por carisma sobre competência."
+    },
+    "tri:410": {
+      "statement": "O voto majoritário da população não deveria ter poder para definir os rumos econômicos e institucionais do país.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "sovereignty"
+      ],
+      "rationale": "Cole critica voto omnicompetente; Hobson preserva soberania cidadã. Questão mistura esferas."
+    },
+    "tri:411": {
+      "statement": "Ampliar mecanismos de consulta e deliberação popular torna a administração pública lenta, incoerente e vulnerável a paixões.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "national"
+      ],
+      "rationale": "Não há comparação de efeitos de consultas sobre rapidez e coerência."
+    },
+    "tri:412": {
+      "statement": "A escolha de governantes por sufrágio universal é um método falho que deveria ser abandonado.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "federal"
+      ],
+      "rationale": "Crítica a parlamento omnicompetente não implica abandonar sufrágio universal."
+    },
+    "tri:413": {
+      "statement": "A ideia de soberania popular é uma ficção política que produz governos piores do que alternativas não eleitorais.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "legitimidade democrática",
+      "refs": [
+        "ownership",
+        "transition",
+        "plural"
+      ],
+      "rationale": "Autogoverno nega que soberania dos representados seja ficção inferior a comando não eleito."
+    },
+    "tri:414": {
+      "statement": "Decisões de Estado jamais deveriam depender da aprovação das urnas ou da vontade numérica da maioria.",
+      "category": 4,
+      "subcategory": 0,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "legitimidade democrática",
+      "refs": [
+        "coleDemocracy",
+        "federal"
+      ],
+      "rationale": "Ambos exigem expressão da vontade dos governados, não voto numérico em todo assunto."
+    },
+    "tri:415": {
+      "statement": "Em momentos de calamidade pública, o comando central precisa de prerrogativas ágeis para restabelecer a ordem.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coercion",
+        "national"
+      ],
+      "rationale": "Coerção residual não estabelece poderes emergenciais de calamidade."
+    },
+    "tri:416": {
+      "statement": "O respeito à hierarquia institucional e à disciplina cívica é indispensável para a estabilidade de qualquer país.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "transition",
+        "coercion"
+      ],
+      "rationale": "Autoridade funcional não prova indispensabilidade de toda hierarquia à estabilidade."
+    },
+    "tri:417": {
+      "statement": "Concentrar decisões estratégicas em um Executivo forte evita a paralisia causada por disputas intermináveis entre órgãos.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "concentração de poder",
+      "refs": [
+        "ownership",
+        "plural",
+        "national"
+      ],
+      "rationale": "Concentração executiva contraria distribuição funcional; não se mede paralisia."
+    },
+    "tri:418": {
+      "statement": "O chefe de Estado deveria poder governar por decreto sem freios parlamentares quando julgar que a coesão nacional está em risco.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "concentração de poder",
+      "refs": [
+        "coleDemocracy",
+        "federal"
+      ],
+      "rationale": "Decretos sem controle representativo contrariam legitimidade democrática; regime emergencial não fixado."
+    },
+    "tri:419": {
+      "statement": "Governos provinciais e municipais deveriam atuar apenas como executores obedientes das diretrizes fixadas pelo poder central.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "autonomia local",
+      "refs": [
+        "national",
+        "federal"
+      ],
+      "rationale": "Ambos atribuem poderes próprios a instâncias locais, não mera execução central."
+    },
+    "tri:420": {
+      "statement": "Toda organização social, sindical ou midiática deveria operar sob supervisão e comando direto da autoridade estatal suprema.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": -2,
+      "priorDirection": -1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -2,
+      "scope": "movement_core",
+      "theme": "autogoverno",
+      "refs": [
+        "ownership",
+        "transition",
+        "plural"
+      ],
+      "rationale": "Comando estatal direto de sindicatos nega autonomia funcional."
+    },
+    "tri:421": {
+      "statement": "Nenhum governante deveria estar acima da lei ou imune a responsabilização por abusos de poder.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "convergence",
+      "theme": "responsabilidade",
+      "refs": [
+        "justice",
+        "sovereignty"
+      ],
+      "rationale": "Autoridade delimitada e soberania cidadã contrariam imunidade geral; regime jurídico específico não inferido."
+    },
+    "tri:422": {
+      "statement": "Exigir obediência cega às autoridades impede que erros graves do Estado sejam identificados e corrigidos a tempo.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "responsabilidade",
+      "refs": [
+        "transition",
+        "ownership"
+      ],
+      "rationale": "Controle ativo contraria obediência cega; não prova tempo de correção de todo erro."
+    },
+    "tri:423": {
+      "statement": "Suprimir manifestações pacíficas de divergência política em nome da ordem enfraquece a legitimidade das instituições.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coleDemocracy",
+        "coercion"
+      ],
+      "rationale": "Mínima coerção não estabelece regra específica de manifestações e legitimidade."
+    },
+    "tri:424": {
+      "statement": "Concentrar poder excessivo na cúpula do Executivo aumenta o risco de decisões arbitrárias e favoritismo político.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "concentração de poder",
+      "refs": [
+        "coercion",
+        "national"
+      ],
+      "rationale": "Cole descreve risco de usurpação de autoridade central; favoritismo não medido."
+    },
+    "tri:425": {
+      "statement": "Poderes de emergência concedidos ao governo central costumam se prolongar muito além da crise que os justificou.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coercion",
+        "national"
+      ],
+      "rationale": "Não se demonstra frequência de perpetuação de poderes emergenciais."
+    },
+    "tri:426": {
+      "statement": "Estruturas administrativas rigidamente hierárquicas sufocam a iniciativa local e demoram a enxergar problemas reais.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "autonomia local",
+      "refs": [
+        "ownership",
+        "national"
+      ],
+      "rationale": "Crítica à burocracia e defesa de iniciativa local; rapidez é inferência limitada."
+    },
+    "tri:427": {
+      "statement": "A busca por um Estado forte e centralizador quase sempre termina corroendo a autonomia da sociedade civil.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "national",
+        "sovereignty"
+      ],
+      "rationale": "Concentração pode ameaçar autonomia, mas não se comprova frequência; Hobson distingue soberania e administração."
+    },
+    "tri:428": {
+      "statement": "Governantes nunca deveriam ter prerrogativa para impor projetos nacionais contra a resistência pacífica da sociedade.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coercion",
+        "national"
+      ],
+      "rationale": "Preferência por consenso não proíbe toda decisão vinculante diante de resistência."
+    },
+    "tri:429": {
+      "statement": "A ideia de que a população precisa de tutela e mão firme do Estado trata adultos como incapazes.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "autoridade residual",
+      "refs": [
+        "coercion"
+      ],
+      "rationale": "Cole confia na capacidade de autogoverno e rejeita coerção como método normal."
+    },
+    "tri:430": {
+      "statement": "Descentralizar radicalmente o poder decisório é sempre preferível a confiar na sabedoria de um comando central forte.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "national",
+        "sovereignty"
+      ],
+      "rationale": "Autonomia local coexiste com decisão comum; o absoluto sempre não é demonstrado."
+    },
+    "tri:431": {
+      "statement": "Nenhuma pessoa ou instituição estatal possui legitimidade moral para exercer comando coercitivo hierárquico sobre a sociedade.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "autoridade residual",
+      "refs": [
+        "coercion",
+        "justice"
+      ],
+      "rationale": "Cole admite coerção pública delimitada como último recurso."
+    },
+    "tri:432": {
+      "statement": "Toda concentração vertical de autoridade política é intrinsecamente nociva e deve ser desmantelada.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "autoridade residual",
+      "refs": [
+        "justice",
+        "national"
+      ],
+      "rationale": "Atribuições comuns e apelos finais são preservados; não se rejeita toda autoridade vertical."
+    },
+    "tri:433": {
+      "statement": "O princípio de subordinação dos cidadãos a uma liderança estatal forte deve ser inteiramente rejeitado.",
+      "category": 4,
+      "subcategory": 1,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "movement_core",
+      "theme": "concentração de poder",
+      "refs": [
+        "ownership",
+        "transition",
+        "plural"
+      ],
+      "rationale": "Subordinação pessoal a liderança estatal forte contraria autogoverno."
+    },
+    "tri:434": {
+      "statement": "Muitas funções hoje acumuladas por ministérios e autarquias seriam resolvidas melhor pela própria sociedade civil.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": 2,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "autonomia funcional",
+      "refs": [
+        "ownership",
+        "transition"
+      ],
+      "rationale": "Transferir administração produtiva para associações de trabalhadores é explícito."
+    },
+    "tri:435": {
+      "statement": "Toda nova atribuição estatal deveria ser vista com ceticismo, pois órgãos públicos tendem a expandir seu próprio escopo.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "national",
+        "coercion",
+        "sovereignty"
+      ],
+      "rationale": "Crítica à burocracia não estabelece ceticismo obrigatório diante de toda atribuição nova."
+    },
+    "tri:436": {
+      "statement": "O papel do Estado deveria se restringir estritamente a proteger contratos, segurança física básica e tribunais.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "plural",
+        "national",
+        "sovereignty"
+      ],
+      "rationale": "Estado político e organizações funcionais são distintos; limitação do primeiro não equivale à do conjunto público."
+    },
+    "tri:437": {
+      "statement": "Mesmo obras de infraestrutura urbana, bombeiros e certificação técnica deveriam operar apenas por arranjos voluntários privados.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": -2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "movement_core",
+      "theme": "serviços coletivos",
+      "refs": [
+        "ownership",
+        "civic"
+      ],
+      "rationale": "Infraestrutura e serviços coletivos não se reduzem a arranjos privados voluntários."
+    },
+    "tri:438": {
+      "statement": "Quase todos os ministérios, agências e tributos atuais deveriam ser extintos para reduzir o Estado ao mínimo absoluto.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "national",
+        "plural"
+      ],
+      "rationale": "Redução ministerial pode coexistir com ampliação de funções coletivas; extinguir tributos é ambíguo."
+    },
+    "tri:439": {
+      "statement": "Tribunais, policiamento e defesa poderiam funcionar por associações contratuais voluntárias, dispensando totalmente o Estado.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": -1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "autoridade residual",
+      "refs": [
+        "justice",
+        "coercion"
+      ],
+      "rationale": "Cole mantém tribunais, polícia e defesa organizados publicamente."
+    },
+    "tri:440": {
+      "statement": "Uma sociedade complexa entraria em colapso rápido se abolisse completamente leis públicas, tribunais e forças de segurança.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "justice",
+        "coercion"
+      ],
+      "rationale": "A manutenção de leis e tribunais não prova colapso rápido de toda sociedade sem eles."
+    },
+    "tri:441": {
+      "statement": "Onde o Estado desaparece por completo, milícias privadas e grupos armados costumam ocupar o vazio de poder.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "coercion",
+        "plural"
+      ],
+      "rationale": "Não se demonstra frequência de ocupação de vazio estatal por milícias."
+    },
+    "tri:442": {
+      "statement": "Justiça criminal e policiamento não deveriam depender da contratação privada de quem tem dinheiro para pagar proteção.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "justiça",
+      "refs": [
+        "justice",
+        "national"
+      ],
+      "rationale": "Justiça e polícia são funções comuns, não proteção comprada conforme renda."
+    },
+    "tri:443": {
+      "statement": "Encolher o governo apenas à guarda noturna deixa o país despreparado para enfrentar epidemias, secas e desastres naturais.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "civic",
+        "national"
+      ],
+      "rationale": "Coordenação pública não demonstra resposta comparativa a calamidades específicas."
+    },
+    "tri:444": {
+      "statement": "Redes nacionais de saneamento, energia e controle aéreo exigem coordenação pública que vai muito além de um Estado mínimo.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": 2,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "serviços coletivos",
+      "refs": [
+        "civic",
+        "capital",
+        "national"
+      ],
+      "rationale": "Coordenação ampla de serviços excede funções policiais; setores citados são analogia."
+    },
+    "tri:445": {
+      "statement": "Sem fiscalização pública efetiva, contratos privados sozinhos não impedem fraudes sistêmicas nem danos ambientais difusos.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "civic"
+      ],
+      "rationale": "Crítica ao lucro não prova necessidade de toda fiscalização específica para evitar fraudes e danos."
+    },
+    "tri:446": {
+      "statement": "Tratar o governo apenas como um estorvo a ser minimizado ignora o papel vital das instituições públicas no desenvolvimento.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "serviços coletivos",
+      "refs": [
+        "civic",
+        "national"
+      ],
+      "rationale": "Instituições públicas têm funções positivas; não endossa todo aparato estatal atual."
+    },
+    "tri:447": {
+      "statement": "Um Estado reduzido ao mínimo e sem capacidade administrativa deixa o país vulnerável a monopólios privados e choques externos.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "ownership",
+        "national"
+      ],
+      "rationale": "Oposição ao capital concentrado não prova que redução do Estado cause monopólios e vulnerabilidade."
+    },
+    "tri:448": {
+      "statement": "Limitar o setor público a funções policiais e judiciais básicas é insuficiente para sustentar uma civilização próspera.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": 2,
+      "priorDirection": 1,
+      "disposition": "conditional_candidate",
+      "candidateAnswer": 2,
+      "scope": "movement_core",
+      "theme": "serviços coletivos",
+      "refs": [
+        "ownership",
+        "maintenance",
+        "civic"
+      ],
+      "rationale": "Organização coletiva não limita conjunto público à guarda noturna."
+    },
+    "tri:449": {
+      "statement": "Instituições estatais dotadas de recursos amplos e planejamento ativo são indispensáveis para organizar a vida coletiva.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "national",
+        "sovereignty"
+      ],
+      "rationale": "Coordenação coletiva não implica instituições estatais amplas e planejamento ativo; autores divergem."
+    },
+    "tri:450": {
+      "statement": "A proposta de reduzir drasticamente o tamanho e as atribuições do Estado deve ser rejeitada em favor de uma presença pública abrangente.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": 1,
+      "priorDirection": null,
+      "disposition": "recommend_withhold",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "national",
+        "plural"
+      ],
+      "rationale": "Cole prevê centro reduzido e presença coletiva ampla, não os considera excludentes."
+    },
+    "tri:451": {
+      "statement": "Enfraquecer a máquina pública e cortar o alcance da ação governamental é sempre um retrocesso para o país.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "national",
+        "plural"
+      ],
+      "rationale": "Reduzir aparato estatal pode ser parte da doutrina; não é necessariamente retrocesso."
+    },
+    "tri:452": {
+      "statement": "O Estado deve assumir responsabilidade ampla sobre os rumos da sociedade, jamais se limitar a um papel mínimo.",
+      "category": 4,
+      "subcategory": 2,
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "plural",
+        "sovereignty",
+        "national"
+      ],
+      "rationale": "Funções públicas amplas não provam consenso sobre responsabilidade ampla do Estado político."
+    }
+  },
+  "notes": [
+    "Escala de resposta bruta distinta da polaridade do vértice. Zero não atribuído.",
+    "Núcleo programático indica inferência a partir do relato do movimento, não atas independentes. Convergência exige dois autores; referências herdadas identificadas.",
+    "Cole e Hobson divergem sobre Estado. Não equiparar administração estatal, propriedade comunal e autogoverno funcional."
+  ]
+}
