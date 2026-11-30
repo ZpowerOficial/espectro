@@ -1,0 +1,3657 @@
+{
+  "schemaVersion": 1,
+  "phase": "EP7c3e-undetermined-axes-review",
+  "currentId": "socialismo_guildista",
+  "bankSha256": "64830c23127b1edc56fa5469f12e0464fd0af313849e112812665f0b6728eaef",
+  "scope": "Núcleo da tradição britânica madura (1915–1922), com posições autorais identificadas e sem generalizar a fases posteriores.",
+  "decision": "diagnostic_only",
+  "sources": {
+    "trade": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VIII, pp. 152–153",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Comércio exterior administrado por guildas com conselhos econômicos de consumidores; divergências e política geral remetidas à comuna nacional. Representação comercial própria no exterior é admitida."
+    },
+    "mutual": {
+      "url": "https://www.scribd.com/document/1060234038/g-d-h-Cole-guild-Socialism-Re-stated",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. XII, p. 216",
+      "access": "Trecho OCR indexado reconsultado; não conferido no fac-símile",
+      "fact": "Prevê intercâmbio comercial com comunidades capitalistas e troca de serviços entre sociedades livres; não estabelece tarifa, mobilidade irrestrita do capital ou mercado único."
+    },
+    "hobsonTrade": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, pp. 119–120 (PDF pp. 142–143, base zero)",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Guildas compram insumos e bens externos em troca de sua produção, por serviço consular próprio. A política pública externa não se subordina a interesse econômico setorial."
+    },
+    "hobsonTariff": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "prefácio, p. xv–xvi (PDF p. 19), e p. 26 (PDF p. 49)",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Critica a retórica liberal de livre comércio como instrumento da classe dominante; menciona distinção entre consumidores reconhecida por livre-cambistas e reformadores tarifários. Não fornece tabela de tarifas nem defesa geral de proteção."
+    },
+    "industry": {
+      "url": "https://www.marxists.org/archive/cole/1922/guild-socialism.htm",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism (1922)",
+      "locator": "verbete, parágrafos iniciais sobre Penty e desenvolvimento das National Guilds; objetivos da League e propriedade comunal",
+      "access": "HTML integral reaberto",
+      "fact": "Distingue precursor artesanal e movimento maduro baseado na produção moderna em larga escala. O núcleo é autogoverno industrial democrático e propriedade comunal, não restauração artesanal ou simples intensificação industrial."
+    },
+    "culture": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VI, pp. 101–111",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Diversidade de iniciativa e experiências em educação, arte e serviços cívicos; conselhos culturais e de saúde representam cidadãos. Não estabelece direitos por nacionalidade."
+    },
+    "pupils": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VI, pp. 111–112",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Cole propõe voz e autogoverno de alunos e professores no ambiente escolar, inclusive discussão curricular e disciplinar; não especifica educação sexual ou autoridade parental em casa."
+    },
+    "private": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VIII, pp. 154–156",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Prefere mínima coerção em relações privadas, preservando regulação em alguma medida e ratificação comunal de leis coercivas. Não enumera políticas de costumes."
+    },
+    "women": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. IX, pp. 167–168",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "No contexto agrícola, rejeita exploração do trabalho de esposa e filhos; afirma independência econômica e social das mulheres e regulação comunitária protetiva das crianças."
+    },
+    "home": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "pp. 261–263 (PDF pp. 284–286)",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Atribui às mulheres papel prioritário de organização do consumo e do lar, invoca diferenças sexuais naturais, admite igualdade salarial para trabalho igual e rejeita exclusão legal da indústria por sexo. Posição autoral, não consenso."
+    },
+    "colonies": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "cap. VII, pp. 120–121 (PDF pp. 143–144)",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Rejeita exploração econômica de povos colonizados, mas defende tutela paternalista; não demonstra igualdade migratória, assimilação obrigatória ou multiculturalismo."
+    },
+    "churches": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VII, pp. 117–118",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Igrejas e associações de crença são autônomas na esfera espiritual e não devem usar coerção material; o autor remete a Social Theory, cap. XI."
+    },
+    "religionRecognition": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Social_theory_%28IA_cu31924070695436%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Social Theory (1920)",
+      "locator": "cap. XI, pp. 173–175 (PDF pp. 180–182)",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Reconhece papel social das igrejas e igualdade de reconhecimento, critica estabelecimento exclusivo quando sacrifica autonomia e explica por que igreja não se restringe a assuntos privados. Considera reconhecimento social lógico em comunidades de adesão quase uniforme."
+    },
+    "religionPower": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Social_theory_%28IA_cu31924070695436%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Social Theory (1920)",
+      "locator": "cap. XI, pp. 176–177 (PDF pp. 183–184)",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Separa poder espiritual e material; igrejas não integram órgão de coerção. Cooperação é possível, inclusive reconhecimento civil de casamentos religiosos, sem coordenação coercitiva."
+    },
+    "religionChoice": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Social_theory_%28IA_cu31924070695436%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Social Theory (1920)",
+      "locator": "cap. XI, pp. 178–179 (PDF pp. 185–186)",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Defende autogoverno e livre observância religiosos; indivíduo escolhe fidelidade em conflito entre lei e religião, podendo suportar sanção material. Não estabelece isenção geral da lei nem monopólio eclesiástico da espiritualidade."
+    },
+    "hobsonFaith": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "pp. 6–7 (PDF pp. 29–30)",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Ilustra como autonomia econômica dos trabalhadores pode libertar congregações e ministros da dependência financeira dos ricos; não prescreve religião oficial ou política de subsídios."
+    },
+    "family": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Social_theory_%28IA_cu31924070695436%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Social Theory (1920)",
+      "locator": "cap. I, pp. 11–13 (PDF pp. 18–20)",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Descreve transformação histórica da família em grupo sobretudo pessoal, com criação de filhos como função persistente; reconhece sua importância sem propor modelo jurídico matrimonial."
+    },
+    "science": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. VI, pp. 115–116",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Considera liberdade e democracia condições para florescimento das atividades científicas, artísticas e criativas, não afirma prioridade absoluta da tecnologia."
+    },
+    "machinery": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Guild_socialism_re-stated_%28IA_guildsocialismre00coleiala%29.pdf",
+      "author": "G. D. H. Cole",
+      "title": "Guild Socialism Re-Stated (1920, reimp. 1921)",
+      "locator": "cap. IV, pp. 75–77",
+      "access": "Texto extraído reconsultado; tentativa de captura de página falhou; não conferido visualmente",
+      "fact": "Defende uso amplo de máquinas e ciência para eliminar trabalho sujo ou degradante; quando necessário abre mão da atividade e reduz jornada. Tecnologia como meio de bem-estar, não crescimento incondicional."
+    },
+    "automation": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/National_guilds_and_the_state_%28IA_cu31924013954171%29.pdf",
+      "author": "S. G. Hobson",
+      "title": "National Guilds and the State (1919)",
+      "locator": "pp. 263–264 (PDF pp. 286–287)",
+      "access": "Trecho textual pp. 263–264 localizado; não verificado visualmente",
+      "fact": "Discute máquinas automáticas e mudanças de qualificação na guerra, distinguindo tarefas mecanizáveis de tarefas que ainda exigem perícia. Não estabelece política geral de automação à custa de empregos."
+    },
+    "archiveWomen": {
+      "url": "https://refubium.fu-berlin.de/bitstream/handle/fub188/39425/PhD_thesis_Norris-Broughton_Final_Version.pdf?isAllowed=y&sequence=4",
+      "author": "Norris-Broughton",
+      "title": "Tese (2023)",
+      "locator": "p. 93, figura 5, cartaz de conferência da League de 4 de maio de 1920",
+      "access": "Trecho indexado e descrição do cartaz consultados; atas e cartaz original não reabertos",
+      "fact": "A conferência sobre a posição das mulheres no Socialismo Guildista teve múltiplas participantes e Cole. Indica discussão no movimento, não seu resultado ou consenso."
+    }
+  },
+  "decisions": {
+    "axis:comercio_01": {
+      "statement": "A indústria nacional deve ser protegida com tarifas sempre que necessário.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTariff"
+      ],
+      "rationale": "A administração funcional do comércio não estabelece tarifa protetiva como instrumento preferido."
+    },
+    "axis:comercio_02": {
+      "statement": "As tarifas deveriam ser quase zeradas, mesmo que algumas indústrias nacionais quebrem.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTariff"
+      ],
+      "rationale": "Crítica ao livre-cambismo capitalista não fixa tarifa ótima nem aceita deliberadamente quebra de indústrias."
+    },
+    "axis:comercio_03": {
+      "statement": "Prefiro limitar importações para proteger empregos industriais, mesmo com preços mais altos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTrade"
+      ],
+      "rationale": "Proteção da segurança material do trabalho não decide limite quantitativo de importações versus preços."
+    },
+    "axis:comercio_04": {
+      "statement": "O Brasil deveria buscar acordos de livre comércio com outros países.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "trade"
+      ],
+      "rationale": "Admitir intercâmbio não implica acordo de livre comércio no sentido jurídico contemporâneo."
+    },
+    "axis:comercio_05": {
+      "statement": "O Brasil deveria produzir internamente tudo o que consome, mesmo pagando muito mais caro por isso.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "convergence",
+      "theme": "autarquia",
+      "refs": [
+        "mutual",
+        "hobsonTrade"
+      ],
+      "rationale": "Cole admite intercâmbio com sociedades diferentes e Hobson pressupõe importação de insumos; contraria autossuficiência integral mesmo a alto custo, sem afirmar liberalização irrestrita."
+    },
+    "axis:comercio_06": {
+      "statement": "Produtos estrangeiros deveriam entrar no país com poucas restrições econômicas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTariff"
+      ],
+      "rationale": "Guildas administram comércio; não foi definida a quantidade de restrições econômicas sobre importados."
+    },
+    "axis:comercio_07": {
+      "statement": "O governo deve limitar importações que ameacem a indústria e o emprego local.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTrade"
+      ],
+      "rationale": "A doutrina protege condições de trabalho por organização coletiva; não estabelece restrição de importações em resposta a ameaça concorrencial."
+    },
+    "axis:comercio_08": {
+      "statement": "Sou a favor de um mercado global único, sem fronteiras econômicas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "trade"
+      ],
+      "rationale": "Federação e troca de serviços entre sociedades livres não equivalem a mercado mundial único sem fronteiras."
+    },
+    "axis:comercio_09": {
+      "statement": "Empresas estrangeiras deveriam ser proibidas de comprar empresas estratégicas brasileiras.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "trade"
+      ],
+      "rationale": "Oposição à titularidade capitalista independe de origem nacional; não se deduz discriminação específica de compradores estrangeiros."
+    },
+    "axis:comercio_10": {
+      "statement": "O Brasil deveria aprofundar a integração comercial com outros países.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "convergence",
+      "theme": "intercâmbio",
+      "refs": [
+        "mutual",
+        "hobsonTrade"
+      ],
+      "rationale": "Integração por intercâmbio e relações comerciais institucionalmente organizadas é compatível com ambos; não implica abertura de mercado irrestrita."
+    },
+    "axis:comercio_11": {
+      "statement": "A produção nacional de alimentos deveria ter prioridade sobre importações baratas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "hobsonTrade",
+        "trade"
+      ],
+      "rationale": "Importação de insumos e bens é admitida; não há prioridade geral da agricultura doméstica sobre preço de alimentos externos."
+    },
+    "axis:comercio_12": {
+      "statement": "Sou a favor de facilitar a entrada de investimentos estrangeiros no país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "trade"
+      ],
+      "rationale": "Troca internacional de bens não equivale a aprovação de entrada facilitada de capital privado estrangeiro."
+    },
+    "axis:comercio_13": {
+      "statement": "As compras do governo e das estatais devem priorizar empresas brasileiras.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTrade"
+      ],
+      "rationale": "Compras coletivas por guildas não estabelecem preferência nacional em licitações estatais."
+    },
+    "axis:comercio_14": {
+      "statement": "O comércio com outros países deve ser ampliado, mesmo aumentando a dependência econômica.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "hobsonTrade"
+      ],
+      "rationale": "Interdependência não é um objetivo por si só; não se demonstra aceitação de dependência econômica assimétrica em troca de comércio."
+    },
+    "axis:comercio_15": {
+      "statement": "Carros elétricos chineses baratos deveriam pagar tarifas para proteger as fábricas locais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "hobsonTariff"
+      ],
+      "rationale": "Não há regra tarifária para veículos elétricos ou competição industrial sino-brasileira."
+    },
+    "axis:comercio_16": {
+      "statement": "As tarifas de importação devem ser reduzidas, mesmo diminuindo a arrecadação do governo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTariff"
+      ],
+      "rationale": "Não se define perda arrecadatória tolerável em política tarifária."
+    },
+    "axis:comercio_17": {
+      "statement": "Cadeias estratégicas, como remédios e chips, devem ser protegidas da concorrência externa.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "hobsonTrade",
+        "industry"
+      ],
+      "rationale": "Aquisição externa de insumos é prevista, mas não se decide proteção comercial de cadeias farmacêuticas ou semicondutores."
+    },
+    "axis:comercio_18": {
+      "statement": "Multinacionais devem poder operar no país, mesmo competindo com empresas locais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "trade"
+      ],
+      "rationale": "Crítica ao capital privado não esclarece admissão de multinacionais no capitalismo de transição em concorrência local."
+    },
+    "axis:comercio_19": {
+      "statement": "Prefiro soberania econômica a preços baixos no supermercado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "hobsonTrade"
+      ],
+      "rationale": "Autonomia e cooperação não definem prioridade universal de soberania econômica sobre preços de consumo."
+    },
+    "axis:comercio_20": {
+      "statement": "A integração econômica global deveria ser aprofundada por meio de mais comércio.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "convergence",
+      "theme": "intercâmbio",
+      "refs": [
+        "mutual",
+        "hobsonTrade"
+      ],
+      "rationale": "Intercâmbio de serviços e bens entre sociedades é defendido no horizonte de cooperação; candidato condicional, semanticamente próximo do item 10."
+    },
+    "axis:comercio_21": {
+      "statement": "Concessões de petróleo e energia devem exigir um percentual mínimo de máquinas, navios e equipamentos fabricados dentro do país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTrade"
+      ],
+      "rationale": "Não se estabelece conteúdo local mínimo em concessões de energia."
+    },
+    "axis:comercio_22": {
+      "statement": "Impostos de importação sobre máquinas industriais, computadores e instrumentos científicos deveriam ser zerados para modernizar a produção.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "hobsonTariff"
+      ],
+      "rationale": "Abertura à técnica moderna não determina isenção tarifária para máquinas ou instrumentos."
+    },
+    "axis:comercio_23": {
+      "statement": "Fundos e empresas estrangeiras devem ser proibidos de comprar terras agrícolas e reservas naturais no território nacional.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "trade"
+      ],
+      "rationale": "Propriedade comunal e uso coletivo de recursos não estabelecem proibição jurídica específica a fundos estrangeiros versus nacionais."
+    },
+    "axis:comercio_24": {
+      "statement": "Reduzir tarifas de importação por conta própria beneficia o país mesmo quando outras nações mantêm barreiras protecionistas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "hobsonTariff",
+        "trade"
+      ],
+      "rationale": "Não há demonstração de benefício da redução unilateral de tarifas diante de barreiras de parceiros."
+    },
+    "axis:comercio_25": {
+      "statement": "Encomendas compradas por consumidores em sites estrangeiros devem pagar imposto de importação para proteger o comércio e as fábricas locais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "hobsonTariff",
+        "trade"
+      ],
+      "rationale": "Nenhuma política de tributação de remessas de comércio eletrônico é inferível."
+    },
+    "axis:comercio_26": {
+      "statement": "Medicamentos, eletrônicos e alimentos já aprovados por agências rigorosas no exterior deveriam entrar no país sem repetir testes locais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "culture"
+      ],
+      "rationale": "Autonomia funcional e cooperação não decidem reconhecimento regulatório automático de testes sanitários estrangeiros."
+    },
+    "axis:comercio_27": {
+      "statement": "Exportações de minérios e grãos em estado bruto deveriam pagar imposto para estimular seu processamento industrial dentro do país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTrade"
+      ],
+      "rationale": "Não se fixa imposto de exportação para induzir industrialização doméstica de minérios ou grãos."
+    },
+    "axis:comercio_28": {
+      "statement": "Empresas e profissionais locais devem poder contratar softwares, projetos e serviços remotos do exterior sem sobretaxas protecionistas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "trade"
+      ],
+      "rationale": "Intercâmbio de serviços é admissível; não implica ausência de sobretaxa sobre softwares ou serviços remotos."
+    },
+    "axis:comercio_29": {
+      "statement": "Multinacionais só deveriam acessar o mercado interno se formarem parcerias locais e transferirem tecnologia para empresas nacionais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "hobsonTrade",
+        "industry"
+      ],
+      "rationale": "A gestão guildista não define exigência de joint venture ou transferência tecnológica para multinacionais."
+    },
+    "axis:comercio_30": {
+      "statement": "Capitais financeiros e investimentos produtivos devem cruzar fronteiras livremente, sem impostos sobre câmbio nem controles de entrada e saída.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "industry"
+      ],
+      "rationale": "Comércio institucionalmente organizado não demonstra regime específico de controles cambiais e circulação financeira transfronteiriça; não equiparar mercadoria e capital."
+    },
+    "axis:comercio_31": {
+      "statement": "O transporte marítimo de cargas entre portos nacionais deve ser reservado a companhias brasileiras com tripulação e frota locais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTrade"
+      ],
+      "rationale": "A organização de transportes em guildas não especifica reserva nacional de cabotagem, frota ou tripulação."
+    },
+    "axis:comercio_32": {
+      "statement": "É melhor especializar o país nos setores em que é mais competitivo no mundo e importar o restante de parceiros externos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "hobsonTrade"
+      ],
+      "rationale": "Divisão funcional do trabalho e intercâmbio não provam teoria normativa de vantagem comparativa ou especialização nacional irrestrita."
+    },
+    "axis:comercio_33": {
+      "statement": "O governo deve aplicar sobretaxas pesadas contra mercadorias estrangeiras vendidas abaixo do custo graças a subsídios de outros países.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "hobsonTariff",
+        "trade"
+      ],
+      "rationale": "A crítica a livre-cambismo como retórica de classe não estabelece antidumping com sobretaxa pesada."
+    },
+    "axis:comercio_34": {
+      "statement": "Adotar padrões técnicos e industriais globais, em vez de criar normas exclusivas no país, barateia produtos e facilita exportações.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "trade"
+      ],
+      "rationale": "Reconhecer organização moderna não demonstra economia de custos por harmonização global de normas técnicas."
+    },
+    "axis:comercio_35": {
+      "statement": "Filiais de multinacionais deveriam enfrentar limites e impostos elevados ao remeter para o exterior os lucros obtidos no mercado interno.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "trade"
+      ],
+      "rationale": "Superação de dividendos privados não estabelece teto de remessa de lucros de filiais no sistema vigente."
+    },
+    "axis:comercio_36": {
+      "statement": "Integrar blocos comerciais abertos ao mundo vale a pena mesmo que o país abra mão de elevar tarifas alfandegárias por conta própria.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "trade"
+      ],
+      "rationale": "Integração cooperativa não define renúncia à autonomia tarifária por tratados de blocos."
+    },
+    "axis:comercio_37": {
+      "statement": "Quando o preço internacional dos alimentos dispara, o governo deve limitar exportações agrícolas para abastecer primeiro o mercado interno.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "hobsonTrade",
+        "trade"
+      ],
+      "rationale": "Bens externos são objeto de troca; não se estabelece restrição emergencial à exportação de alimentos."
+    },
+    "axis:comercio_38": {
+      "statement": "Permitir a atuação irrestrita de bancos, seguradoras e corretoras estrangeiras no mercado interno amplia a concorrência e barateia o crédito.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "hobsonTrade"
+      ],
+      "rationale": "Não há tese de que entrada irrestrita de instituições financeiras estrangeiras barateie crédito; esse é um mecanismo distinto do crédito guildista."
+    },
+    "axis:comercio_39": {
+      "statement": "Empresas globais de tecnologia devem ser obrigadas por lei a armazenar e processar dados de cidadãos nacionais em servidores dentro do país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "industry"
+      ],
+      "rationale": "Não existe evidência sobre localização compulsória de dados digitais."
+    },
+    "axis:comercio_40": {
+      "statement": "Empresas nacionais devem ter liberdade para instalar etapas de montagem em países mais competitivos, sem sofrer punições fiscais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "trade"
+      ],
+      "rationale": "Organização nacional de guildas não decide liberdade de relocalização internacional de etapas produtivas e tributos."
+    },
+    "axis:comercio_41": {
+      "statement": "Tratados comerciais jamais deveriam permitir que investidores estrangeiros processem o Estado nacional em cortes internacionais de arbitragem.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "mutual"
+      ],
+      "rationale": "Coordenação pela comuna não estabelece imunidade jurisdicional perante arbitragem investidor–Estado."
+    },
+    "axis:comercio_42": {
+      "statement": "Organizações globais de comércio devem ter autoridade vinculante para punir governos que criem subsídios ou barreiras protecionistas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTrade"
+      ],
+      "rationale": "Federação cooperativa não determina sanções de organismo mundial contra subsídios ou barreiras."
+    },
+    "axis:comercio_43": {
+      "statement": "O país deve financiar fábricas nacionais de fertilizantes e insumos químicos para eliminar a dependência de fornecedores externos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "hobsonTrade",
+        "industry"
+      ],
+      "rationale": "Admitir dependência de insumos importados não estabelece política de financiamento de autossuficiência em fertilizantes."
+    },
+    "axis:comercio_44": {
+      "statement": "O país deve ampliar tratados internacionais que eliminem a dupla tributação sobre empresas e trabalhadores que atuam em várias nações.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTariff"
+      ],
+      "rationale": "Não há regra sobre dupla tributação internacional de renda."
+    },
+    "axis:comercio_45": {
+      "statement": "Produtos importados de países com leis trabalhistas ou ambientais frouxas devem sofrer tarifas extras na alfândega para evitar concorrência desleal.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "hobsonTariff",
+        "colonies"
+      ],
+      "rationale": "Hobson critica exploração laboral, mas não propõe tarifa de ajuste trabalhista ou ambiental como resposta."
+    },
+    "axis:comercio_46": {
+      "statement": "Viajantes que trazem eletrônicos e roupas para uso pessoal do exterior deveriam contar com ampla isenção de impostos na alfândega.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTariff"
+      ],
+      "rationale": "Não se estabelece cota de isenção alfandegária para bagagem pessoal."
+    },
+    "axis:comercio_47": {
+      "statement": "O país deve recusar acordos comerciais que proíbam conceder crédito público favorecido e incentivos exclusivos à indústria doméstica.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "trade",
+        "hobsonTariff"
+      ],
+      "rationale": "Controle coletivo dos recursos não determina recusa de acordo que limite subsídios domésticos."
+    },
+    "axis:comercio_48": {
+      "statement": "Fronteiras alfandegárias são um obstáculo ultrapassado que empobrece os povos ao travar a divisão internacional do trabalho.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "hobsonTariff"
+      ],
+      "rationale": "Aceitação de troca não demonstra que alfândegas sejam necessariamente empobrecedoras e obsoletas."
+    },
+    "axis:comercio_49": {
+      "statement": "Plataformas globais de streaming devem pagar contribuição local e cumprir cotas mínimas de obras produzidas por estúdios nacionais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "trade"
+      ],
+      "rationale": "Autonomia das artes não estabelece cotas nacionais ou contribuição de serviços de streaming."
+    },
+    "axis:comercio_50": {
+      "statement": "Conectar redes elétricas, gasodutos e ferrovias aos países vizinhos para comercializar energia e cargas sem barreiras fortalece a economia.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "hobsonTrade"
+      ],
+      "rationale": "Troca de energia e cargas é coerente com cooperação, mas não há demonstração sobre infraestrutura transfronteiriça sem barreiras e seu efeito econômico."
+    },
+    "axis:imigracao_01": {
+      "statement": "Quem imigra para um país deve aprender o idioma e adotar os costumes locais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "colonies"
+      ],
+      "rationale": "Diversidade educacional e reconhecimento dos povos não estabelecem obrigação de idioma e costumes para imigrantes."
+    },
+    "axis:imigracao_02": {
+      "statement": "Uma sociedade multicultural deve conviver com vários idiomas no dia a dia.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Iniciativa cultural plural não estabelece incentivo público a convivência cotidiana multilíngue."
+    },
+    "axis:imigracao_03": {
+      "statement": "Sou a favor de fechar as fronteiras à imigração para preservar a identidade cultural do país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "colonies",
+        "mutual"
+      ],
+      "rationale": "Solidariedade internacional não resolve fechamento de fronteiras motivado por identidade cultural."
+    },
+    "axis:imigracao_04": {
+      "statement": "O país deve permitir que imigrantes preservem seus costumes e tradições, mesmo que sejam diferentes.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "churches"
+      ],
+      "rationale": "Autonomia de associações de crença não se estende automaticamente a toda tradição de estrangeiros perante a lei civil."
+    },
+    "axis:imigracao_05": {
+      "statement": "O país deveria recusar imigrantes que se recusem a respeitar os costumes locais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "colonies"
+      ],
+      "rationale": "Não há critério documentado de inadmissão migratória por costumes."
+    },
+    "axis:imigracao_06": {
+      "statement": "Imigrantes não deveriam ter que abandonar seus costumes para viver bem no país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "private"
+      ],
+      "rationale": "Liberdade de associação e mínima coerção não definem exigências de assimilação para residência."
+    },
+    "axis:imigracao_07": {
+      "statement": "Prefiro preservar tradições nacionais a acomodar costumes estrangeiros.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "mutual"
+      ],
+      "rationale": "Diferentes sistemas nacionais podem coexistir; isso não determina prioridade entre tradições internas e estrangeiras."
+    },
+    "axis:imigracao_08": {
+      "statement": "A convivência de diferentes línguas e culturas deve ser incentivada no país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Pluralidade de iniciativas artísticas não determina política de incentivo a línguas e culturas de migrantes."
+    },
+    "axis:imigracao_09": {
+      "statement": "O país deve dar preferência a imigrantes de culturas semelhantes à sua.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "colonies"
+      ],
+      "rationale": "A tutela colonial de Hobson não estabelece preferência migratória por afinidade cultural."
+    },
+    "axis:imigracao_10": {
+      "statement": "As culturas trazidas por imigrantes devem ter espaço na identidade nacional.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "mutual"
+      ],
+      "rationale": "Não há tese sobre composição da identidade nacional por culturas trazidas pela imigração."
+    },
+    "axis:imigracao_11": {
+      "statement": "A adaptação aos costumes locais deve ser exigida de quem imigra para um país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "private"
+      ],
+      "rationale": "Não se fixa adaptação cultural obrigatória como condição de migração."
+    },
+    "axis:imigracao_12": {
+      "statement": "O Brasil deve continuar acolhendo imigrantes venezuelanos e haitianos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "colonies"
+      ],
+      "rationale": "O recorte não determina resposta a crises venezuelana e haitiana nem regime de acolhimento correspondente."
+    },
+    "axis:imigracao_13": {
+      "statement": "Dominar a língua predominante deve ser uma prioridade na política de imigração.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Organização da educação não estabelece prioridade de aprendizado da língua nacional na imigração."
+    },
+    "axis:imigracao_14": {
+      "statement": "Imigrantes não devem ser julgados pelos costumes atribuídos a seu país de origem.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "colonies",
+        "culture"
+      ],
+      "rationale": "A crítica à exploração e a diversidade não resolvem julgamento individual por estereótipos de país de origem."
+    },
+    "axis:imigracao_15": {
+      "statement": "Bairros cujos moradores imigrantes vivem isolados em sua própria cultura criam problemas para o país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "colonies"
+      ],
+      "rationale": "Não há diagnóstico de efeitos de enclaves culturais imigrantes."
+    },
+    "axis:imigracao_16": {
+      "statement": "Filhos de imigrantes deveriam poder estudar também na língua dos pais, em escolas bilíngues.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "pupils",
+        "culture"
+      ],
+      "rationale": "Autonomia escolar não estabelece direito específico a escolas bilíngues para descendentes."
+    },
+    "axis:imigracao_17": {
+      "statement": "A imigração deveria ser limitada para preservar a cultura predominante do país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "colonies"
+      ],
+      "rationale": "Não se estabelece teto migratório para preservar cultura predominante."
+    },
+    "axis:imigracao_18": {
+      "statement": "As fronteiras deveriam ser abertas para qualquer pessoa pacífica.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "colonies"
+      ],
+      "rationale": "Federação internacional e cooperação comercial não equivalem a fronteiras abertas para todo indivíduo pacífico."
+    },
+    "axis:imigracao_19": {
+      "statement": "Imigrantes que rejeitem os costumes locais deveriam perder o direito de permanecer no país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "private"
+      ],
+      "rationale": "Mínima coerção privada não fixa hipótese de deportação por costumes."
+    },
+    "axis:imigracao_20": {
+      "statement": "Prefiro uma identidade de cidadão do mundo a uma identidade nacional.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "industry"
+      ],
+      "rationale": "Solidariedade internacional coexiste com organização nacional das guildas; não estabelece preferência identitária cosmopolita individual."
+    },
+    "axis:imigracao_21": {
+      "statement": "A concessão de cidadania a estrangeiros deve exigir aprovação em exame de língua portuguesa e história do Brasil.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Não se especifica teste de língua e história para naturalização."
+    },
+    "axis:imigracao_22": {
+      "statement": "Hospitais públicos e tribunais devem oferecer intérpretes gratuitos para atender imigrantes em sua língua materna.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Conselhos de saúde e cidadania não determinam intérprete gratuito nem seu alcance jurisdicional."
+    },
+    "axis:imigracao_23": {
+      "statement": "A entrada de novos imigrantes deve seguir um sistema de pontos que priorize qualificações profissionais escassas no país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry"
+      ],
+      "rationale": "Qualificação para ingresso ocupacional não equivale a seleção por pontos de trabalhadores estrangeiros na fronteira."
+    },
+    "axis:imigracao_24": {
+      "statement": "A lei migratória deve facilitar a reunião familiar ampla, incluindo pais idosos, irmãos adultos e parentes dependentes.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "private"
+      ],
+      "rationale": "Importância da família não fixa categoria de visto ou parentes habilitados à reunião."
+    },
+    "axis:imigracao_25": {
+      "statement": "Formulários, editais e atendimentos de órgãos públicos devem usar exclusivamente a língua oficial do país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Não se estabelece exclusividade de língua oficial na administração."
+    },
+    "axis:imigracao_26": {
+      "statement": "Estrangeiros com residência permanente deveriam ter direito de votar nas eleições municipais da cidade onde moram.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "industry"
+      ],
+      "rationale": "Participação cidadã local não define cidadania, residência permanente ou direito eleitoral de estrangeiros."
+    },
+    "axis:imigracao_27": {
+      "statement": "Nenhum costume religioso ou comunitário trazido por imigrantes deve abrir exceção às leis civis válidas para todos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice",
+        "churches"
+      ],
+      "rationale": "Distinção entre obrigações espirituais e lei civil não demonstra regra migratória sobre todas as exceções por costumes."
+    },
+    "axis:imigracao_28": {
+      "statement": "Imigrantes sem documentos que vivam e trabalhem pacificamente no país há anos devem ter direito à regularização migratória.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "private"
+      ],
+      "rationale": "Segurança do trabalhador não estabelece regularização por tempo de residência sem documentos."
+    },
+    "axis:imigracao_29": {
+      "statement": "Imigrantes recém-chegados só deveriam acessar benefícios sociais não contributivos após anos de residência e trabalho formal.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "industry"
+      ],
+      "rationale": "Manutenção econômica e serviços cívicos não definem carência de residência para benefícios de migrantes."
+    },
+    "axis:imigracao_30": {
+      "statement": "Escolas e repartições públicas devem adaptar cardápios e regras de vestimenta para acolher tradições culturais de imigrantes.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "churches"
+      ],
+      "rationale": "Diversidade de iniciativas e liberdade religiosa não estabelecem dever administrativo de adaptar cardápios e vestimentas."
+    },
+    "axis:imigracao_31": {
+      "statement": "O nascimento em território nacional só deveria garantir cidadania automática quando pelo menos um dos pais tivesse residência legal.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "industry"
+      ],
+      "rationale": "Não há critério de jus soli condicionado à residência legal parental."
+    },
+    "axis:imigracao_32": {
+      "statement": "Diplomas universitários e registros profissionais obtidos no exterior deveriam ter revalidação simplificada e rápida no país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "culture"
+      ],
+      "rationale": "Autonomia profissional e educacional não determinam procedimento de revalidação internacional de diplomas."
+    },
+    "axis:imigracao_33": {
+      "statement": "O currículo escolar deve enfatizar uma narrativa histórica e literária comum para integrar filhos de imigrantes à nação.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "pupils"
+      ],
+      "rationale": "Liberdade curricular não resolve narrativa histórica nacional como política de integração de descendentes."
+    },
+    "axis:imigracao_34": {
+      "statement": "O país deve criar vistos humanitários permanentes para populações deslocadas por desastres climáticos em outras nações.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "colonies"
+      ],
+      "rationale": "Solidariedade entre povos não especifica visto permanente por desastre climático."
+    },
+    "axis:imigracao_35": {
+      "statement": "Políticas habitacionais devem distribuir famílias imigrantes por diferentes regiões para evitar enclaves culturais fechados.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "private"
+      ],
+      "rationale": "Planejamento cívico não demonstra política de dispersão residencial compulsória para evitar enclaves."
+    },
+    "axis:imigracao_36": {
+      "statement": "O poder público deve apoiar financeiramente festivais, museus e associações culturais mantidos por comunidades imigrantes.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "churches"
+      ],
+      "rationale": "A existência de conselhos culturais não implica subsídio específico a festivais e associações de imigrantes."
+    },
+    "axis:imigracao_37": {
+      "statement": "Cruzar a fronteira sem autorização legal deveria resultar em deportação célere e impedimento temporário de novo pedido de visto.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "colonies"
+      ],
+      "rationale": "Não há regime documentado de deportação e impedimento de novo visto por entrada irregular."
+    },
+    "axis:imigracao_38": {
+      "statement": "A legislação deve permitir múltipla nacionalidade sem restrições, tanto para brasileiros no exterior quanto para naturalizados.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "industry"
+      ],
+      "rationale": "Organização nacional e cooperação internacional não estabelecem múltiplas nacionalidades irrestritas."
+    },
+    "axis:imigracao_39": {
+      "statement": "Governos estrangeiros não deveriam financiar centros culturais ou escolas comunitárias voltados a diásporas dentro do país.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "culture"
+      ],
+      "rationale": "Cooperação entre associações não determina financiamento por governo estrangeiro de centros de diáspora."
+    },
+    "axis:imigracao_40": {
+      "statement": "Acordos regionais deveriam permitir que cidadãos sul-americanos morem e trabalhem livremente em qualquer país do continente.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "hobsonTrade"
+      ],
+      "rationale": "Liberdade de intercâmbio entre guildas não equivale a liberdade regional de circulação e trabalho de pessoas."
+    },
+    "axis:imigracao_41": {
+      "statement": "O país deve fixar tetos anuais de imigração compatíveis com a capacidade das redes públicas de saúde, moradia e ensino.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "industry"
+      ],
+      "rationale": "Capacidade de serviços pode ser coordenada, mas não se estabelece teto migratório anual ligado à infraestrutura."
+    },
+    "axis:imigracao_42": {
+      "statement": "O acesso à saúde pública, à educação e à assistência social básica não deve depender da situação documental do imigrante.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "industry"
+      ],
+      "rationale": "Caráter cívico da educação e saúde não define elegibilidade de residentes indocumentados."
+    },
+    "axis:imigracao_43": {
+      "statement": "Cidadãos naturalizados que assumam altos cargos públicos deveriam renunciar à nacionalidade anterior para evitar dupla lealdade.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "mutual"
+      ],
+      "rationale": "Não há regra sobre renúncia de nacionalidade para exercício de cargo público."
+    },
+    "axis:imigracao_44": {
+      "statement": "Emissoras públicas e portais digitais do governo devem divulgar informações de utilidade pública nos idiomas das maiores diásporas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Não se especifica divulgação pública multilíngue em emissoras e portais."
+    },
+    "axis:imigracao_45": {
+      "statement": "A renovação de vistos de residência permanente deveria depender da participação comprovada em cursos de integração cívica.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Não há vínculo documentado entre integração cívica e renovação de visto permanente."
+    },
+    "axis:imigracao_46": {
+      "statement": "A naturalização deve ser um direito acessível após poucos anos de residência, sem testes culturais que filtrem candidatos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "industry"
+      ],
+      "rationale": "Autogoverno democrático não define prazo de naturalização nem proibição de testes culturais."
+    },
+    "axis:imigracao_47": {
+      "statement": "Vistos de trabalho temporário não deveriam gerar direito automático de permanência definitiva após o término do contrato.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry"
+      ],
+      "rationale": "Garantia de trabalho não decide direito de permanência após término de visto temporário."
+    },
+    "axis:imigracao_48": {
+      "statement": "Currículos anônimos e auditorias públicas deveriam ser usados para combater a discriminação contra imigrantes em contratações.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "women",
+        "industry"
+      ],
+      "rationale": "Igualdade social não estabelece currículo anônimo ou auditoria de contratação de estrangeiros."
+    },
+    "axis:imigracao_49": {
+      "statement": "O refúgio humanitário deve ser temporário, prevendo o retorno ao país de origem assim que o perigo imediato terminar.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "mutual",
+        "colonies"
+      ],
+      "rationale": "Não se fixa duração do refúgio ou condição de retorno após cessação do perigo."
+    },
+    "axis:imigracao_50": {
+      "statement": "Municípios com grandes comunidades imigrantes deveriam reconhecer datas comemorativas dessas culturas no calendário oficial.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Autonomia cultural não determina reconhecimento de feriados e datas comemorativas de diásporas."
+    },
+    "axis:moral_01": {
+      "statement": "Casais do mesmo sexo devem ter o mesmo direito de adotar crianças que outros casais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "private"
+      ],
+      "rationale": "Não há posição sobre igualdade de adoção por casais do mesmo sexo; mínima regulação não determina direito familiar."
+    },
+    "axis:moral_02": {
+      "statement": "A família tradicional deve servir de modelo para a sociedade.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "home"
+      ],
+      "rationale": "Hobson valoriza centralmente o lar, mas Cole descreve funções familiares mutáveis; não se prescreve um único modelo tradicional de família."
+    },
+    "axis:moral_03": {
+      "statement": "A identidade de gênero declarada por cada pessoa deve ser respeitada.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "women"
+      ],
+      "rationale": "Liberdade pessoal e independência econômica não estabelecem reconhecimento contemporâneo de identidade de gênero."
+    },
+    "axis:moral_04": {
+      "statement": "Prefiro mudanças culturais graduais a mudanças culturais rápidas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "industry"
+      ],
+      "rationale": "Diversidade de iniciativas e transformação industrial não definem ritmo preferido de mudança cultural."
+    },
+    "axis:moral_05": {
+      "statement": "Sou a favor de cotas raciais no acesso às universidades.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "women",
+        "culture",
+        "colonies"
+      ],
+      "rationale": "Igualdade social não estabelece cotas raciais universitárias ou categorias jurídicas brasileiras."
+    },
+    "axis:moral_06": {
+      "statement": "O casamento deve ser reconhecido apenas entre um homem e uma mulher.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "religionPower"
+      ],
+      "rationale": "Reconhecimento civil de casamentos religiosos não estabelece exclusividade heterossexual."
+    },
+    "axis:moral_07": {
+      "statement": "Casais LGBT devem poder demonstrar afeto em público como qualquer outro casal.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private"
+      ],
+      "rationale": "Preferência por mínima regulação não determina regra específica de manifestação pública de afeto por casais LGBT."
+    },
+    "axis:moral_08": {
+      "statement": "Sou contra cotas raciais no acesso a cargos públicos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "colonies"
+      ],
+      "rationale": "A doutrina não determina oposição ou apoio a cotas raciais em cargos públicos."
+    },
+    "axis:moral_09": {
+      "statement": "Considero o aborto no início da gravidez moralmente aceitável.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "family"
+      ],
+      "rationale": "Não se documenta posição moral sobre aborto inicial."
+    },
+    "axis:moral_10": {
+      "statement": "Considero o aborto moralmente errado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "family"
+      ],
+      "rationale": "Não se documenta avaliação moral universal do aborto."
+    },
+    "axis:moral_11": {
+      "statement": "Adolescentes deveriam receber educação sobre identidade de gênero.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "pupils",
+        "culture"
+      ],
+      "rationale": "Autogoverno escolar e iniciativa pedagógica não determinam currículo sobre identidade de gênero."
+    },
+    "axis:moral_12": {
+      "statement": "A educação sexual dos filhos deve seguir os valores da família, não os da escola.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "pupils",
+        "family"
+      ],
+      "rationale": "Voz de crianças e professores e papel parental na criação não determinam autoridade exclusiva sobre educação sexual."
+    },
+    "axis:moral_13": {
+      "statement": "A prostituição deve ser reconhecida como um trabalho legítimo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "industry"
+      ],
+      "rationale": "A classificação da prostituição como trabalho legítimo não é decidida pela organização industrial geral."
+    },
+    "axis:moral_14": {
+      "statement": "A linguagem neutra não deveria ser adotada em nossa sociedade.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Não há posição sobre linguagem neutra ou políticas linguísticas de gênero."
+    },
+    "axis:moral_15": {
+      "statement": "Devemos reduzir o consumo de carne por respeito aos animais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "machinery"
+      ],
+      "rationale": "A crítica ao trabalho degradante não é ética animal nem posição sobre redução de consumo de carne."
+    },
+    "axis:moral_16": {
+      "statement": "Considero o consumo de pornografia moralmente errado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "home"
+      ],
+      "rationale": "A liberdade privada não determina avaliação moral da pornografia."
+    },
+    "axis:moral_17": {
+      "statement": "Relações abertas e poliamor devem ser tão respeitados quanto o casamento.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "private"
+      ],
+      "rationale": "O caráter pessoal da família e mínima regulação não estabelecem equivalência moral entre casamento e poliamor."
+    },
+    "axis:moral_18": {
+      "statement": "Cuidar da família deve ser a principal prioridade na vida de uma mulher.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "papéis familiares",
+      "refs": [
+        "home",
+        "women",
+        "archiveWomen"
+      ],
+      "rationale": "Hobson atribui prioridade ao lar e ao consumo na função feminina e prefere persuasão a exclusão legal; Cole exige independência social e econômica. Candidato exclusivamente autoral de Hobson, não posição de toda a League."
+    },
+    "axis:moral_19": {
+      "statement": "A nudez no cinema, na arte e nas praias não deveria ser considerada ofensiva.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "private"
+      ],
+      "rationale": "Autonomia artística e liberdade privada não determinam juízo moral sobre nudez em todos os espaços mencionados."
+    },
+    "axis:moral_20": {
+      "statement": "Os pais devem ser a autoridade final na educação moral dos filhos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "pupils",
+        "family",
+        "women"
+      ],
+      "rationale": "Voz dos alunos e proteção comunal de crianças são contrapesos à autoridade exclusiva dos pais, mas não estabelecem regra de autoridade moral final em família."
+    },
+    "axis:moral_21": {
+      "statement": "Adultos trans deveriam poder alterar nome e gênero em documentos civis diretamente em cartório, sem exigir cirurgia nem laudo médico.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private"
+      ],
+      "rationale": "Não há posição sobre mudança registral de gênero sem laudo ou cirurgia."
+    },
+    "axis:moral_22": {
+      "statement": "Competições esportivas femininas devem ser reservadas exclusivamente a atletas do sexo biológico feminino.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "home",
+        "women"
+      ],
+      "rationale": "As formulações históricas sobre trabalho e sexo não resolvem elegibilidade de atletas trans nem critérios esportivos."
+    },
+    "axis:moral_23": {
+      "statement": "A licença remunerada após o nascimento de um filho deveria ter duração igual para pais e mães, incentivando a divisão do cuidado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "women",
+        "home"
+      ],
+      "rationale": "Manutenção econômica e divisão social de funções não determinam licença parental igual em duração."
+    },
+    "axis:moral_24": {
+      "statement": "As leis de família deveriam estimular a reconciliação do casal antes do divórcio, especialmente quando há filhos menores.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "private"
+      ],
+      "rationale": "Não há posição sobre incentivos jurídicos à reconciliação antes de divórcio."
+    },
+    "axis:moral_25": {
+      "statement": "A lei deve permitir que uma criança tenha mais de dois pais ou mães registrados na certidão quando criada em famílias socioafetivas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family"
+      ],
+      "rationale": "A descrição da família não determina registro civil de multiparentalidade."
+    },
+    "axis:moral_26": {
+      "statement": "Procedimentos hormonais ou cirúrgicos de transição de gênero deveriam ser proibidos para menores de dezoito anos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "women"
+      ],
+      "rationale": "Não há juízo documentado sobre tratamentos de afirmação de gênero de menores."
+    },
+    "axis:moral_27": {
+      "statement": "Estátuas públicas que homenageiam figuras históricas ligadas à escravidão deveriam ser retiradas das praças e levadas a museus.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "colonies"
+      ],
+      "rationale": "Crítica à exploração não define retirada e musealização de monumentos históricos."
+    },
+    "axis:moral_28": {
+      "statement": "Monumentos e obras históricas devem ser preservados como testemunhos do passado, sem serem julgados pelos padrões morais de hoje.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "colonies"
+      ],
+      "rationale": "Autonomia cultural não estabelece regra de preservação de monumentos independente de avaliação moral."
+    },
+    "axis:moral_29": {
+      "statement": "Mulheres solteiras e casais de qualquer configuração deveriam ter acesso igual a tratamentos de fertilização in vitro na rede de saúde.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "culture"
+      ],
+      "rationale": "Organização de saúde não decide critérios contemporâneos de acesso a fertilização in vitro."
+    },
+    "axis:moral_30": {
+      "statement": "Órgãos reguladores deveriam impor restrições mais rígidas a cenas de sensualidade explícita em horários abertos e na publicidade.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "private"
+      ],
+      "rationale": "Liberdade artística e mínima regulação não fixam censura de sensualidade em meios abertos e publicidade."
+    },
+    "axis:moral_31": {
+      "statement": "Conselhos profissionais devem proibir práticas psicológicas que prometam mudar a orientação sexual ou a identidade de gênero de alguém.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "culture"
+      ],
+      "rationale": "Não há posição documentada sobre proibição de práticas de conversão de orientação sexual e gênero."
+    },
+    "axis:moral_32": {
+      "statement": "Homens e mulheres possuem inclinações naturais complementares que a sociedade deve respeitar, em vez de tentar apagar todas as diferenças.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "papéis familiares",
+      "refs": [
+        "home",
+        "women",
+        "archiveWomen"
+      ],
+      "rationale": "Hobson invoca adaptação natural distinta de homens e mulheres e papéis complementares, embora rejeite proscrição legal. Cole defende independência feminina. Candidato autoral de Hobson, não consenso."
+    },
+    "axis:moral_33": {
+      "statement": "Empresas de capital aberto e órgãos públicos deveriam adotar metas de paridade para ampliar a presença de mulheres em cargos de direção.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "women",
+        "home"
+      ],
+      "rationale": "Independência e igualdade salarial para trabalho igual não definem metas de paridade em diretoria de empresas ou órgãos públicos."
+    },
+    "axis:moral_34": {
+      "statement": "A crise de comportamento entre jovens decorre em grande parte da perda de respeito à autoridade dos pais, professores e mais velhos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "pupils",
+        "family"
+      ],
+      "rationale": "Autogoverno dos alunos não demonstra causa sociológica da conduta juvenil por perda de autoridade tradicional."
+    },
+    "axis:moral_35": {
+      "statement": "Qualquer pessoa adulta deve poder realizar vasectomia ou laqueadura por decisão própria, sem precisar da autorização do cônjuge.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "women"
+      ],
+      "rationale": "Independência pessoal não resolve consentimento conjugal para esterilização cirúrgica."
+    },
+    "axis:moral_36": {
+      "statement": "Banheiros, vestiários e prisões devem ser separados estritamente pelo sexo biológico de nascimento.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "home"
+      ],
+      "rationale": "Não há regra de separação de instalações por sexo de nascimento."
+    },
+    "axis:moral_37": {
+      "statement": "A gestação por substituição, conhecida como barriga solidária, deve ser permitida para ajudar pessoas que não podem gestar a formar família.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "private"
+      ],
+      "rationale": "Não se documenta juízo sobre gestação por substituição, tecnologia posterior ao recorte."
+    },
+    "axis:moral_38": {
+      "statement": "Contratos de barriga de aluguel tratam a maternidade e o bebê como mercadorias e não deveriam ser aceitos pela sociedade.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "industry"
+      ],
+      "rationale": "Crítica à mercantilização do trabalho não basta para determinar toda modalidade de gestação por substituição."
+    },
+    "axis:moral_39": {
+      "statement": "Espetáculos tradicionais que submetem animais a estresse físico, como rodeios e provas de laço, deveriam ser proibidos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Não se documenta política de proibição de espetáculos tradicionais por bem-estar animal."
+    },
+    "axis:moral_40": {
+      "statement": "Tradições culturais do interior, como rodeios e vaquejadas regulamentadas, fazem parte do patrimônio popular e devem ser preservadas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture"
+      ],
+      "rationale": "Valorização de atividade cultural não decide preservação específica de rodeios e vaquejadas."
+    },
+    "axis:moral_41": {
+      "statement": "Escolas de educação infantil devem evitar separar brinquedos, esportes e atividades entre coisas de menino e coisas de menina.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "pupils",
+        "home"
+      ],
+      "rationale": "Autogoverno educacional e concepções sexuais históricas não estabelecem norma sobre separação de brinquedos e esportes infantis."
+    },
+    "axis:moral_42": {
+      "statement": "Escolas, tribunais e repartições públicas devem manter códigos de vestimenta e decoro para preservar a seriedade das instituições.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "private"
+      ],
+      "rationale": "Não há regra geral sobre códigos de decoro em escolas, tribunais e repartições."
+    },
+    "axis:moral_43": {
+      "statement": "Atos de discriminação por orientação sexual ou identidade de gênero devem receber a mesma punição legal aplicada ao racismo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "colonies"
+      ],
+      "rationale": "Não se estabelece equiparação penal de discriminação LGBT e racial; nem se infere sua rejeição."
+    },
+    "axis:moral_44": {
+      "statement": "Uma sociedade saudável precisa de normas morais compartilhadas sobre certo e errado, e não apenas da regra de que cada um faz o que quer.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "family",
+        "home"
+      ],
+      "rationale": "A valorização do bem comum e a mínima coerção coexistem; a questão contrapõe normas morais compartilhadas a uma caricatura individualista sem definir normas concretas."
+    },
+    "axis:moral_45": {
+      "statement": "Qualquer cônjuge deve poder encerrar o casamento de forma imediata em cartório, sem períodos obrigatórios de espera ou tentativa de reconciliação.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "private"
+      ],
+      "rationale": "Não se estabelece direito de divórcio imediato e extrajudicial."
+    },
+    "axis:moral_46": {
+      "statement": "O compromisso formal do casamento oferece uma base mais sólida para criar filhos do que uniões informais ou passageiras.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "family",
+        "home"
+      ],
+      "rationale": "Valorização do lar não demonstra superioridade causal de casamento formal sobre outras uniões na criação de filhos."
+    },
+    "axis:moral_47": {
+      "statement": "Toda pessoa deve ter autonomia moral e legal para recusar procedimentos que apenas prolonguem artificialmente a vida em estado terminal.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "culture"
+      ],
+      "rationale": "A regulação mínima não determina regra médico-jurídica sobre recusa de prolongamento artificial da vida."
+    },
+    "axis:moral_48": {
+      "statement": "Editais públicos de cultura não deveriam financiar espetáculos que ridicularizem símbolos morais ou ofendam o pudor das famílias.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "private"
+      ],
+      "rationale": "Autonomia cultural não estabelece exclusão de financiamento público por ofensa a símbolos morais."
+    },
+    "axis:moral_49": {
+      "statement": "Currículos escolares e políticas culturais devem priorizar a valorização das heranças indígenas e afro-brasileiras para corrigir apagamentos históricos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "colonies"
+      ],
+      "rationale": "Crítica à exploração colonial e liberdade cultural não prescrevem prioridade curricular específica a heranças indígenas e afro-brasileiras."
+    },
+    "axis:moral_50": {
+      "statement": "Políticas públicas deveriam tratar todos os cidadãos por critérios universais, sem criar categorias especiais por identidade racial ou de gênero.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "women",
+        "colonies"
+      ],
+      "rationale": "Igualdade social e diversidade não determinam uso ou vedação de categorias raciais e de gênero em políticas públicas."
+    },
+    "axis:religiao_01": {
+      "statement": "Religião é assunto pessoal e não deve influenciar políticas públicas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "papel social",
+      "refs": [
+        "religionRecognition",
+        "religionPower"
+      ],
+      "rationale": "Cole considera a religião também social e admite influência por cooperação e persuasão, não pela coerção. Oposição condicional à redução da religião a assunto exclusivamente pessoal e à exclusão de toda influência."
+    },
+    "axis:religiao_02": {
+      "statement": "A religião deve orientar minhas escolhas morais e políticas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice",
+        "hobsonFaith"
+      ],
+      "rationale": "Liberdade de observância e autonomia das congregações não estabelecem como cada membro deve orientar sua moral pessoal."
+    },
+    "axis:religiao_03": {
+      "statement": "As leis devem ser neutras e não seguir os valores de nenhuma religião.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "religionChoice"
+      ],
+      "rationale": "Separação de autoridade eclesiástica e material não exige que leis nunca compartilhem valores presentes em uma religião; enunciado mais amplo que o princípio institucional."
+    },
+    "axis:religiao_04": {
+      "statement": "As leis do país deveriam refletir os valores da religião da maioria.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "coerção confessional",
+      "refs": [
+        "religionRecognition",
+        "religionPower"
+      ],
+      "rationale": "Igual reconhecimento das igrejas e separação de poderes contrariam adoção legal da doutrina majoritária como regra; coincidências morais são possíveis. Candidato autoral."
+    },
+    "axis:religiao_05": {
+      "statement": "Igrejas e templos deveriam pagar impostos como qualquer outra organização.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "hobsonFaith"
+      ],
+      "rationale": "Autonomia financeira e espiritual não define igualdade tributária de templos e empresas."
+    },
+    "axis:religiao_06": {
+      "statement": "A prática religiosa deve ser incentivada na vida em comunidade.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionRecognition",
+        "hobsonFaith"
+      ],
+      "rationale": "Reconhecer função social e libertar congregações de dependência econômica não estabelece incentivo geral à prática religiosa."
+    },
+    "axis:religiao_07": {
+      "statement": "Prédios públicos, como escolas e tribunais, não deveriam exibir símbolos religiosos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower"
+      ],
+      "rationale": "Separação institucional não implica retirada de símbolos de todos os edifícios públicos."
+    },
+    "axis:religiao_08": {
+      "statement": "O Estado brasileiro deveria assumir oficialmente uma identidade religiosa.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": -1,
+      "scope": "author_specific",
+      "theme": "coerção confessional",
+      "refs": [
+        "religionRecognition",
+        "religionPower"
+      ],
+      "rationale": "Cole rejeita estabelecimento que sacrifique autonomia e defende reconhecimento igual, embora admita reconhecimento social de igrejas. Oposição condicional a uma identidade religiosa estatal oficial."
+    },
+    "axis:religiao_09": {
+      "statement": "As decisões políticas não devem se basear em crenças religiosas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "religionChoice"
+      ],
+      "rationale": "Igrejas não exercem coerção material; isso não exclui que convicções individuais fundamentem decisões políticas."
+    },
+    "axis:religiao_10": {
+      "statement": "Tradições religiosas devem ser transmitidas às novas gerações.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice",
+        "hobsonFaith"
+      ],
+      "rationale": "Liberdade religiosa e transmissão de crenças por suas associações não estabelecem dever universal de transmitir tradições às novas gerações."
+    },
+    "axis:religiao_11": {
+      "statement": "Prefiro uma sociedade sem religião a uma sociedade religiosa.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionRecognition",
+        "hobsonFaith"
+      ],
+      "rationale": "A crítica à religião coercitiva não constitui preferência por sociedade irreligiosa."
+    },
+    "axis:religiao_12": {
+      "statement": "A sociedade deveria dar mais espaço à fé em Deus.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionRecognition",
+        "religionChoice"
+      ],
+      "rationale": "Reconhecimento das associações e liberdade espiritual não fixam adesão pessoal a Deus nem preferência por mais fé social."
+    },
+    "axis:religiao_13": {
+      "statement": "Feriados religiosos não deveriam ser feriados nacionais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower"
+      ],
+      "rationale": "Separação não resolve calendário nacional de feriados religiosos."
+    },
+    "axis:religiao_14": {
+      "statement": "O casamento deve ser reconhecido como uma instituição religiosa.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "family"
+      ],
+      "rationale": "Reconhecimento civil de casamentos religiosos não implica classificar todo casamento como instituição religiosa."
+    },
+    "axis:religiao_15": {
+      "statement": "A palavra 'Deus' não deveria aparecer na Constituição.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower"
+      ],
+      "rationale": "Não há posição sobre invocação de Deus no texto constitucional."
+    },
+    "axis:religiao_16": {
+      "statement": "Prefiro buscar na fé religiosa o sentido da minha vida.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice"
+      ],
+      "rationale": "Escolha individual de fé é reconhecida; não há preferência metafísica obrigatória do guildista."
+    },
+    "axis:religiao_17": {
+      "statement": "A religião não deveria fazer parte da educação de crianças pequenas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "religionChoice"
+      ],
+      "rationale": "Autonomia educacional e religiosa não determinam exclusão de religião da educação infantil."
+    },
+    "axis:religiao_18": {
+      "statement": "Quando uma lei contraria minha fé religiosa, devo seguir minha fé.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice"
+      ],
+      "rationale": "Cole atribui escolha ao indivíduo diante de conflito, inclusive possibilidade de aceitar sanção material; não prescreve primazia automática da fé."
+    },
+    "axis:religiao_19": {
+      "statement": "A moral pública deve ser fundamentada em princípios que não dependam da crença em Deus.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "religionChoice"
+      ],
+      "rationale": "Leis materiais independentes das igrejas não equivalem a teoria geral de fundamentação da moral pública sem Deus."
+    },
+    "axis:religiao_20": {
+      "statement": "O Estado deve proteger a fé religiosa como parte da identidade nacional.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionRecognition",
+        "religionPower"
+      ],
+      "rationale": "Reconhecimento igual e proteção de autonomia não definem fé como componente de identidade nacional a ser protegido pelo Estado."
+    },
+    "axis:religiao_21": {
+      "statement": "Escolas públicas não deveriam oferecer aulas de ensino religioso, mesmo quando a matrícula é opcional.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "religionChoice"
+      ],
+      "rationale": "Não há regra sobre proibição de ensino religioso facultativo nas escolas públicas."
+    },
+    "axis:religiao_22": {
+      "statement": "Escolas públicas deveriam oferecer ensino religioso para apoiar a formação espiritual e ética dos estudantes.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "religionChoice"
+      ],
+      "rationale": "Não se estabelece oferta pública de ensino religioso para formação espiritual e ética."
+    },
+    "axis:religiao_23": {
+      "statement": "O governo não deveria repassar verbas públicas para entidades assistenciais que promovam doutrina religiosa.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "hobsonFaith"
+      ],
+      "rationale": "Cooperação não implica financiamento estatal de proselitismo, mas tampouco proíbe todo repasse assistencial."
+    },
+    "axis:religiao_24": {
+      "statement": "O poder público deve firmar parcerias com obras sociais ligadas a igrejas e comunidades de fé para atender populações vulneráveis.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "hobsonFaith"
+      ],
+      "rationale": "A cooperação é admitida; não se estabelece contratação pública de serviços sociais de igrejas como política preferida."
+    },
+    "axis:religiao_25": {
+      "statement": "Emissoras de rádio e televisão, por usarem concessões públicas, não deveriam dedicar sua programação ao proselitismo religioso.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "private"
+      ],
+      "rationale": "Coerção religiosa não se confunde com programação voluntária de mídia sob concessão; não há norma sobre proselitismo radiofônico."
+    },
+    "axis:religiao_26": {
+      "statement": "Concursos públicos e universidades devem oferecer horários alternativos a candidatos que guardam dias sagrados por motivo de fé.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice"
+      ],
+      "rationale": "Liberdade de observância não determina acomodação de horários em concursos ou universidades."
+    },
+    "axis:religiao_27": {
+      "statement": "Moedas e cédulas de dinheiro emitidas pelo Estado não deveriam trazer frases de cunho religioso.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower"
+      ],
+      "rationale": "Não se fixa iconografia ou inscrição religiosa em moeda."
+    },
+    "axis:religiao_28": {
+      "statement": "A assistência religiosa em presídios deve ser incentivada pelo Estado como instrumento importante de ressocialização.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice"
+      ],
+      "rationale": "Não há evidência sobre assistência pastoral carcerária como instrumento de ressocialização."
+    },
+    "axis:religiao_29": {
+      "statement": "Líderes religiosos em exercício não deveriam usar templos e cultos para pedir votos em eleições.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "religionRecognition"
+      ],
+      "rationale": "Cole admite atuação social das igrejas; não estabelece proibição de pedido de votos em culto."
+    },
+    "axis:religiao_30": {
+      "statement": "Profissionais e instituições privadas devem ter o direito legal de recusar atos que violem profundamente sua fé religiosa.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice"
+      ],
+      "rationale": "Autonomia doutrinária das igrejas e escolha individual sob sanção não garantem dispensa legal geral a profissionais privados."
+    },
+    "axis:religiao_31": {
+      "statement": "Forças Armadas e hospitais públicos não deveriam manter capelães remunerados com dinheiro dos impostos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "hobsonFaith"
+      ],
+      "rationale": "Autonomia espiritual não resolve remuneração pública de capelães militares e hospitalares."
+    },
+    "axis:religiao_32": {
+      "statement": "Prefeituras e governos devem apoiar financeiramente festas religiosas tradicionais e a conservação de igrejas e terreiros históricos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionRecognition",
+        "religionPower"
+      ],
+      "rationale": "Igual reconhecimento e cooperação não prescrevem subsídios a festas ou conservação de edifícios religiosos."
+    },
+    "axis:religiao_33": {
+      "statement": "Servidores públicos não deveriam recusar tarefas previstas em lei alegando objeção de consciência religiosa.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice"
+      ],
+      "rationale": "Escolha de fidelidade sob risco de sanção não determina dever funcional de todo servidor público nem exceções legais."
+    },
+    "axis:religiao_34": {
+      "statement": "Parlamentares eleitos têm pleno direito de fundamentar seus votos e projetos de lei em suas convicções religiosas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "religionRecognition"
+      ],
+      "rationale": "Separação institucional não exclui convicções de indivíduos; não se fixa direito parlamentar absoluto à fundamentação confessional."
+    },
+    "axis:religiao_35": {
+      "statement": "O ensino de biologia nas escolas deve apresentar apenas a evolução científica, sem incluir narrativas religiosas da criação.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "culture"
+      ],
+      "rationale": "Florescimento da ciência e pluralidade educacional não estabelecem norma curricular específica sobre evolução e criação."
+    },
+    "axis:religiao_36": {
+      "statement": "Estudantes e servidores públicos devem poder usar livremente vestimentas e adereços religiosos em escolas e repartições.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice"
+      ],
+      "rationale": "Livre observância não determina direito irrestrito a todos os trajes religiosos em toda instituição pública."
+    },
+    "axis:religiao_37": {
+      "statement": "O Estado não deveria conceder passaportes diplomáticos nem honrarias oficiais a líderes religiosos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionRecognition"
+      ],
+      "rationale": "Reconhecimento social não estabelece regime de honrarias e passaportes de dirigentes religiosos."
+    },
+    "axis:religiao_38": {
+      "statement": "O casamento celebrado por autoridades religiosas deve continuar produzindo efeitos civis reconhecidos pela lei.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "new_conditional_candidate",
+      "candidateAnswer": 1,
+      "scope": "author_specific",
+      "theme": "cooperação civil",
+      "refs": [
+        "religionPower"
+      ],
+      "rationale": "Cole apresenta reconhecimento civil de casamentos religiosos como exemplo positivo de cooperação entre igrejas e instituições materiais; não implica exclusividade do casamento religioso."
+    },
+    "axis:religiao_39": {
+      "statement": "Templos religiosos devem obedecer aos mesmos limites de ruído urbano e fiscalização municipal que casas de espetáculo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice",
+        "religionPower"
+      ],
+      "rationale": "Igrejas não exercem coerção material, mas a doutrina não especifica equiparação de limites de ruído e fiscalização."
+    },
+    "axis:religiao_40": {
+      "statement": "O enfraquecimento da fé religiosa nas sociedades modernas tende a corroer a solidariedade e o senso de dever moral.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "hobsonFaith",
+        "religionChoice"
+      ],
+      "rationale": "Libertação econômica de congregações não demonstra relação causal entre declínio da fé e enfraquecimento da moral."
+    },
+    "axis:religiao_41": {
+      "statement": "Posses presidenciais e solenidades oficiais do Estado não deveriam incluir bênçãos, cultos ou juramentos religiosos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower"
+      ],
+      "rationale": "Não se estabelece protocolo de juramentos ou bênçãos em cerimônias estatais."
+    },
+    "axis:religiao_42": {
+      "statement": "Escolas e universidades confessionais devem ter autonomia para orientar seu currículo e suas regras internas segundo sua fé.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice",
+        "culture"
+      ],
+      "rationale": "Autonomia de igrejas em doutrina e de escolas em pedagogia não fixa extensão da autonomia jurídica de instituições confessionais em currículo e regras."
+    },
+    "axis:religiao_43": {
+      "statement": "Médicos devem aplicar tratamentos que salvem a vida de crianças mesmo quando a religião dos pais proíbe o procedimento.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice",
+        "culture"
+      ],
+      "rationale": "A liberdade de observância e o serviço médico não resolvem conflito entre crença parental e tratamento vital de menores."
+    },
+    "axis:religiao_44": {
+      "statement": "Comitês nacionais que definem limites éticos para a ciência e a medicina deveriam incluir representantes de tradições religiosas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionPower",
+        "science"
+      ],
+      "rationale": "Cooperação espiritual e material não estabelece assentos de representantes religiosos em comitês bioéticos nacionais."
+    },
+    "axis:religiao_45": {
+      "statement": "A ciência e a razão bastam para compreender a realidade, sem necessidade de recorrer ao sobrenatural.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice",
+        "science"
+      ],
+      "rationale": "Cole não reduz espiritualidade à ciência, mas os textos não fixam uma tese epistemológica sobre sobrenatural compartilhada pela corrente."
+    },
+    "axis:religiao_46": {
+      "statement": "A isenção de impostos para templos de qualquer culto é essencial para impedir que governos usem tributos para pressionar religiões.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice",
+        "hobsonFaith"
+      ],
+      "rationale": "Autonomia das congregações não determina isenção fiscal essencial para evitar pressão estatal."
+    },
+    "axis:religiao_47": {
+      "statement": "O país não deveria firmar tratados internacionais que garantam estatuto jurídico especial a nenhuma organização religiosa.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionRecognition",
+        "religionPower"
+      ],
+      "rationale": "Igual reconhecimento não determina vedação absoluta de tratados com organizações religiosas."
+    },
+    "axis:religiao_48": {
+      "statement": "Momentos voluntários de oração ou reflexão espiritual em eventos cívicos e comunitários fortalecem os laços sociais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionRecognition",
+        "hobsonFaith"
+      ],
+      "rationale": "Papel social das igrejas não demonstra que oração voluntária em eventos cívicos fortaleça laços em todos os casos."
+    },
+    "axis:religiao_49": {
+      "statement": "Instituições de ensino e hospitais mantidos por igrejas não deveriam poder demitir funcionários por não seguirem sua doutrina.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice",
+        "culture"
+      ],
+      "rationale": "Liberdade de nomeação e doutrina eclesiástica não esclarece demissão de trabalhadores em hospitais e escolas confessionais."
+    },
+    "axis:religiao_50": {
+      "statement": "A lei deve proteger de forma absoluta o sigilo da confissão e do aconselhamento espiritual diante de tribunais e investigações.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "religionChoice"
+      ],
+      "rationale": "Livre observância não implica sigilo de confissão absolutamente oponível a investigação ou tribunal."
+    },
+    "axis:tecnologia_01": {
+      "statement": "A sociedade deve priorizar a inovação tecnológica e a industrialização.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "machinery",
+        "science"
+      ],
+      "rationale": "Aceitação de produção moderna e ciência para reduzir trabalho degradante não equivale a priorizar inovação e industrialização acima de outros fins; Penty precursor divergia."
+    },
+    "axis:tecnologia_02": {
+      "statement": "Prefiro um modo de vida simples e natural a uma vida com muita tecnologia.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "machinery"
+      ],
+      "rationale": "O movimento maduro não exige retorno artesanal, mas isso não determina preferência pessoal por vida simples ou tecnológica."
+    },
+    "axis:tecnologia_03": {
+      "statement": "Devemos ampliar o uso de IA e automação, mesmo que elimine muitas profissões.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "machinery",
+        "automation"
+      ],
+      "rationale": "Eliminar tarefas degradantes é defendido junto a manutenção do trabalho; não se estabelece ampliar IA mesmo quando elimina muitas profissões."
+    },
+    "axis:tecnologia_04": {
+      "statement": "Tecnologias que mexem no corpo, na mente ou na reprodução humana devem ser limitadas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "private",
+        "science"
+      ],
+      "rationale": "Autonomia pessoal e florescimento científico não estabelecem limites de intervenção tecnológica no corpo, mente e reprodução."
+    },
+    "axis:tecnologia_05": {
+      "statement": "O cultivo de alimentos transgênicos deve continuar sendo desenvolvido.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "industry"
+      ],
+      "rationale": "Não há posição sobre cultivo de transgênicos; não se deduz aprovação de toda aplicação de ciência."
+    },
+    "axis:tecnologia_06": {
+      "statement": "O uso de agrotóxicos deveria ser reduzido, mesmo com perda de produtividade.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "machinery"
+      ],
+      "rationale": "Não se estabelece trade-off entre agrotóxicos e produtividade."
+    },
+    "axis:tecnologia_07": {
+      "statement": "A mineração na Amazônia deveria ser permitida em áreas preservadas, mesmo com impacto ambiental.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "culture"
+      ],
+      "rationale": "Não há posição sobre exploração mineral em áreas preservadas da Amazônia com impacto ambiental."
+    },
+    "axis:tecnologia_08": {
+      "statement": "Prefiro natureza preservada a crescimento industrial acelerado.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "machinery"
+      ],
+      "rationale": "A oposição ao trabalho degradante e aceitação da indústria não estabelecem preferência natureza versus crescimento industrial."
+    },
+    "axis:tecnologia_09": {
+      "statement": "A edição genética em humanos deve ser permitida para prevenir doenças.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "private"
+      ],
+      "rationale": "Não se documenta posição sobre edição genética humana terapêutica."
+    },
+    "axis:tecnologia_10": {
+      "statement": "Reduzir o consumo de recursos naturais deve ter prioridade no combate ao aquecimento global.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "machinery"
+      ],
+      "rationale": "Não há estratégia climática documentada sobre redução de consumo de recursos naturais."
+    },
+    "axis:tecnologia_11": {
+      "statement": "A humanidade deveria investir na exploração de outros planetas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science"
+      ],
+      "rationale": "Apoio à ciência não estabelece investimento em exploração planetária."
+    },
+    "axis:tecnologia_12": {
+      "statement": "A mineração na Amazônia deveria ser proibida, mesmo com tecnologias de baixo impacto.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "culture"
+      ],
+      "rationale": "Não se estabelece proibição de mineração amazônica sob quaisquer tecnologias."
+    },
+    "axis:tecnologia_13": {
+      "statement": "Prefiro a vida nas grandes cidades à vida no campo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "culture"
+      ],
+      "rationale": "Organização moderna de guildas inclui múltiplas escalas; não determina preferência subjetiva por metrópole ou campo."
+    },
+    "axis:tecnologia_14": {
+      "statement": "A edição genética de embriões para aumentar a inteligência deveria ser proibida.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "private"
+      ],
+      "rationale": "Não se documenta norma sobre edição de embriões para aumento de inteligência."
+    },
+    "axis:tecnologia_15": {
+      "statement": "Implantes cerebrais para ampliar capacidades mentais de pessoas saudáveis devem ser permitidos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "private"
+      ],
+      "rationale": "Não se estabelece permissibilidade de implantes cerebrais de aprimoramento humano."
+    },
+    "axis:tecnologia_16": {
+      "statement": "Gastos com exploração espacial deveriam ter menos prioridade que a proteção ambiental na Terra.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "culture"
+      ],
+      "rationale": "Não há comparação de prioridade orçamentária entre exploração espacial e ambiente terrestre."
+    },
+    "axis:tecnologia_17": {
+      "statement": "A carne cultivada em laboratório deveria substituir parte da pecuária.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "industry"
+      ],
+      "rationale": "Não se documenta posição sobre substituição da pecuária por carne cultivada."
+    },
+    "axis:tecnologia_18": {
+      "statement": "Prefiro a vida simples no campo à vida nas metrópoles.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "culture"
+      ],
+      "rationale": "Afastamento do ideal artesanal de Penty não implica rejeição da vida rural simples nem escolha pela metrópole."
+    },
+    "axis:tecnologia_19": {
+      "statement": "No combate ao aquecimento global, prefiro priorizar soluções tecnológicas à redução do consumo.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "machinery",
+        "science"
+      ],
+      "rationale": "O uso de tecnologia para evitar trabalho degradante não resolve tecnologia versus redução do consumo na crise climática."
+    },
+    "axis:tecnologia_20": {
+      "statement": "Sou contra implantes artificiais para ampliar as capacidades físicas de pessoas saudáveis.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "private"
+      ],
+      "rationale": "Não há juízo sobre aprimoramento físico artificial de pessoas saudáveis."
+    },
+    "axis:tecnologia_21": {
+      "statement": "O país deveria expandir a geração de energia nuclear com reatores modernos para garantir eletricidade limpa em larga escala.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "science"
+      ],
+      "rationale": "Não se estabelece posição sobre energia nuclear moderna, segurança ou matriz elétrica limpa."
+    },
+    "axis:tecnologia_22": {
+      "statement": "Nenhuma biotecnologia ou inteligência artificial de alto impacto deveria ser liberada antes de provar, por longos estudos, que não trará danos irreversíveis.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "private"
+      ],
+      "rationale": "Não se deduz de autonomia científica um princípio de precaução absoluto e prazo de prova para IA e biotecnologia."
+    },
+    "axis:tecnologia_23": {
+      "statement": "A ciência deve tratar o envelhecimento biológico como uma condição médica reversível para prolongar radicalmente a vida humana.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "private"
+      ],
+      "rationale": "Florescimento médico e científico não estabelece prolongamento radical da vida como prioridade."
+    },
+    "axis:tecnologia_24": {
+      "statement": "Políticas agrícolas deveriam priorizar a agroecologia, a biodiversidade do solo e as sementes tradicionais em vez da agricultura química intensiva.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "science"
+      ],
+      "rationale": "Cooperação rural e ciência não determinam agroecologia versus agricultura química intensiva."
+    },
+    "axis:tecnologia_25": {
+      "statement": "Liberar mosquitos geneticamente modificados para extinguir populações transmissoras de dengue e malária é uma estratégia que deve ser ampliada.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "culture"
+      ],
+      "rationale": "Não se documenta política de liberação de mosquitos geneticamente modificados."
+    },
+    "axis:tecnologia_26": {
+      "statement": "A criação de embriões humanos sintéticos em laboratório e qualquer forma de clonagem reprodutiva devem continuar estritamente proibidas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "private"
+      ],
+      "rationale": "Não há posição sobre clonagem reprodutiva e embriões sintéticos."
+    },
+    "axis:tecnologia_27": {
+      "statement": "Carros e caminhões autônomos guiados por inteligência artificial deveriam ser liberados nas rodovias assim que superarem a segurança média dos motoristas humanos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "machinery",
+        "automation"
+      ],
+      "rationale": "A máquina como meio de reduzir trabalho não estabelece limiar de segurança para veículos autônomos."
+    },
+    "axis:tecnologia_28": {
+      "statement": "Escolas e famílias deveriam restringir drasticamente o uso de telas, celulares e tutores de inteligência artificial durante a infância.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "pupils",
+        "science"
+      ],
+      "rationale": "Autonomia escolar não determina restrições de telas e tutores de IA na infância."
+    },
+    "axis:tecnologia_29": {
+      "statement": "Governos deveriam pesquisar e testar tecnologias de geoengenharia, como captura direta de carbono e manejo da radiação solar, para conter crises climáticas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "culture"
+      ],
+      "rationale": "Não há posição sobre pesquisa de captura de carbono e geoengenharia solar, tecnologias e riscos distintos."
+    },
+    "axis:tecnologia_30": {
+      "statement": "A construção de novas usinas nucleares deveria ser evitada devido ao lixo radioativo de longa duração e ao risco de acidentes graves.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "science"
+      ],
+      "rationale": "Não se documenta política sobre riscos, lixo radioativo e novas usinas nucleares."
+    },
+    "axis:tecnologia_31": {
+      "statement": "A criação de porcos geneticamente modificados e a bioimpressão de tecidos devem ser aceleradas para suprir a fila de transplantes humanos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "culture"
+      ],
+      "rationale": "Organização médica cívica não estabelece prioridade de xenotransplantes ou bioimpressão."
+    },
+    "axis:tecnologia_32": {
+      "statement": "Tentar vencer a velhice e a morte com intervenções biotecnológicas extremas desrespeita o ciclo natural da vida e agravaria desigualdades.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "private"
+      ],
+      "rationale": "Não há juízo sobre envelhecimento, morte natural e efeitos distributivos de biotecnologia radical."
+    },
+    "axis:tecnologia_33": {
+      "statement": "Sistemas de inteligência artificial deveriam assumir triagens médicas e análises técnicas na administração pública para aumentar a eficiência.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "machinery",
+        "culture"
+      ],
+      "rationale": "Aceitar ciência em serviços não estabelece delegação de triagens médicas e análises públicas a IA."
+    },
+    "axis:tecnologia_34": {
+      "statement": "Bancos, hospitais e órgãos públicos devem ser obrigados a manter atendimento presencial humano e aceitar dinheiro físico, sem impor aplicativos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "industry"
+      ],
+      "rationale": "Serviço à comunidade não determina obrigação conjunta de atendimento presencial e dinheiro físico."
+    },
+    "axis:tecnologia_35": {
+      "statement": "O desenvolvimento de úteros artificiais capazes de gestar bebês fora do corpo humano deve ser incentivado pela ciência médica.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "private"
+      ],
+      "rationale": "Não há posição sobre gestação extrauterina e desenvolvimento de úteros artificiais."
+    },
+    "axis:tecnologia_36": {
+      "statement": "Decisões críticas em tribunais, hospitais e operações militares jamais deveriam ser delegadas a algoritmos autônomos sem controle humano direto.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "culture",
+        "private"
+      ],
+      "rationale": "Autogoverno humano sustenta responsabilidade institucional, mas não define proibição absoluta de algoritmos autônomos nos três domínios modernos."
+    },
+    "axis:tecnologia_37": {
+      "statement": "Fazendas verticais automatizadas com iluminação artificial e hidroponia são um caminho promissor para produzir alimentos usando menos terra.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "machinery"
+      ],
+      "rationale": "Não se demonstra vantagem de fazendas verticais hidropônicas automatizadas."
+    },
+    "axis:tecnologia_38": {
+      "statement": "Para evitar enchentes e secas, é melhor restaurar matas ciliares, várzeas e rios naturais do que canalizar córregos com grandes obras de concreto.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "science"
+      ],
+      "rationale": "Conselhos de saúde e planejamento urbano não determinam comparação de restauração ecológica e obras de canalização."
+    },
+    "axis:tecnologia_39": {
+      "statement": "A exploração mineral no fundo dos oceanos deveria ser autorizada para fornecer metais essenciais a baterias, painéis e redes elétricas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "science"
+      ],
+      "rationale": "Não se estabelece autorização de mineração oceânica para insumos de transição energética."
+    },
+    "axis:tecnologia_40": {
+      "statement": "Empresas não deveriam poder registrar patentes sobre sequências genéticas encontradas na natureza nem sobre plantas medicinais tradicionais.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "science"
+      ],
+      "rationale": "Propriedade comunal dos meios produtivos não determina regime de patentes de sequências genéticas e conhecimentos medicinais."
+    },
+    "axis:tecnologia_41": {
+      "statement": "Novas tecnologias digitais e biotecnológicas devem poder avançar rapidamente, corrigindo eventuais riscos à medida que surgem na prática.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "machinery"
+      ],
+      "rationale": "Florescimento da ciência não autoriza política de liberar tecnologia rapidamente e corrigir riscos depois."
+    },
+    "axis:tecnologia_42": {
+      "statement": "Intervenções artificiais no clima global, como lançar partículas na atmosfera para refletir a luz solar, são perigosas demais e devem ser vetadas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "culture"
+      ],
+      "rationale": "Não há avaliação de risco ou posição sobre veto de manejo da radiação solar."
+    },
+    "axis:tecnologia_43": {
+      "statement": "Empresas e centros de pesquisa deveriam poder treinar modelos avançados de inteligência artificial com textos e dados disponíveis na internet.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "industry"
+      ],
+      "rationale": "Não se estabelece regime de direitos autorais e consentimento para treinamento de modelos de IA."
+    },
+    "axis:tecnologia_44": {
+      "statement": "A saúde humana depende de alimentos naturais e frescos, que nenhum suplemento industrial ou comida sintética de laboratório consegue substituir plenamente.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "science"
+      ],
+      "rationale": "Não se documenta tese sobre insubstituibilidade nutricional de alimentos frescos por suplementos e comida sintética."
+    },
+    "axis:tecnologia_45": {
+      "statement": "Grandes usinas de dessalinização e transposição tecnológica de águas são a melhor resposta para vencer a seca em regiões áridas.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "science"
+      ],
+      "rationale": "Planejamento de serviços não demonstra que dessalinização e transposição sejam a melhor resposta à seca."
+    },
+    "axis:tecnologia_46": {
+      "statement": "Fabricantes de eletrônicos deveriam ser obrigados a produzir aparelhos duráveis e reparáveis para frear a extração mineral e o lixo tecnológico.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "industry",
+        "machinery"
+      ],
+      "rationale": "O fim da produção para lucro não estabelece obrigação de reparabilidade de eletrônicos ou política de resíduos minerais."
+    },
+    "axis:tecnologia_47": {
+      "statement": "Usar clonagem e edição de DNA para recriar espécies animais extintas é um avanço científico que merece apoio.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science"
+      ],
+      "rationale": "Não há posição sobre recriação genética de espécies extintas."
+    },
+    "axis:tecnologia_48": {
+      "statement": "Grandes obras de infraestrutura, como hidrelétricas e ferrovias, não deveriam cortar unidades de conservação ambiental integral.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "industry"
+      ],
+      "rationale": "Planejamento urbano e serviços cívicos não determinam proibição de infraestrutura em unidades de conservação integral."
+    },
+    "axis:tecnologia_49": {
+      "statement": "Superar limites biológicos da espécie humana por meio da fusão entre biotecnologia e computação será benéfico para o futuro da humanidade.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "science",
+        "private"
+      ],
+      "rationale": "Não se documenta tese transumanista de fusão entre computação e biotecnologia."
+    },
+    "axis:tecnologia_50": {
+      "statement": "Florestas, oceanos e espécies selvagens possuem valor próprio e devem ser preservados mesmo quando não trazem utilidade econômica para os seres humanos.",
+      "priorAnswer": null,
+      "priorDirection": null,
+      "disposition": "remain_uncoded",
+      "candidateAnswer": null,
+      "scope": "unresolved",
+      "theme": null,
+      "refs": [
+        "culture",
+        "industry"
+      ],
+      "rationale": "Valor social de parques e espaços abertos não estabelece tese ecocêntrica de valor intrínseco de espécies e ecossistemas independentemente do uso humano."
+    }
+  },
+  "notes": [
+    "Candidatos não são coordenadas ativas; nenhum zero atribuído. Candidatos autorais são posições de um autor, não consenso da League.",
+    "Os itens comércio_10 e _20 são próximos semanticamente; testar sensibilidade à duplicação.",
+    "A ausência de evidência neste corpus consultado não demonstra ausência histórica de posição. Atas e outros autores continuam pendentes."
+  ]
+}
