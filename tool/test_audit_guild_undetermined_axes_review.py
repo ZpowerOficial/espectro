@@ -32,6 +32,29 @@ class GuildUndeterminedAxesReviewTests(unittest.TestCase):
         self.assertTrue(all(a["recommendation"] == "keep_indeterminate" for a in r["axes"].values()))
         self.assertFalse(r["activeCatalogChanged"])
 
+    def test_all_twelve_bipolar_axes_are_now_individually_reviewed(self):
+        manifests = (
+            "tool/curation/ep7c3e_guild_power_review.json",
+            "tool/curation/ep7c3e_guild_diplomacy_review.json",
+            "tool/curation/ep7c3e_guild_intervention_review.json",
+            "tool/curation/ep7c3e_guild_institutional_review.json",
+            "tool/curation/ep7c3e_guild_economic_review.json",
+            REVIEW,
+        )
+        reviewed = set()
+        for path in manifests:
+            items = set(read(ROOT, path)["decisions"])
+            self.assertTrue(reviewed.isdisjoint(items))
+            reviewed.update(items)
+        axes = {uid for uid, item in self.bank.items() if "axisId" in item}
+        self.assertEqual(reviewed, axes)
+        self.assertEqual(len(reviewed), 600)
+        old = set(self.weighted["decisions"])
+        self.assertEqual(len(reviewed & old), 82)
+        self.assertEqual(len(reviewed - old), 518)
+        self.assertEqual(len(set(self.bank) - reviewed), 504)
+        self.assertEqual(len(set(self.bank) - reviewed - old), 347)
+
     def test_commerce_semantic_overlap(self):
         a = self.report["axes"]["comercio"]
         self.assertEqual(a["candidate"]["score"], Fraction(1, 2))
