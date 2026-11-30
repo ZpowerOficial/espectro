@@ -112,8 +112,38 @@ class AppData {
   static Future<AppData> load({AssetBundle? bundle}) async {
     final AssetBundle source = bundle ?? rootBundle;
 
+    // Start independent asset reads together; retain the original parsing,
+    // required/optional semantics and deterministic merge order.
+    const files = <String>[
+      'twelve_axes.json',
+      'twelve_axes_extra.json',
+      'six_triangles.json',
+      'six_triangles_extra.json',
+      'ideological_currents.json',
+      'personalities.json',
+      'personalities_extended.json',
+      'parties_movements.json',
+      'historical_eras.json',
+      'books_catalog.json',
+      'countries.json',
+      'external_catalog.json',
+      'study_media.json',
+      'study_relations_extended.json',
+    ];
+    final loaded = await Future.wait(
+      files.map((file) => _tryLoad(source, 'assets/data/$file')),
+    );
+    final rawAssets = Map<String, String?>.fromIterables(files, loaded);
+    String requiredAsset(String file) {
+      final raw = rawAssets[file];
+      if (raw == null) {
+        throw FormatException('Asset obrigatório indisponível: $file');
+      }
+      return raw;
+    }
+
     final Object? twelveRaw = jsonDecode(
-      await source.loadString('assets/data/twelve_axes.json'),
+      requiredAsset('twelve_axes.json'),
     );
     final TwelveAxesData baseTwelve = TwelveAxesData.fromJson(
       readObject(twelveRaw, 'twelve_axes'),
@@ -122,10 +152,7 @@ class AppData {
     final List<AxisQuestion> allAxisQuestions = <AxisQuestion>[
       ...baseTwelve.questions,
     ];
-    final String? twelveExtraStr = await _tryLoad(
-      source,
-      'assets/data/twelve_axes_extra.json',
-    );
+    final String? twelveExtraStr = rawAssets['twelve_axes_extra.json'];
     if (twelveExtraStr != null) {
       final Map<String, Object?> extraObj = readObject(
         jsonDecode(twelveExtraStr),
@@ -160,7 +187,7 @@ class AppData {
     );
 
     final Object? sixRaw = jsonDecode(
-      await source.loadString('assets/data/six_triangles.json'),
+      requiredAsset('six_triangles.json'),
     );
     final SixTrianglesData baseSix = SixTrianglesData.fromJson(
       readObject(sixRaw, 'six_triangles'),
@@ -169,10 +196,7 @@ class AppData {
     final List<SixQuestion> allSixQuestions = <SixQuestion>[
       ...baseSix.questions,
     ];
-    final String? sixExtraStr = await _tryLoad(
-      source,
-      'assets/data/six_triangles_extra.json',
-    );
+    final String? sixExtraStr = rawAssets['six_triangles_extra.json'];
     if (sixExtraStr != null) {
       final Map<String, Object?> extraObj = readObject(
         jsonDecode(sixExtraStr),
@@ -201,14 +225,14 @@ class AppData {
     );
 
     final Object? currentsRaw = jsonDecode(
-      await source.loadString('assets/data/ideological_currents.json'),
+      requiredAsset('ideological_currents.json'),
     );
     IdeologicalCatalog catalog = IdeologicalCatalog.fromJson(
       readObject(currentsRaw, 'ideological_currents'),
     );
 
     Future<List<AtlasEntry>> loadAtlas(String file, AtlasKind kind) async {
-      final String? raw = await _tryLoad(source, 'assets/data/$file.json');
+      final String? raw = rawAssets['$file.json'];
       if (raw == null) return const <AtlasEntry>[];
       return PoliticalAtlas.parseEntriesJson(
         readObject(jsonDecode(raw), file),
@@ -252,10 +276,7 @@ class AppData {
 
     // Catálogo opcional de dados licenciados. Fica separado dos arquivos
     // editoriais para que uma importação nunca sobrescreva uma ficha revisada.
-    final String? externalRaw = await _tryLoad(
-      source,
-      'assets/data/external_catalog.json',
-    );
+    final String? externalRaw = rawAssets['external_catalog.json'];
     if (externalRaw != null) {
       final Map<String, Object?> external = readObject(
         jsonDecode(externalRaw),
@@ -266,7 +287,7 @@ class AppData {
     }
 
     final portraits = <String, StudyPortrait>{};
-    final mediaRaw = await _tryLoad(source, 'assets/data/study_media.json');
+    final mediaRaw = rawAssets['study_media.json'];
     if (mediaRaw != null) {
       final media = readObject(jsonDecode(mediaRaw), 'study_media');
       for (final raw in readArray(
@@ -281,10 +302,7 @@ class AppData {
         portraits[key] = StudyPortrait.fromJson(row);
       }
     }
-    final relRaw = await _tryLoad(
-      source,
-      'assets/data/study_relations_extended.json',
-    );
+    final relRaw = rawAssets['study_relations_extended.json'];
     if (relRaw != null) {
       final obj = jsonDecode(relRaw) as Map<String, Object?>?;
       final list = obj?['relations'] as List<Object?>?;

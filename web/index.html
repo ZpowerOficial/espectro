@@ -451,27 +451,34 @@
       <div class="splash-bar"></div>
     </div>
   </div>
-  <script>
+  <script id="espectro-splash-script">
     (function () {
-      var settled = false;
+      var splashDismissed = false;
       function dismissSplash(hidePortal) {
-        if (settled) return;
-        settled = true;
-        var splash = document.getElementById('loading-splash');
-        if (splash) {
-          splash.style.opacity = '0';
-          setTimeout(function () {
-            if (splash && splash.parentNode) splash.remove();
-          }, 360);
+        if (!splashDismissed) {
+          splashDismissed = true;
+          var splash = document.getElementById('loading-splash');
+          if (splash) {
+            splash.style.opacity = '0';
+            splash.style.pointerEvents = 'none';
+            setTimeout(function () {
+              if (splash.parentNode) splash.remove();
+            }, 360);
+          }
         }
-        var portal = document.getElementById('seo-semantic-shell');
-        if (portal && hidePortal) {
-          portal.style.display = 'none';
+        // O timeout revela o portal, mas não conclui a transição para Flutter.
+        if (hidePortal) {
+          var portal = document.getElementById('seo-semantic-shell');
+          if (portal) {
+            portal.style.display = 'none';
+            portal.setAttribute('aria-hidden', 'true');
+          }
         }
       }
       window.addEventListener('flutter-first-frame', function () {
+        performance.mark('espectro:flutter-first-frame');
         dismissSplash(true);
-      });
+      }, { once: true });
       if (!window.__espectroHasWebGL) {
         setTimeout(function () { dismissSplash(false); }, 120);
       } else {
@@ -572,29 +579,52 @@
       </div>
     </article>
   </noscript>
-  <script>
-    // O Flutter 3.47 deixou de gerar um worker offline funcional. O Espectro
-    // registra o próprio worker, que pré-cacheia o shell e os dados do app.
+  <script id="espectro-startup-script">
+    // Prioriza a primeira interação. A instalação offline não disputa a rede
+    // com o boot do app; o timeout também cobre falhas no primeiro frame.
     if ('serviceWorker' in navigator) {
       const hadController = Boolean(navigator.serviceWorker.controller);
       let reloading = false;
+      let scheduled = false;
+      let fallbackTimer;
       navigator.serviceWorker.addEventListener('controllerchange', function () {
         if (!hadController || reloading) return;
         reloading = true;
         window.location.reload();
       });
-      window.addEventListener('load', function () {
-        navigator.serviceWorker
-          .register('espectro_sw.js', { updateViaCache: 'none' })
-          .then(function (reg) {
-            return reg.update();
-          })
-          .catch(function () {
-            // Em `flutter run` o arquivo pode não existir; o app continua normal.
-          });
-      });
+      function scheduleOfflineInstall() {
+        if (scheduled) return;
+        scheduled = true;
+        clearTimeout(fallbackTimer);
+        const register = function () {
+          performance.mark('espectro:offline-register');
+          navigator.serviceWorker
+            .register('espectro_sw.js', { updateViaCache: 'none' })
+            .then(function (reg) {
+              // A primeira instalação já busca o worker; usuários existentes
+              // também verificam atualizações sem depender do cache HTTP.
+              if (hadController) return reg.update();
+            })
+            .catch(function () {
+              // Em flutter run o worker pode não existir.
+            });
+        };
+        if (typeof window.requestIdleCallback === 'function') {
+          window.requestIdleCallback(register, { timeout: 2000 });
+        } else {
+          setTimeout(register, 0);
+        }
+      }
+      fallbackTimer = setTimeout(scheduleOfflineInstall, 30000);
+      if (hadController || !window.__espectroHasWebGL) {
+        if (document.readyState === 'complete') scheduleOfflineInstall();
+        else window.addEventListener('load', scheduleOfflineInstall, { once: true });
+      } else {
+        window.addEventListener('flutter-first-frame', scheduleOfflineInstall, { once: true });
+      }
     }
     if (window.__espectroHasWebGL) {
+      performance.mark('espectro:flutter-bootstrap-request');
       const s = document.createElement('script');
       s.src = 'flutter_bootstrap.js';
       s.async = true;
