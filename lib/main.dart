@@ -4,6 +4,7 @@ import 'app.dart';
 import 'data/app_data.dart';
 import 'data/evaluation_repository.dart';
 import 'data/local_storage_service.dart';
+import 'data/startup_trace.dart';
 import 'ui/view_models/app_view_model.dart';
 
 /// Inicializa somente o estado pessoal. O catálogo já deve ter sido carregado
@@ -37,14 +38,20 @@ Future<AppViewModel> initializeAppViewModel({
 }
 
 Future<void> main() async {
+  markStartup('dart-main');
   WidgetsFlutterBinding.ensureInitialized();
   final AppData data;
   try {
+    markStartup('data-start');
     data = await AppData.load();
+    markStartup('data-end');
   } on Object catch (error) {
     runApp(EspectroErrorApp(message: error.toString()));
     return;
   }
+  markStartup('storage-start');
   final AppViewModel appViewModel = await initializeAppViewModel(data: data);
+  markStartup('storage-end');
+  markStartup('run-app');
   runApp(EspectroApp(appViewModel: appViewModel));
 }
