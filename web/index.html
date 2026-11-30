@@ -6,6 +6,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#0B0F16">
+  <meta name="espectro-build" content="development">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
 
   <title>Espectro: Observatório Político, Teste de 12 Eixos &amp; Atlas de 289 Correntes</title>
@@ -580,6 +581,10 @@
     </article>
   </noscript>
   <script id="espectro-startup-script">
+    // Local User Timing entries; no upload, URLs, personal data or answers.
+    window.__espectroStartupMark = function (phase) {
+      performance.mark("espectro:" + phase);
+    };
     // Prioriza a primeira interação. A instalação offline não disputa a rede
     // com o boot do app; o timeout também cobre falhas no primeiro frame.
     if ('serviceWorker' in navigator) {

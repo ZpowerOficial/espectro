@@ -43,6 +43,7 @@ for p in glob.glob("build/web/*.js") + glob.glob("build/web/canvaskit/**/*.js", 
     awk -v stamp="$build_stamp" '{gsub("espectro-shell-v2", "espectro-shell-v2-" stamp); print}' "$sw_out" > "$tmp_sw"
     mv "$tmp_sw" "$sw_out"
   fi
+  python3 "$ROOT/tool/web/stamp_release.py" "$ROOT/build/web"
 }
 
 build_android() {
