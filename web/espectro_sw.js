@@ -78,15 +78,24 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
       const cache = await caches.open(CACHE_NAME);
-      await Promise.all(
-        CORE.map(async (entry) => {
-          const response = await fetch(new Request(entry, { cache: 'reload' }));
-          if (!response || !response.ok) {
-            throw new Error(`Falha ao pré-cachear ${entry}`);
-          }
-          await cache.put(new Request(entry), response);
-        }),
-      );
+      // Revalida recursos já baixados e limita a pressão sobre rede/memória.
+      // Só ativa quando todos os recursos offline obrigatórios foram gravados.
+      const concurrency = 4;
+      for (let i = 0; i < CORE.length; i += concurrency) {
+        await Promise.all(
+          CORE.slice(i, i + concurrency).map(async (entry) => {
+            const response = await fetch(new Request(entry, { cache: 'no-cache' }));
+            const path = new URL(entry, self.location.href).pathname;
+            const contentType = response?.headers.get('content-type') || '';
+            if (!response || !response.ok ||
+                (path !== '/' && !path.endsWith('.html') &&
+                 contentType.includes('text/html'))) {
+              throw new Error(`Falha ao pré-cachear ${entry}`);
+            }
+            await cache.put(new Request(entry), response);
+          }),
+        );
+      }
       await self.skipWaiting();
     })(),
   );
@@ -111,6 +120,9 @@ function isCacheable(request, url) {
   if (url.origin !== self.location.origin) return false;
   if (url.pathname.endsWith('/espectro_sw.js')) return false;
   if (url.pathname.endsWith('/flutter_service_worker.js')) return false;
+  // Arquivos de descoberta e mapas não devem receber HTML do fallback/cache.
+  if (url.pathname.startsWith('/.well-known/') ||
+      url.pathname === '/ard.json' || url.pathname.endsWith('.map')) return false;
   return true;
 }
 
